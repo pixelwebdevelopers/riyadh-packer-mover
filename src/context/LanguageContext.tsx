@@ -20,6 +20,19 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const [lang, setLangState] = useState<Language>("en");
 
   useEffect(() => {
+    // Check URL query parameters first (?lang=ar or ?lang=en)
+    if (typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get("lang") as Language | null;
+      if (urlLang && (urlLang === "ar" || urlLang === "en")) {
+        setLangState(urlLang);
+        localStorage.setItem("riyadh_movers_lang", urlLang);
+        document.documentElement.lang = urlLang;
+        document.documentElement.dir = urlLang === "ar" ? "rtl" : "ltr";
+        return;
+      }
+    }
+
     const saved = localStorage.getItem("riyadh_movers_lang") as Language | null;
     if (saved && (saved === "ar" || saved === "en")) {
       setLangState(saved);

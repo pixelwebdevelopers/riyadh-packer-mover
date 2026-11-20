@@ -2,7 +2,22 @@
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
-import { Phone, MessageCircle, Clock, MapPin, Globe, Menu, ChevronDown } from "lucide-react";
+import Link from "next/link";
+import {
+  Phone,
+  Clock,
+  MapPin,
+  Globe,
+  Menu,
+  ChevronDown,
+  Home,
+  Wrench,
+  Package,
+  Building2,
+  Wind,
+  Navigation,
+} from "lucide-react";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
 
 interface HeaderProps {
@@ -10,7 +25,7 @@ interface HeaderProps {
 }
 
 export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
-  const { lang, toggleLang, t } = useLanguage();
+  const { lang, toggleLang } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -26,27 +41,27 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
 
   return (
     <header className="sticky top-0 z-40 w-full transition-all duration-200">
-      {/* Top Information Strip (Matches Mockup Exactly) */}
-      <div className="bg-[#002B49] text-white border-b border-blue-900/40 text-xs py-2 px-4">
+      {/* Top Information Strip (Desktop Only to Match Mobile Mockup) */}
+      <div className="hidden md:block bg-[#002B49] text-white border-b border-blue-900/40 text-xs py-2 px-4">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
           {/* Contact Details */}
           <div className="flex flex-wrap items-center gap-4 sm:gap-7">
             <a
               href={`tel:+${phoneRaw}`}
-              className="flex items-center gap-1.5 hover:text-brand-accent transition-colors font-bold text-white tracking-wide"
+              className="flex items-center gap-1.5 hover:text-[#F5A623] transition-colors font-bold text-white tracking-wide"
               dir="ltr"
             >
-              <Phone className="w-3.5 h-3.5 text-brand-accent" />
+              <Phone className="w-3.5 h-3.5 text-[#F5A623]" />
               <span>{phoneFormatted}</span>
             </a>
 
-            <div className="hidden sm:flex items-center gap-1.5 text-slate-200">
-              <Clock className="w-3.5 h-3.5 text-brand-accent" />
+            <div className="flex items-center gap-1.5 text-slate-200">
+              <Clock className="w-3.5 h-3.5 text-[#F5A623]" />
               <span>{lang === "ar" ? "متاحون 24/7 على مدار الساعة" : "Operating 24/7 - Round the Clock Service"}</span>
             </div>
 
-            <div className="hidden md:flex items-center gap-1.5 text-slate-200">
-              <MapPin className="w-3.5 h-3.5 text-brand-accent" />
+            <div className="flex items-center gap-1.5 text-slate-200">
+              <MapPin className="w-3.5 h-3.5 text-[#F5A623]" />
               <span>{lang === "ar" ? "الرياض، المملكة العربية السعودية (تغطية لكافة الأحياء)" : "Riyadh, Saudi Arabia (Full City-Wide Coverage)"}</span>
             </div>
           </div>
@@ -59,64 +74,204 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               aria-label="Switch language"
               title={lang === "en" ? "تبديل إلى العربية" : "Switch to English"}
             >
-              <Globe className="w-3.5 h-3.5 text-brand-accent" />
+              <Globe className="w-3.5 h-3.5 text-[#F5A623]" />
               <span>{lang === "en" ? "العربية" : "English"}</span>
             </button>
           </div>
         </div>
       </div>
 
-      {/* Main Navigation Bar */}
+      {/* Main Navigation Bar (Exact Match to Mobile & Desktop Mockups) */}
       <div
         className={`w-full transition-all duration-300 ${
           isScrolled
-            ? "glass-header shadow-custom-md py-2.5"
-            : "bg-white border-b border-slate-200 py-3"
+            ? "glass-header shadow-custom-md py-2 sm:py-2.5"
+            : "bg-white border-b border-slate-200 py-2.5 sm:py-3"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
-          {/* Official Logo */}
-          <a href="#top" className="flex items-center" aria-label="Riyadh Packers Movers">
-            <div className="w-[190px] sm:w-[240px] md:w-[260px] h-[52px] sm:h-[60px] relative">
-              <Image
-                src="/images/logo.png"
-                alt="Riyadh Packers Movers"
-                fill
-                priority
-                className="object-contain object-left"
-              />
-            </div>
-          </a>
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 flex items-center justify-between">
+          
+          {/* Logo with Optional Vertical Divider on Mobile */}
+          <div className="flex items-center gap-2 sm:gap-3">
+            <Link href="/" className="flex items-center" aria-label="Riyadh Packers Movers">
+              <div className="w-[160px] xs:w-[185px] sm:w-[240px] md:w-[260px] h-[46px] sm:h-[58px] relative">
+                <Image
+                  src="/images/logo.png"
+                  alt="Riyadh Packers Movers"
+                  fill
+                  priority
+                  className="object-contain object-left"
+                />
+              </div>
+            </Link>
+            {/* Divider visible on mobile/tablet matching mockup */}
+            <div className="hidden xs:block xl:hidden h-8 w-[1.5px] bg-slate-200 ms-1" />
+          </div>
 
-          {/* Desktop Navigation Links (Exact Match to Mockup) */}
+          {/* Desktop Navigation Links */}
           <nav className="hidden xl:flex items-center gap-6 text-sm font-bold text-slate-800">
-            <a href="#services" className="hover:text-brand-accent transition-colors flex items-center gap-1">
-              <span>{lang === "ar" ? "خدماتنا" : "Services"}</span>
-              <ChevronDown className="w-3.5 h-3.5 text-slate-400" />
-            </a>
-            <a href="#fleet" className="hover:text-brand-accent transition-colors">
+            <Link href="/" className="hover:text-[#F5A623] transition-colors">
+              {lang === "ar" ? "الرئيسية" : "Home"}
+            </Link>
+
+            {/* Services Dropdown */}
+            <div className="relative group">
+              <Link
+                href="/services"
+                className="hover:text-[#F5A623] transition-colors flex items-center gap-1 py-2"
+              >
+                <span>{lang === "ar" ? "خدماتنا" : "Services"}</span>
+                <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform" />
+              </Link>
+
+              {/* Mega Dropdown Menu */}
+              <div className="absolute top-full start-0 w-80 bg-white rounded-2xl shadow-2xl border border-slate-200/90 p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                <div className="space-y-1">
+                  <Link
+                    href="/services/residential-moving"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-blue-50 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
+                      <Home className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "نقل عفش الشقق والفلل" : "Villa & Apartment Moving"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "نقل المنازل مع الفك والتركيب" : "Household Relocation"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/services/furniture-assembly"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-amber-50 text-[#F5A623] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#F5A623] group-hover/item:text-[#002B49] transition-colors">
+                      <Wrench className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "فك وتركيب الأثاث والمطابخ" : "Furniture Assembly & Carpenters"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "نجارون متخصصون في ايكيا" : "IKEA, Italian sets & handymen"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/services/packing-services"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 group-hover/item:bg-emerald-600 group-hover/item:text-white transition-colors">
+                      <Package className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "التغليف الاحترافي والكراتين" : "Protective Packing & Boxes"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "تغليف كرتوني وفقاعي أصلي" : "3-layer bubble & box packing"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/services/commercial-office-relocation"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center flex-shrink-0 group-hover/item:bg-purple-600 group-hover/item:text-white transition-colors">
+                      <Building2 className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "نقل الشركات والمكاتب" : "Corporate Office Relocation"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "نقل مقرات وسيرفرات وأرشيف" : "Workstations & IT infrastructure"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/services/ac-installation-removal"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-cyan-50 text-cyan-600 flex items-center justify-center flex-shrink-0 group-hover/item:bg-cyan-600 group-hover/item:text-white transition-colors">
+                      <Wind className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "فك وتركيب مكيفات سبليت" : "Split AC Installation & Removal"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "فني تكييف وحبس فريون" : "HVAC technicians & gas top-up"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/services/intercity-moving"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center flex-shrink-0 group-hover/item:bg-blue-700 group-hover/item:text-white transition-colors">
+                      <Navigation className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "نقل عفش بين مدن المملكة" : "Intercity Relocation (KSA)"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "رحلات يومية إلى جدة والدمام" : "Riyadh to Jeddah, Dammam & more"}
+                      </p>
+                    </div>
+                  </Link>
+                </div>
+
+                <div className="mt-2 pt-2 border-t border-slate-100 text-center">
+                  <Link
+                    href="/services"
+                    className="text-xs font-black text-[#002B49] hover:text-[#F5A623] transition-colors"
+                  >
+                    {lang === "ar" ? "عرض كافة الخدمات بالتفصيل ←" : "View All Services Catalog →"}
+                  </Link>
+                </div>
+              </div>
+            </div>
+
+            <Link href="/fleet" className="hover:text-[#F5A623] transition-colors">
               {lang === "ar" ? "أسطول النقل" : "Fleet"}
-            </a>
-            <a href="#districts" className="hover:text-brand-accent transition-colors">
+            </Link>
+            <Link href="/riyadh-districts" className="hover:text-[#F5A623] transition-colors">
               {lang === "ar" ? "أحياء الرياض" : "Riyadh Districts"}
-            </a>
-            <a href="#calculator" className="hover:text-brand-accent transition-colors">
-              {lang === "ar" ? "حاسبة التكلفة" : "Cost Estimator"}
-            </a>
-            <a href="#process" className="hover:text-brand-accent transition-colors">
+            </Link>
+            <Link href="/process" className="hover:text-[#F5A623] transition-colors">
               {lang === "ar" ? "طريقة العمل" : "How It Works"}
-            </a>
-            <a href="#faq" className="hover:text-brand-accent transition-colors">
-              {lang === "ar" ? "الأسئلة الشائعة" : "FAQ"}
-            </a>
-            <a href="#contact" className="hover:text-brand-accent transition-colors">
+            </Link>
+            <Link href="/about" className="hover:text-[#F5A623] transition-colors">
+              {lang === "ar" ? "من نحن" : "About Us"}
+            </Link>
+            <Link href="/contact" className="hover:text-[#F5A623] transition-colors">
               {lang === "ar" ? "اتصل بنا" : "Contact Us"}
-            </a>
+            </Link>
           </nav>
 
-          {/* Right Header CTAs (WhatsApp Green Pill + Phone Navy Pill) */}
-          <div className="flex items-center gap-3">
-            {/* Green WhatsApp Pill */}
+          {/* Right Header Controls (Exact Match to Mobile Mockup) */}
+          <div className="flex items-center gap-1.5 xs:gap-2 sm:gap-3">
+            {/* Quick Language Toggle Pill on Mobile/Tablet */}
+            <button
+              onClick={toggleLang}
+              className="md:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-[#002B49] font-black text-xs transition-all shadow-xs"
+              aria-label="Toggle language"
+              title={lang === "en" ? "تبديل إلى العربية" : "Switch to English"}
+            >
+              <Globe className="w-3.5 h-3.5 text-[#F5A623]" />
+              <span>{lang === "en" ? "عربي" : "EN"}</span>
+            </button>
+
+            {/* Green WhatsApp Pill Button */}
             <a
               href={`https://wa.me/${phoneRaw}?text=${encodeURIComponent(
                 lang === "ar"
@@ -125,31 +280,32 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all transform hover:-translate-y-0.5"
+              className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs sm:text-sm font-bold px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-sm transition-all transform hover:-translate-y-0.5"
             >
-              <MessageCircle className="w-4 h-4 fill-white" />
+              <WhatsAppIcon className="w-4 h-4 text-white" />
               <span>WhatsApp</span>
             </a>
 
-            {/* Navy Phone Pill */}
+            {/* Desktop Navy Phone Pill */}
             <a
               href={`tel:+${phoneRaw}`}
               className="hidden md:inline-flex items-center gap-2 bg-[#002B49] hover:bg-[#001D33] text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all transform hover:-translate-y-0.5"
               dir="ltr"
             >
-              <Phone className="w-4 h-4 text-brand-accent" />
+              <Phone className="w-4 h-4 text-[#F5A623]" />
               <span>{phoneFormatted}</span>
             </a>
 
-            {/* Mobile Hamburger Button */}
+            {/* Mobile Hamburger Menu Icon */}
             <button
               onClick={onOpenMobileMenu}
-              className="xl:hidden p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-brand-primary transition-colors border border-slate-200"
+              className="xl:hidden p-1.5 rounded-xl text-[#002B49] hover:bg-slate-100 transition-colors"
               aria-label="Open mobile menu"
             >
-              <Menu className="w-6 h-6" />
+              <Menu className="w-7 h-7 stroke-[2.2]" />
             </button>
           </div>
+
         </div>
       </div>
     </header>

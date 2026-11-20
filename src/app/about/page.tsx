@@ -1,0 +1,23 @@
+import { Metadata } from "next";
+import { AboutPageContent } from "./AboutPageContent";
+
+export const metadata: Metadata = {
+  title: "About Riyadh Packers Movers | 15+ Years Relocation Excellence",
+  description:
+    "Learn about Riyadh Packers Movers, the capital's leading moving and logistics provider. Certified carpenters, closed Dyna trucks, 100% damage-free safety guarantee, and 24/7 service. Call 0530328860.",
+  keywords: [
+    "about riyadh movers packers",
+    "best moving company riyadh",
+    "reliable movers riyadh",
+    "عن شركة نقل عفش بالرياض",
+    "افضل شركة نقل اثاث بالرياض",
+    "شركة نقل عفش مضمونة ومجربة",
+  ],
+  alternates: {
+    canonical: "https://riyadhmoverspackers.com/about",
+  },
+};
+
+export default function AboutPage() {
+  return <AboutPageContent />;
+}
