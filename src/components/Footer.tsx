@@ -46,10 +46,9 @@ export const Footer: React.FC = () => {
                 href={`tel:+${phoneRaw}`}
                 className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900/80 hover:bg-[#002B49] text-white transition-all border border-slate-700 hover:border-[#F5A623] text-sm font-bold"
                 aria-label="Call Riyadh Movers"
-                dir="ltr"
               >
                 <Phone className="w-4 h-4 text-[#F5A623]" />
-                <span>0530328860</span>
+                <span dir="ltr">0530328860</span>
               </a>
 
               <a
@@ -164,11 +163,10 @@ export const Footer: React.FC = () => {
                 </p>
                 <a
                   href={`tel:+${phoneRaw}`}
-                  dir="ltr"
-                  className="text-lg sm:text-xl font-black text-white hover:text-[#F5A623] transition-colors flex items-center gap-2"
+                  className="text-lg sm:text-xl font-black text-white hover:text-[#F5A623] transition-colors inline-flex items-center gap-2.5"
                 >
                   <Phone className="w-5 h-5 text-[#F5A623] flex-shrink-0" />
-                  <span>{phoneFormatted}</span>
+                  <span dir="ltr">{phoneFormatted}</span>
                 </a>
               </div>
 
@@ -180,10 +178,10 @@ export const Footer: React.FC = () => {
                   href={`https://wa.me/${phoneRaw}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm sm:text-base font-bold text-slate-200 hover:text-[#25D366] transition-colors flex items-center gap-2"
+                  className="text-sm sm:text-base font-bold text-slate-200 hover:text-[#25D366] transition-colors inline-flex items-center gap-2.5"
                 >
                   <WhatsAppIcon className="w-5 h-5 text-[#25D366] flex-shrink-0" />
-                  <span>{phoneFormatted}</span>
+                  <span dir="ltr">{phoneFormatted}</span>
                 </a>
               </div>
 

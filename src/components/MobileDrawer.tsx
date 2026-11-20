@@ -31,7 +31,7 @@ interface MobileDrawerProps {
 
 export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) => {
   const { lang, dir } = useLanguage();
-  const [servicesExpanded, setServicesExpanded] = useState(true);
+  const [servicesExpanded, setServicesExpanded] = useState(false);
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
 

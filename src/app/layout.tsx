@@ -3,6 +3,7 @@ import { Cairo, Tajawal } from "next/font/google";
 import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { StructuredData } from "@/components/StructuredData";
+import { SiteShell } from "@/components/SiteShell";
 
 const cairo = Cairo({
   subsets: ["arabic", "latin"],
@@ -104,7 +105,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
         <LanguageProvider>
-          {children}
+          <SiteShell>{children}</SiteShell>
         </LanguageProvider>
       </body>
     </html>
