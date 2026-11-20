@@ -3,20 +3,21 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 import { translations, TranslationContent } from "@/translations/content";
 
-type Language = "ar" | "en";
+type Language = "en" | "ar";
 
 interface LanguageContextType {
   lang: Language;
   toggleLang: () => void;
   setLang: (l: Language) => void;
   t: TranslationContent;
-  dir: "rtl" | "ltr";
+  dir: "ltr" | "rtl";
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [lang, setLangState] = useState<Language>("ar");
+  // Default language is English as explicitly requested by user
+  const [lang, setLangState] = useState<Language>("en");
 
   useEffect(() => {
     const saved = localStorage.getItem("riyadh_movers_lang") as Language | null;
@@ -25,8 +26,10 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       document.documentElement.lang = saved;
       document.documentElement.dir = saved === "ar" ? "rtl" : "ltr";
     } else {
-      document.documentElement.lang = "ar";
-      document.documentElement.dir = "rtl";
+      // Default English
+      setLangState("en");
+      document.documentElement.lang = "en";
+      document.documentElement.dir = "ltr";
     }
   }, []);
 
@@ -38,7 +41,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   };
 
   const toggleLang = () => {
-    setLang(lang === "ar" ? "en" : "ar");
+    setLang(lang === "en" ? "ar" : "en");
   };
 
   const dir = lang === "ar" ? "rtl" : "ltr";

@@ -11,8 +11,8 @@ export const StructuredData: React.FC = () => {
       "دينا نقل عفش بالرياض",
       "Riyadh Movers Packers"
     ],
-    "image": "https://riyadhmoverspackers.com/images/hero-truck.svg",
-    "logo": "https://riyadhmoverspackers.com/images/logo.svg",
+    "image": "https://riyadhmoverspackers.com/images/hero-movers.jpg",
+    "logo": "https://riyadhmoverspackers.com/images/logo.png",
     "telephone": "+966530328860",
     "url": "https://riyadhmoverspackers.com",
     "priceRange": "$$",

@@ -20,30 +20,29 @@ const tajawal = Tajawal({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://riyadhmoverspackers.com"),
-  title: "شركة نقل عفش بالرياض | دينا نقل اثاث مع الفك والتركيب والتغليف 24 ساعة",
+  title: "Riyadh Movers & Packers | Reliable House & Office Relocation in Riyadh",
   description:
-    "افضل شركة نقل عفش بالرياض، خدمات نقل اثاث احترافية مع الفك والتركيب، تغليف شامل، دينا نقل مجهزة ومغلقة، فنيين ونجارين محترفين لنقل الفلل والشقق والمكاتب في كافة احياء الرياض وخارجها بأرخص الاسعار.",
+    "Leading movers and packers in Riyadh, Saudi Arabia. Villa, apartment & office relocation with master carpenters, multi-layer packing, closed Dyna trucks, and AC installation. 24/7 service across all Riyadh districts.",
   keywords: [
+    "movers and packers in riyadh",
+    "riyadh packers movers",
+    "furniture moving riyadh",
+    "house shifting riyadh",
+    "dyna moving truck riyadh",
+    "best moving company in riyadh",
+    "cheap movers riyadh",
+    "furniture dismantling and assembly riyadh",
     "نقل عفش بالرياض",
     "شركة نقل اثاث بالرياض",
     "دينا نقل عفش بالرياض",
     "ارخص شركة نقل عفش بالرياض",
-    "افضل شركة نقل اثاث بالرياض",
     "نقل اثاث مع الفك والتركيب",
-    "تغليف اثاث بالرياض",
-    "ونيت نقل عفش بالرياض",
     "نقل عفش شمال الرياض",
     "نقل عفش شرق الرياض",
-    "نقل عفش غرب الرياض",
-    "نقل عفش جنوب الرياض",
-    "movers and packers in riyadh",
-    "furniture moving riyadh",
-    "house shifting riyadh",
-    "office relocation riyadh",
   ],
-  authors: [{ name: "Riyadh Movers & Packers" }],
-  creator: "Riyadh Movers & Packers",
-  publisher: "Riyadh Movers & Packers",
+  authors: [{ name: "Riyadh Packers Movers" }],
+  creator: "Riyadh Packers Movers",
+  publisher: "Riyadh Packers Movers",
   formatDetection: {
     telephone: true,
     address: true,
@@ -52,32 +51,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://riyadhmoverspackers.com",
     languages: {
-      "ar-SA": "https://riyadhmoverspackers.com",
-      "en-US": "https://riyadhmoverspackers.com/?lang=en",
+      "en-US": "https://riyadhmoverspackers.com",
+      "ar-SA": "https://riyadhmoverspackers.com/?lang=ar",
     },
   },
   openGraph: {
-    title: "شركة نقل عفش بالرياض | دينا نقل اثاث مع الفك والتركيب والتغليف",
+    title: "Riyadh Packers Movers | Professional Moving & Relocation Services in Riyadh",
     description:
-      "خدمات نقل الأثاث في الرياض بأحدث الشاحنات المغلقة مع الفك والتركيب والتغليف الشامل وضمان الأمان 100%.",
+      "24/7 furniture moving, safe packing, master carpenters & enclosed Dyna trucks across all Riyadh districts. Call +966 53 032 8860.",
     url: "https://riyadhmoverspackers.com",
-    siteName: "Riyadh Movers & Packers",
-    locale: "ar_SA",
+    siteName: "Riyadh Packers Movers",
+    locale: "en_US",
     type: "website",
     images: [
       {
-        url: "/images/hero-truck.svg",
+        url: "/images/hero-movers.jpg",
         width: 1200,
         height: 630,
-        alt: "دينا نقل عفش بالرياض",
+        alt: "Riyadh Packers Movers Moving Team & Truck",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "شركة نقل عفش بالرياض | دينا نقل اثاث 24 ساعة",
-    description: "أسرع وأرخص نقل اثاث وعفش بالرياض مع الفك والتركيب والتغليف الاحترافي.",
-    images: ["/images/hero-truck.svg"],
+    title: "Riyadh Packers Movers | 24/7 Movers in Riyadh",
+    description: "Stress-free moving with professional packers, carpenters and closed Dyna trucks in Riyadh.",
+    images: ["/images/hero-movers.jpg"],
   },
   robots: {
     index: true,
@@ -98,12 +97,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" dir="rtl" className={`${cairo.variable} ${tajawal.variable}`}>
+    <html lang="en" dir="ltr" className={`${cairo.variable} ${tajawal.variable}`}>
       <head>
-        <link rel="icon" href="/images/logo.svg" type="image/svg+xml" />
+        <link rel="icon" href="/images/logo.png" type="image/png" />
         <StructuredData />
       </head>
-      <body className="antialiased selection:bg-brand-accent selection:text-slate-900">
+      <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
         <LanguageProvider>
           {children}
         </LanguageProvider>

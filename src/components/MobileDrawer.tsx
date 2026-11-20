@@ -21,7 +21,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
     <div className="fixed inset-0 z-50 lg:hidden">
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"
+        className="fixed inset-0 bg-slate-950/70 backdrop-blur-sm transition-opacity"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -33,13 +33,13 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
         } w-5/6 max-w-sm bg-white shadow-2xl flex flex-col justify-between z-10 transition-transform duration-300`}
       >
         {/* Top Header */}
-        <div className="p-4 border-b border-borderUi-subtle flex items-center justify-between">
-          <div className="w-[180px] h-[40px] relative">
+        <div className="p-4 border-b border-borderUi-subtle flex items-center justify-between bg-white">
+          <div className="w-[190px] h-[50px] relative">
             <Image
-              src="/images/logo.svg"
-              alt="نقل عفش بالرياض"
+              src="/images/logo.png"
+              alt="Riyadh Packers Movers"
               fill
-              className="object-contain"
+              className="object-contain object-left"
             />
           </div>
           <button
@@ -117,10 +117,10 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
                 toggleLang();
                 onClose();
               }}
-              className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold transition-colors"
+              className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-brand-primary text-white font-bold transition-colors"
             >
-              <Globe className="w-4 h-4 text-brand-primary" />
-              <span>{t.topBar.langName}</span>
+              <Globe className="w-4 h-4 text-brand-accent" />
+              <span>{lang === "en" ? "التبديل إلى العربية" : "Switch to English"}</span>
             </button>
           </div>
         </div>

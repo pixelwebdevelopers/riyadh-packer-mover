@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Header } from "@/components/Header";
 import { MobileDrawer } from "@/components/MobileDrawer";
 import { Hero } from "@/components/Hero";
+import { TrustSection } from "@/components/TrustSection";
 import { Services } from "@/components/Services";
 import { FleetSection } from "@/components/FleetSection";
 import { RiyadhDistricts } from "@/components/RiyadhDistricts";
@@ -31,31 +32,34 @@ export default function HomePage() {
 
       {/* Main Content Sections */}
       <main className="flex-1">
-        {/* 1. Hero with stats & quick phone/whatsapp actions */}
+        {/* 1. Hero with Real Photography & Instant CTAs */}
         <Hero />
 
-        {/* 2. Core Moving & Packing Services */}
+        {/* 2. Trust, Guarantees & Real Moving Crew */}
+        <TrustSection />
+
+        {/* 3. Core Moving & Packing Services (Real Photos) */}
         <Services />
 
-        {/* 3. Moving Fleet & Dyna Truck Specifications */}
+        {/* 4. Moving Fleet & Dyna Truck Specifications (Real Photos) */}
         <FleetSection />
 
-        {/* 4. Riyadh Local District Coverage (SEO Powerhouse) */}
+        {/* 5. Riyadh Local District Coverage with Skyline (SEO Signal) */}
         <RiyadhDistricts />
 
-        {/* 5. Interactive Pricing Estimator & WhatsApp Forwarder */}
+        {/* 6. Interactive Pricing Estimator & WhatsApp Forwarder */}
         <PricingCalculator />
 
-        {/* 6. Systematic 4-Stage Protocol */}
+        {/* 7. Systematic 4-Stage Protocol */}
         <ProcessSection />
 
-        {/* 7. Authentic Riyadh Customer Testimonials */}
+        {/* 8. Authentic Riyadh Customer Testimonials */}
         <Testimonials />
 
-        {/* 8. Comprehensive FAQ Accordion */}
+        {/* 9. Comprehensive FAQ Accordion */}
         <FaqSection />
 
-        {/* 9. Direct Contact & Booking Section */}
+        {/* 10. Direct Contact & Booking Section */}
         <ContactSection />
       </main>
 
