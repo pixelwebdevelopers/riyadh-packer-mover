@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="100%" height="100%">
+  <defs>
+    <linearGradient id="resBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="16" fill="url(#resBg)"/>
+  
+  <!-- Modern Villa Silhouette -->
+  <g transform="translate(60, 40)">
+    <polygon points="140,20 250,70 30,70" fill="#1E3A8A"/>
+    <rect x="50" y="70" width="180" height="110" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <rect x="75" y="90" width="40" height="35" rx="3" fill="#93C5FD"/>
+    <line x1="95" y1="90" x2="95" y2="125" stroke="#FFFFFF" stroke-width="2"/>
+    <line x1="75" y1="107" x2="115" y2="107" stroke="#FFFFFF" stroke-width="2"/>
+
+    <rect x="165" y="90" width="40" height="35" rx="3" fill="#93C5FD"/>
+    <line x1="185" y1="90" x2="185" y2="125" stroke="#FFFFFF" stroke-width="2"/>
+    <line x1="165" y1="107" x2="205" y2="107" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Villa Door -->
+    <rect x="120" y="130" width="40" height="50" rx="3" fill="#78350F"/>
+    <circle cx="127" cy="155" r="2.5" fill="#F59E0B"/>
+
+    <!-- Moving Box in Front -->
+    <polygon points="190,140 230,125 260,140 220,155" fill="#F59E0B"/>
+    <polygon points="190,140 220,155 220,180 190,165" fill="#D97706"/>
+    <polygon points="220,155 260,140 260,165 220,180" fill="#B45309"/>
+  </g>
+</svg>

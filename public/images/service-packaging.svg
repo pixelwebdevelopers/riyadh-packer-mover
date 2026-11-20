@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="100%" height="100%">
+  <defs>
+    <linearGradient id="packBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0FDF4"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="16" fill="url(#packBg)"/>
+  
+  <!-- Bubble Wrap Roll & Reinforced Heavy Corrugated Boxes -->
+  <g transform="translate(70, 40)">
+    <!-- Bubble Wrap Cylinder -->
+    <ellipse cx="60" cy="80" rx="40" ry="60" fill="#93C5FD" opacity="0.85"/>
+    <path d="M60 20 L160 35 L160 155 L60 140 Z" fill="#BFDBFE" opacity="0.6"/>
+    <ellipse cx="160" cy="95" rx="40" ry="60" fill="#60A5FA"/>
+
+    <!-- Bubble Dots Pattern -->
+    <g fill="#FFFFFF" opacity="0.8">
+      <circle cx="140" cy="65" r="4"/><circle cx="160" cy="65" r="4"/><circle cx="180" cy="70" r="4"/>
+      <circle cx="140" cy="85" r="4"/><circle cx="160" cy="85" r="4"/><circle cx="180" cy="90" r="4"/>
+      <circle cx="140" cy="105" r="4"/><circle cx="160" cy="105" r="4"/><circle cx="180" cy="110" r="4"/>
+      <circle cx="140" cy="125" r="4"/><circle cx="160" cy="125" r="4"/><circle cx="175" cy="125" r="4"/>
+    </g>
+
+    <!-- Corrugated Box In Front -->
+    <g transform="translate(120, 70)">
+      <polygon points="20,40 70,20 120,40 70,60" fill="#D97706"/>
+      <polygon points="20,40 70,60 70,120 20,100" fill="#B45309"/>
+      <polygon points="70,60 120,40 120,100 70,120" fill="#92400E"/>
+      <!-- Fragile Shield Icon -->
+      <circle cx="45" cy="80" r="10" fill="#FEF3C7"/>
+      <path d="M45 74 L45 84 M45 78 L49 74" stroke="#B45309" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

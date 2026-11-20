@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="truckBodyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="cabinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accentStripe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Ground Plane & Riyadh Road -->
+  <ellipse cx="400" cy="460" rx="360" ry="25" fill="#E2E8F0" opacity="0.6"/>
+  <rect x="50" y="450" width="700" height="8" rx="4" fill="#CBD5E1"/>
+
+  <!-- Main Enclosed Dyna Truck -->
+  <g filter="url(#shadow)">
+    <!-- Cargo Box (Enclosed Moving Container) -->
+    <rect x="120" y="150" width="410" height="260" rx="8" fill="url(#truckBodyGrad)" stroke="#CBD5E1" stroke-width="2"/>
+    
+    <!-- Cargo Box Structural Panels -->
+    <line x1="220" y1="150" x2="220" y2="410" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="325" y1="150" x2="325" y2="410" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="430" y1="150" x2="430" y2="410" stroke="#E2E8F0" stroke-width="2"/>
+    
+    <!-- Top & Bottom Frame Rails -->
+    <rect x="115" y="145" width="420" height="12" rx="3" fill="#64748B"/>
+    <rect x="115" y="405" width="420" height="14" rx="3" fill="#334155"/>
+
+    <!-- Dynamic Brand Decal & Graphics on Cargo Container -->
+    <path d="M120 300 L530 260 L530 290 L120 330 Z" fill="url(#accentStripe)"/>
+    <rect x="120" y="335" width="410" height="8" fill="#1E3A8A"/>
+
+    <!-- Realistic Typography on Cargo Box -->
+    <text x="325" y="225" font-family="'Cairo', sans-serif" font-weight="900" font-size="28" fill="#1E3A8A" text-anchor="middle">
+      نقل عفش بالرياض • دينا مجهزة
+    </text>
+    <text x="325" y="252" font-family="'Tajawal', sans-serif" font-weight="800" font-size="15" fill="#D97706" text-anchor="middle" letter-spacing="2">
+      RIYADH MOVERS &amp; PACKERS 24/7
+    </text>
+    <text x="325" y="380" font-family="'Tajawal', sans-serif" font-weight="800" font-size="18" fill="#0F172A" text-anchor="middle" dir="ltr">
+      📞 0530328860
+    </text>
+
+    <!-- Truck Cabin (Front) -->
+    <path d="M530 220 L610 220 Q650 220 670 260 L710 330 Q725 355 725 380 L725 410 L530 410 Z" fill="url(#cabinGrad)"/>
+    
+    <!-- Windshield & Side Window -->
+    <path d="M605 235 L645 235 Q658 235 668 255 L692 305 Q696 315 688 315 L605 315 Z" fill="#93C5FD" opacity="0.9"/>
+    <!-- Window Glare Reflection -->
+    <path d="M620 240 L640 240 L675 310 L655 310 Z" fill="#FFFFFF" opacity="0.35"/>
+
+    <!-- Front Grille & Headlights -->
+    <rect x="715" y="360" width="12" height="30" rx="3" fill="#F8FAFC" stroke="#94A3B8"/>
+    <circle cx="721" cy="375" r="4" fill="#FEF08A"/>
+    <rect x="670" y="370" width="45" height="18" rx="3" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+    <line x1="675" y1="375" x2="710" y2="375" stroke="#94A3B8" stroke-width="1.5"/>
+    <line x1="675" y1="380" x2="710" y2="380" stroke="#94A3B8" stroke-width="1.5"/>
+
+    <!-- Bumper & Steps -->
+    <rect x="525" y="410" width="205" height="16" rx="4" fill="#1E293B"/>
+    <rect x="560" y="390" width="30" height="6" rx="2" fill="#94A3B8"/>
+
+    <!-- Undercarriage Chassis -->
+    <rect x="140" y="415" width="400" height="15" fill="#334155"/>
+    <!-- Fuel Tank & Toolbox -->
+    <rect x="350" y="420" width="70" height="24" rx="4" fill="#64748B" stroke="#475569"/>
+    <rect x="250" y="422" width="50" height="20" rx="3" fill="#475569"/>
+
+    <!-- Wheels (Double rear, single front) -->
+    <!-- Rear Wheel 1 -->
+    <g transform="translate(200, 435)">
+      <circle cx="0" cy="0" r="42" fill="#1E293B"/>
+      <circle cx="0" cy="0" r="28" fill="#475569"/>
+      <circle cx="0" cy="0" r="16" fill="#94A3B8"/>
+      <circle cx="0" cy="0" r="6" fill="#F59E0B"/>
+      <!-- Wheel lugs -->
+      <circle cx="0" cy="-11" r="2" fill="#F8FAFC"/>
+      <circle cx="10" cy="-4" r="2" fill="#F8FAFC"/>
+      <circle cx="7" cy="9" r="2" fill="#F8FAFC"/>
+      <circle cx="-7" cy="9" r="2" fill="#F8FAFC"/>
+      <circle cx="-10" cy="-4" r="2" fill="#F8FAFC"/>
+    </g>
+
+    <!-- Rear Wheel 2 -->
+    <g transform="translate(290, 435)">
+      <circle cx="0" cy="0" r="42" fill="#1E293B"/>
+      <circle cx="0" cy="0" r="28" fill="#475569"/>
+      <circle cx="0" cy="0" r="16" fill="#94A3B8"/>
+      <circle cx="0" cy="0" r="6" fill="#F59E0B"/>
+      <!-- Wheel lugs -->
+      <circle cx="0" cy="-11" r="2" fill="#F8FAFC"/>
+      <circle cx="10" cy="-4" r="2" fill="#F8FAFC"/>
+      <circle cx="7" cy="9" r="2" fill="#F8FAFC"/>
+      <circle cx="-7" cy="9" r="2" fill="#F8FAFC"/>
+      <circle cx="-10" cy="-4" r="2" fill="#F8FAFC"/>
+    </g>
+
+    <!-- Front Wheel -->
+    <g transform="translate(635, 435)">
+      <circle cx="0" cy="0" r="42" fill="#1E293B"/>
+      <circle cx="0" cy="0" r="28" fill="#475569"/>
+      <circle cx="0" cy="0" r="16" fill="#94A3B8"/>
+      <circle cx="0" cy="0" r="6" fill="#F59E0B"/>
+      <!-- Wheel lugs -->
+      <circle cx="0" cy="-11" r="2" fill="#F8FAFC"/>
+      <circle cx="10" cy="-4" r="2" fill="#F8FAFC"/>
+      <circle cx="7" cy="9" r="2" fill="#F8FAFC"/>
+      <circle cx="-7" cy="9" r="2" fill="#F8FAFC"/>
+      <circle cx="-10" cy="-4" r="2" fill="#F8FAFC"/>
+    </g>
+  </g>
+
+  <!-- Clean Moving Boxes in foreground -->
+  <g transform="translate(60, 360)">
+    <!-- Box 1 -->
+    <polygon points="20,40 70,25 110,45 60,60" fill="#D97706"/>
+    <polygon points="20,40 60,60 60,110 20,90" fill="#B45309"/>
+    <polygon points="60,60 110,45 110,95 60,110" fill="#92400E"/>
+    <text x="65" y="85" font-family="'Cairo', sans-serif" font-size="10" font-weight="700" fill="#FEF3C7">أثاث</text>
+    <!-- Tape -->
+    <polygon points="40,32 50,30 90,47 80,51" fill="#FEF3C7" opacity="0.8"/>
+  </g>
+
+  <g transform="translate(20, 400)">
+    <!-- Box 2 Fragile -->
+    <polygon points="25,30 65,18 95,35 55,47" fill="#F59E0B"/>
+    <polygon points="25,30 55,47 55,85 25,68" fill="#D97706"/>
+    <polygon points="55,47 95,35 95,73 55,85" fill="#B45309"/>
+    <!-- Fragile Icon -->
+    <path d="M40 50 L40 65 M40 55 L45 50" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+/**
+ * ==============================================================================
+ * RIYADH MOVERS & PACKERS - THEME COLOR SCHEME CONFIGURATION
+ * ==============================================================================
+ * To change the entire website color scheme in 1 go, simply change the hex values below!
+ * 
+ * You can also pick one of the PRESETS provided at the bottom of this file.
+ */
+
+:root {
+  /* --- PRIMARY BRAND COLOR (Buttons, Header Accents, Badges) --- */
+  --brand-primary: #1E3A8A;         /* Primary Royal Blue (Trust & Security) */
+  --brand-primary-hover: #172554;   /* Darker Shade on Hover */
+  --brand-primary-light: #3B82F6;   /* Lighter Blue Accent */
+  --brand-primary-subtle: #EFF6FF;  /* Very light tint for backgrounds */
+
+  /* --- SECONDARY & HIGHLIGHT COLOR (CTAs, Badges, Stars, Highlights) --- */
+  --brand-accent: #F59E0B;          /* Vibrant Amber Gold / Moving Yellow */
+  --brand-accent-hover: #D97706;    /* Deep Gold on Hover */
+  --brand-accent-light: #FEF3C7;    /* Soft Amber Glow */
+  --brand-accent-text: #78350F;     /* Dark Amber for legible text on light */
+
+  /* --- ACTION BUTTONS (Direct Call & WhatsApp) --- */
+  --action-call: #0284C7;           /* Sky Blue for Direct Call */
+  --action-call-hover: #0369A1;
+  --action-whatsapp: #25D366;       /* Official WhatsApp Green */
+  --action-whatsapp-hover: #1EBE5D;
+
+  /* --- NEUTRAL BACKGROUNDS --- */
+  --bg-page: #FFFFFF;               /* Clean Main Page Background */
+  --bg-section-alt: #F8FAFC;        /* Light Slate Tint for alternating sections */
+  --bg-dark: #0F172A;               /* Dark Slate Navy for Topbar, Footer & Hero accents */
+  --bg-dark-card: #1E293B;          /* Dark card surface */
+  --bg-card: #FFFFFF;               /* Standard White Card */
+
+  /* --- BORDERS & DIVIDERS --- */
+  --border-subtle: #E2E8F0;         /* Card & Section Borders */
+  --border-focus: #3B82F6;          /* Input Active Border */
+
+  /* --- TYPOGRAPHY COLORS --- */
+  --text-main: #0F172A;             /* High Contrast Charcoal for Main Headings & Body */
+  --text-body: #334155;             /* Readable Medium Gray for long paragraphs */
+  --text-muted: #64748B;            /* Subdued Slate for Captions & Timestamps */
+  --text-inverted: #FFFFFF;         /* White Text for Dark Backgrounds */
+  --text-accent: #D97706;           /* Accent colored text */
+
+  /* --- TRUST / RATING --- */
+  --rating-star: #FBBF24;           /* Warm Star Yellow */
+  --badge-trust-bg: #ECFDF5;        /* Light Mint */
+  --badge-trust-text: #065F46;      /* Deep Forest Green */
+}
+
+/* 
+ * ==============================================================================
+ * QUICK-SWAP COLOR PALETTE PRESETS (Uncomment one to change the entire aesthetic)
+ * ==============================================================================
+ * 
+ * PRESET A: INDUSTRIAL LOGISTICS (Safety Orange & Navy)
+ *   --brand-primary: #0F172A;
+ *   --brand-accent: #EA580C;
+ *   --brand-accent-hover: #C2410C;
+ * 
+ * PRESET B: SAUDI ROYAL (Emerald Green & Heritage Gold)
+ *   --brand-primary: #064E3B;
+ *   --brand-accent: #D97706;
+ *   --brand-accent-hover: #B45309;
+ * 
+ * PRESET C: MODERN EXPRESS (Vibrant Indigo & Electric Cyan)
+ *   --brand-primary: #4338CA;
+ *   --brand-accent: #06B6D4;
+ *   --brand-accent-hover: #0891B2;
+ */
