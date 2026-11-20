@@ -104,8 +104,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                 />
               </div>
             </Link>
-            {/* Divider visible on mobile/tablet matching mockup */}
-            <div className="hidden xs:block xl:hidden h-8 w-[1.5px] bg-slate-200 ms-1" />
+            {/* Divider visible on tablet matching mockup */}
+            <div className="hidden md:block xl:hidden h-8 w-[1.5px] bg-slate-200 ms-1" />
           </div>
 
           {/* Desktop Navigation Links */}
@@ -271,7 +271,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               <span>{lang === "en" ? "عربي" : "EN"}</span>
             </button>
 
-            {/* Green WhatsApp Pill Button */}
+            {/* Green WhatsApp Pill Button (Desktop/Tablet only; hidden on mobile since fixed bottom bar handles mobile WhatsApp) */}
             <a
               href={`https://wa.me/${phoneRaw}?text=${encodeURIComponent(
                 lang === "ar"
@@ -280,7 +280,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs sm:text-sm font-bold px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-sm transition-all transform hover:-translate-y-0.5"
+              className="hidden md:inline-flex items-center gap-1.5 sm:gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs sm:text-sm font-bold px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-sm transition-all transform hover:-translate-y-0.5"
             >
               <WhatsAppIcon className="w-4 h-4 text-white" />
               <span>WhatsApp</span>
