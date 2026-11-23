@@ -4,6 +4,7 @@ import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { StructuredData } from "@/components/StructuredData";
 import { SiteShell } from "@/components/SiteShell";
+import { SITE_CONFIG, getLanguageAlternates } from "@/config/site";
 
 const cairo = Cairo({
   subsets: ["arabic", "latin"],
@@ -20,27 +21,10 @@ const tajawal = Tajawal({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://riyadhmoverspackers.com"),
+  metadataBase: new URL(SITE_CONFIG.baseUrl),
   title: "Riyadh Movers & Packers | Reliable House & Office Relocation in Riyadh",
   description:
     "Leading movers and packers in Riyadh, Saudi Arabia. Villa, apartment & office relocation with master carpenters, multi-layer packing, closed Dyna trucks, and AC installation. 24/7 service across all Riyadh districts.",
-  keywords: [
-    "movers and packers in riyadh",
-    "riyadh packers movers",
-    "furniture moving riyadh",
-    "house shifting riyadh",
-    "dyna moving truck riyadh",
-    "best moving company in riyadh",
-    "cheap movers riyadh",
-    "furniture dismantling and assembly riyadh",
-    "نقل عفش بالرياض",
-    "شركة نقل اثاث بالرياض",
-    "دينا نقل عفش بالرياض",
-    "ارخص شركة نقل عفش بالرياض",
-    "نقل اثاث مع الفك والتركيب",
-    "نقل عفش شمال الرياض",
-    "نقل عفش شرق الرياض",
-  ],
   authors: [{ name: "Riyadh Packers Movers" }],
   creator: "Riyadh Packers Movers",
   publisher: "Riyadh Packers Movers",
@@ -49,18 +33,12 @@ export const metadata: Metadata = {
     address: true,
     email: true,
   },
-  alternates: {
-    canonical: "https://riyadhmoverspackers.com",
-    languages: {
-      "en-US": "https://riyadhmoverspackers.com",
-      "ar-SA": "https://riyadhmoverspackers.com/?lang=ar",
-    },
-  },
+  alternates: getLanguageAlternates("", "en"),
   openGraph: {
     title: "Riyadh Packers Movers | Professional Moving & Relocation Services in Riyadh",
     description:
       "24/7 furniture moving, safe packing, master carpenters & enclosed Dyna trucks across all Riyadh districts. Call +966 53 032 8860.",
-    url: "https://riyadhmoverspackers.com",
+    url: SITE_CONFIG.baseUrl,
     siteName: "Riyadh Packers Movers",
     locale: "en_US",
     type: "website",
@@ -90,6 +68,15 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
 };
 
 export default function RootLayout({
@@ -100,10 +87,12 @@ export default function RootLayout({
   return (
     <html lang="en" dir="ltr" className={`${cairo.variable} ${tajawal.variable}`}>
       <head>
-        <link rel="icon" href="/images/logo.png" type="image/png" />
-        <StructuredData />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/icon.png" type="image/png" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
       </head>
       <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
+        <StructuredData />
         <LanguageProvider>
           <SiteShell>{children}</SiteShell>
         </LanguageProvider>

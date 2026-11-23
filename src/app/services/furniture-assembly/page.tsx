@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { ServiceDetailTemplate } from "@/components/ServiceDetailTemplate";
 import { servicesData } from "@/data/pagesContent";
+import { getLanguageAlternates } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Furniture Dismantling & Assembly Riyadh | Master Carpenters & Handymen",
@@ -16,9 +17,7 @@ export const metadata: Metadata = {
     "فك وتركيب مطابخ بالرياض",
     "نجار بالرياض شاطر",
   ],
-  alternates: {
-    canonical: "https://riyadhmoverspackers.com/services/furniture-assembly",
-  },
+  alternates: getLanguageAlternates("/services/furniture-assembly", "en"),
 };
 
 export default function FurnitureAssemblyPage() {

@@ -1,30 +1,25 @@
 import { Metadata } from "next";
 import { ServiceDetailTemplate } from "@/components/ServiceDetailTemplate";
 import { servicesData } from "@/data/pagesContent";
+import { getLanguageAlternates } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Split AC Disconnection & Installation Riyadh | HVAC Technicians",
+  title: "Split AC Removal & Installation Riyadh | Certified HVAC Technicians",
   description:
-    "Expert split and window AC uninstallation, relocation, and installation services in Riyadh. Copper pipe extensions, Freon gas top-up, deep coil washing, and cooling testing. Call 0530328860.",
+    "Professional split AC dismantling, copper piping extension, freon gas lock, cleaning, and reinstallation in Riyadh. Fast 1-day turnaround with certified HVAC technicians. Call 0530328860.",
   keywords: [
     "split ac installation riyadh",
-    "ac uninstallation riyadh",
+    "ac removal and fitting riyadh",
     "hvac technician riyadh",
-    "freon gas topup riyadh",
+    "freon gas refill riyadh",
     "فك وتركيب مكيفات سبليت بالرياض",
-    "فني تكييف بالرياض",
-    "تعبئة فريون مكيف سبليت",
-    "نقل مكيفات بالرياض",
+    "فني مكيفات سبليت بالرياض",
+    "تعبئة فريون مكيفات بالرياض",
+    "صيانة مكيفات سبليت",
   ],
-  alternates: {
-    canonical: "https://riyadhmoverspackers.com/services/ac-installation-removal",
-  },
+  alternates: getLanguageAlternates("/services/ac-installation-removal", "en"),
 };
 
 export default function AcInstallationRemovalPage() {
-  return (
-    <ServiceDetailTemplate
-      service={servicesData["ac-installation-removal"]}
-    />
-  );
+  return <ServiceDetailTemplate service={servicesData["ac-installation-removal"]} />;
 }

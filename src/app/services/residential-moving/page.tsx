@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { ServiceDetailTemplate } from "@/components/ServiceDetailTemplate";
 import { servicesData } from "@/data/pagesContent";
+import { getLanguageAlternates } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Villa & Apartment Moving in Riyadh | Safe Household Relocation",
@@ -16,9 +17,7 @@ export const metadata: Metadata = {
     "شركة نقل منازل بالرياض",
     "دينا نقل اثاث بالرياض",
   ],
-  alternates: {
-    canonical: "https://riyadhmoverspackers.com/services/residential-moving",
-  },
+  alternates: getLanguageAlternates("/services/residential-moving", "en"),
 };
 
 export default function ResidentialMovingPage() {

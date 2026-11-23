@@ -30,8 +30,8 @@ export const Hero: React.FC = () => {
             </span>
           </div>
 
-          {/* Main Headline */}
-          <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-[1.18] mb-2.5">
+          {/* Main Headline (Semantic H2 on mobile to guarantee exactly 1 H1 per page for SEO) */}
+          <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-[1.18] mb-2.5">
             {lang === "ar" ? (
               <>
                 شركة نقل عفش <br />
@@ -43,7 +43,7 @@ export const Hero: React.FC = () => {
                 Packers <span className="text-[#F5A623]">in Riyadh</span>
               </>
             )}
-          </h1>
+          </h2>
 
           {/* Paragraph */}
           <p className="text-slate-200 text-xs sm:text-sm leading-relaxed mb-4 max-w-md mx-auto">

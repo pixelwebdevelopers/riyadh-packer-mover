@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { AboutPageContent } from "./AboutPageContent";
+import { getLanguageAlternates } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "About Riyadh Packers Movers | 15+ Years Relocation Excellence",
@@ -13,9 +14,7 @@ export const metadata: Metadata = {
     "افضل شركة نقل اثاث بالرياض",
     "شركة نقل عفش مضمونة ومجربة",
   ],
-  alternates: {
-    canonical: "https://riyadhmoverspackers.com/about",
-  },
+  alternates: getLanguageAlternates("/about", "en"),
 };
 
 export default function AboutPage() {

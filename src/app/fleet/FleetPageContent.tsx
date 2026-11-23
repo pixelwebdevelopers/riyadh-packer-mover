@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import {
   Truck,
@@ -11,6 +11,10 @@ import {
   Clock,
   Phone,
   Sparkles,
+  AlertTriangle,
+  HelpCircle,
+  Calendar,
+  Layers,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
@@ -29,8 +33,8 @@ export const FleetPageContent: React.FC = () => {
         ar: "دينا جامبو مقفلة ومبطنة (كبيرة 6 متر)",
       },
       capacity: {
-        en: "Payload up to 5 Tons / 6.0m Box Length",
-        ar: "حمولة حتى 5 أطنان / طول الصندوق 6 أمتار",
+        en: "Payload up to 4.5 Tons / ~33.1 m³ Cargo Volume",
+        ar: "حمولة حتى 4.5 أطنان / سعة 33 متر مكعب",
       },
       idealFor: {
         en: "Complete villas, multi-bedroom penthouses, large corporate offices",
@@ -43,7 +47,7 @@ export const FleetPageContent: React.FC = () => {
           "Insulated thermal roof eliminates Riyadh summer heat transfer",
           "Padded fabric internal side-lining prevents wood friction & scratches",
           "Heavy steel ratchet tie-down rails along full box length",
-          "Accompanied by a 4 to 6 member crew of carpenters and loaders",
+          "Accompanied by a 4 to 6 member crew of master carpenters and loaders",
         ],
         ar: [
           "سقف معزول حرارياً يمنع وصول حرارة الصيف القاسية للأثاث",
@@ -59,8 +63,8 @@ export const FleetPageContent: React.FC = () => {
         ar: "دينا متوسطة مقفلة (ستاندرد 4.5 متر)",
       },
       capacity: {
-        en: "Payload up to 3 Tons / 4.5m Box Length",
-        ar: "حمولة حتى 3 أطنان / طول الصندوق 4.5 متر",
+        en: "Payload up to 3.0 Tons / ~20.8 m³ Cargo Volume",
+        ar: "حمولة حتى 3 أطنان / سعة 21 متر مكعب",
       },
       idealFor: {
         en: "2 to 4 bedroom apartments, standard household contents",
@@ -100,18 +104,45 @@ export const FleetPageContent: React.FC = () => {
       tag: { en: "Express Dispatch", ar: "توصيل سريع" },
       specs: {
         en: [
-          "Rapid 15–20 minute on-demand arrival across central and northern Riyadh",
-          "Equipped with heavy-duty waterproof tarpaulins and tie straps",
-          "Highly economical price point for quick single-item transit",
-          "Includes driver and helper to assist with loading and setup",
+          "Fast dispatch within 20 minutes across central & northern Riyadh",
+          "Protective tarpaulin & heavy bungee tie-downs included",
+          "Ideal for single bulky pieces like refrigerators, sofas, or washers",
+          "Accompanied by driver and 1 helper for quick loading",
         ],
         ar: [
-          "سرعة وصول فورية خلال 15 إلى 20 دقيقة في شمال ووسط الرياض",
-          "مجهز بشراع متين عازل للماء ومقاوم للرياح وأحزمة تثبيت قوية",
-          "سعر اقتصادي جداً ومناسب لنقل قطع الأثاث الفردية والأجهزة",
-          "يشمل سائق ومساعد محترف للمساعدة في التحميل والتنزيل الفوري",
+          "سرعة وصول استثنائية خلال 20 دقيقة بأحياء شمال ووسط الرياض",
+          "تغطية بطرابيل متينة وأحزمة ربط قوية لحماية الأغراض المنقولة",
+          "مثالي لنقل قطعة منفردة مثل ثلاجة، كنب مجلس، أو غسالة ملابس",
+          "يشمل السائق مع عامل للمساعدة في التحميل والتنزيل الفوري",
         ],
       },
+    },
+  ];
+
+  const sizingTable = [
+    {
+      homeSize: { en: "Studio / 1 Room", ar: "استوديو / غرفة واحدة" },
+      items: { en: "Bed, wardrobe, small sofa, 5-8 boxes", ar: "سرير، دولاب، كنب صغير، 5-8 كراتين" },
+      recommended: { en: "Express Wanait or 3.5m Dyna", ar: "ونيت نقل سريع أو دينا 3.5م" },
+      crew: { en: "2 Laborers", ar: "2 عمال" },
+    },
+    {
+      homeSize: { en: "2-Bedroom Apartment", ar: "شقة غرفتين وصالة" },
+      items: { en: "2 Bedrooms, living room, fridge, washer, 15 boxes", ar: "غرفتي نوم، صالة، ثلاجة، غسالة، 15 كرتون" },
+      recommended: { en: "Standard 4.5m Closed Dyna", ar: "دينا مقفلة 4.5 متر" },
+      crew: { en: "1 Carpenter + 3 Laborers", ar: "نجار + 3 عمال" },
+    },
+    {
+      homeSize: { en: "3-Bedroom Apartment", ar: "شقة 3 غرف وصالة" },
+      items: { en: "3 Bedrooms, majlis, kitchen, appliances, 25+ boxes", ar: "3 غرف، مجلس، مطبخ، أجهزة، 25+ كرتون" },
+      recommended: { en: "Jumbo 6.0m Dyna (or 2x 4.5m)", ar: "دينا جامبو 6 متر (أو سيارتين 4.5م)" },
+      crew: { en: "1-2 Carpenters + 4 Laborers", ar: "1-2 نجارين + 4 عمال" },
+    },
+    {
+      homeSize: { en: "4-Bedroom Villa / Duplex", ar: "فيلا 4 غرف / دبلكس" },
+      items: { en: "Full villa contents, multi-majlis, kitchen, outdoor items", ar: "أثاث فيلا كامل، مجالس متعددة، مطبخ، غرف نوم" },
+      recommended: { en: "2x Jumbo 6.0m Dynas (Convoy)", ar: "شاحنتين جامبو 6 متر (قافلة)" },
+      crew: { en: "2 Carpenters + 6 Laborers", ar: "2 نجارين + 6 عمال" },
     },
   ];
 
@@ -120,151 +151,236 @@ export const FleetPageContent: React.FC = () => {
       <Breadcrumb
         items={[
           {
-            name: { en: "Our Moving Fleet", ar: "أسطول سيارات دينا النقل" },
+            name: { en: "Our Fleet", ar: "أسطول النقل" },
           },
         ]}
       />
 
       <PageHero
         badge={{
-          en: "Modern Closed & Insulated Relocation Vehicles",
-          ar: "أسطول حديث ومجهز بالكامل لنقل العفش بأمان",
+          en: "All-Enclosed Padded Dyna Fleet",
+          ar: "أسطول متكامل من شاحنات الدينا المقفلة والمجهزة",
         }}
         title={{
-          en: "Dyna Moving Trucks & Vehicles in Riyadh",
-          ar: "أسطول سيارات وشاحنات دينا نقل العفش بالرياض",
+          en: "Riyadh Moving Trucks & Dyna Fleet",
+          ar: "أسطول سيارات دينا نقل العفش بالرياض",
         }}
         subtitle={{
-          en: "Clean, weatherproof, and padded Dyna box trucks engineered to protect your furnishings from Riyadh's harsh desert environment and road conditions.",
-          ar: "نمتلك أسطولاً متطوراً من سيارات الدينا المقفلة والمجهزة خصيصاً لحماية الأثاث من حرارة شمس الرياض والغبار ومطبات الطريق؛ متوفرة على مدار 24 ساعة.",
+          en: "Modern, weatherproof box trucks engineered specifically for Saudi conditions. Thermal roof insulation, padded interior walls, and heavy tie-down security.",
+          ar: "شاحنات حديثة ومقفلة مصممة خصيصاً لتحمل أجواء الرياض؛ مزودة بعزل حراري للأسطح، بطانات داخلية واقية، ومثبتات قوية لمنع أي اهتزاز للأثاث.",
         }}
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14 sm:py-20 space-y-16">
         
-        {/* Vehicles Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+        {/* Vehicles Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {vehicles.map((v, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1 hover:border-[#F5A623]"
+              className="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
             >
               <div>
-                <div className="relative w-full h-56 bg-slate-100 overflow-hidden">
+                <div className="relative h-60 w-full bg-slate-100 overflow-hidden">
                   <Image
                     src={v.image}
                     alt={v.name[lang]}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#002B49]/70 via-transparent to-transparent" />
-                  <span className="absolute top-4 end-4 px-3 py-1 rounded-full text-xs font-black bg-[#F5A623] text-[#002B49] shadow-md">
+                  <div className="absolute top-4 right-4 bg-[#002B49] text-[#F5A623] px-3 py-1 rounded-full text-xs font-black shadow-md">
                     {v.tag[lang]}
-                  </span>
+                  </div>
                 </div>
 
-                <div className="p-6 space-y-4">
-                  <h2 className="text-xl font-black text-slate-900 group-hover:text-[#002B49] transition-colors">
-                    {v.name[lang]}
-                  </h2>
-
-                  <div className="space-y-2 text-xs font-bold text-slate-700 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                    <p className="flex items-center gap-2 text-[#002B49]">
-                      <Gauge className="w-4 h-4 text-[#F5A623]" />
-                      <span>{v.capacity[lang]}</span>
-                    </p>
-                    <p className="flex items-center gap-2 text-slate-600">
-                      <Box className="w-4 h-4 text-emerald-600" />
-                      <span>{v.idealFor[lang]}</span>
+                <div className="p-6 sm:p-7 space-y-4">
+                  <div>
+                    <h2 className="text-xl font-black text-[#002B49] group-hover:text-[#F5A623] transition-colors">
+                      {v.name[lang]}
+                    </h2>
+                    <p className="text-xs font-bold text-[#F5A623] mt-1">
+                      {v.capacity[lang]}
                     </p>
                   </div>
 
-                  <div className="pt-2">
-                    <p className="text-xs font-extrabold text-slate-800 uppercase tracking-wider mb-2.5">
-                      {lang === "ar" ? "المواصفات والتجهيزات:" : "Key Specifications:"}
-                    </p>
-                    <ul className="space-y-2">
-                      {v.specs[lang].map((spec, sIdx) => (
-                        <li key={sIdx} className="text-xs text-slate-600 flex items-start gap-2">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
-                          <span>{spec}</span>
-                        </li>
-                      ))}
-                    </ul>
+                  <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-100 text-xs text-slate-700">
+                    <span className="font-bold text-[#002B49] block mb-1">
+                      {lang === "ar" ? "الاستخدام الأنسب:" : "Recommended For:"}
+                    </span>
+                    {v.idealFor[lang]}
+                  </div>
+
+                  <div className="space-y-2 pt-2">
+                    <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
+                      {lang === "ar" ? "المواصفات والتجهيزات:" : "Key Technical Features:"}
+                    </span>
+                    {v.specs[lang].map((spec, sIdx) => (
+                      <div key={sIdx} className="flex items-start gap-2 text-xs text-slate-600">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                        <span>{spec}</span>
+                      </div>
+                    ))}
                   </div>
                 </div>
               </div>
 
-              <div className="p-6 pt-0 space-y-2">
-                <a
-                  href={`tel:+${phoneRaw}`}
-                  className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#002B49] hover:bg-[#001D33] text-white text-xs font-black transition-all shadow-sm"
-                  dir="ltr"
-                >
-                  <Phone className="w-4 h-4 text-[#F5A623]" />
-                  <span>{lang === "ar" ? "حجز هذه الشاحنة بالاتصال" : "Book Truck By Phone"}</span>
-                </a>
-
+              <div className="p-6 sm:p-7 pt-0">
                 <a
                   href={`https://wa.me/${phoneRaw}?text=${encodeURIComponent(
                     lang === "ar"
                       ? `السلام عليكم، أرغب بحجز شاحنة: ${v.name.ar}`
-                      : `Hello, I want to book the: ${v.name.en}`
+                      : `Hello, I would like to book: ${v.name.en}`
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold transition-all shadow-xs"
+                  className="w-full py-3 px-4 rounded-xl bg-[#002B49] hover:bg-[#F5A623] hover:text-[#002B49] text-white font-black text-xs transition-colors flex items-center justify-center gap-2 shadow-sm"
                 >
-                  <WhatsAppIcon className="w-4 h-4 text-white" />
-                  <span>{lang === "ar" ? "طلب عرض سعر واتساب" : "Inquire on WhatsApp"}</span>
+                  <WhatsAppIcon className="w-4 h-4 text-white group-hover:text-[#002B49]" />
+                  <span>{lang === "ar" ? "طلب حجز هذه الشاحنة" : "Book This Truck"}</span>
                 </a>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Why Closed Box Trucks Are Critical in Riyadh */}
-        <div className="bg-[#002B49] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
-          <div className="max-w-3xl space-y-4 relative z-10">
-            <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold bg-[#F5A623] text-[#002B49]">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>{lang === "ar" ? "أمان بنسبة 100%" : "Complete Transit Security"}</span>
-            </span>
-            <h3 className="text-2xl sm:text-4xl font-black text-white">
-              {lang === "ar"
-                ? "لماذا نستخدم سيارات دينا مقفلة فقط لنقل أثاثك؟"
-                : "Why We Operate Exclusively Closed Padded Trucks in Riyadh"}
-            </h3>
-            <p className="text-slate-200 text-xs sm:text-base leading-relaxed">
-              {lang === "ar"
-                ? "إن استخدام الشاحنات المفتوحة في الرياض يعرض المفروشات والمراتب للغبار وأشعة الشمس الحارقة وعوادم السيارات على الطرق الدائرية. شاحناتنا المقفلة والمبطنة توفر حماية فائقة تمنع أي ضرر بيئي أو صدمات طوال الرحلة."
-                : "Open trucks expose your mattresses, leather sofas, and electronics to Riyadh's fierce summer sun and dust storms. Our enclosed, insulated, and carpet-lined Dyna boxes shield your belongings completely."}
-            </p>
-
-            <div className="pt-4 flex flex-wrap items-center gap-4">
-              <a
-                href={`tel:+${phoneRaw}`}
-                className="inline-flex items-center gap-2 bg-[#F5A623] hover:bg-[#D98D10] text-[#002B49] font-black px-6 py-3.5 rounded-xl text-xs sm:text-sm shadow-md transition-all"
-                dir="ltr"
-              >
-                <Phone className="w-4 h-4 fill-[#002B49]" />
-                <span>{lang === "ar" ? `طلب دينا الآن: ${phoneFormatted}` : `Dispatch Dyna: ${phoneFormatted}`}</span>
-              </a>
-
-              <a
-                href={`https://wa.me/${phoneRaw}?text=${encodeURIComponent(
-                  lang === "ar"
-                    ? "السلام عليكم، أحتاج دينا نقل عفش مقفلة في الرياض."
-                    : "Hello, I need an enclosed moving Dyna truck in Riyadh."
-                )}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold px-6 py-3.5 rounded-xl text-xs sm:text-sm shadow-md transition-all"
-              >
-                <WhatsAppIcon className="w-4 h-4 text-white" />
-                <span>{lang === "ar" ? "حجز فوري عبر واتساب" : "Instant WhatsApp Dispatch"}</span>
-              </a>
+        {/* Section 2: Riyadh Truck Ban Hours (A Huge Organic Search Asset) */}
+        <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-12 shadow-sm space-y-8">
+          <div className="text-center max-w-3xl mx-auto space-y-3">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold">
+              <AlertTriangle className="w-4 h-4 text-[#F5A623]" />
+              <span>{lang === "ar" ? "دليل أنظمة المرور وأوقات المنع بالرياض" : "Riyadh Traffic & Truck Ban Hours Guide"}</span>
             </div>
+            <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+              {lang === "ar"
+                ? "أوقات منع دخول الشاحنات والدينا في الرياض وكيف نتفاداها؟"
+                : "Riyadh Truck Ban Schedules & How We Navigate Them"}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-2xl mx-auto">
+              {lang === "ar"
+                ? "تطبق الإدارة العامة للمرور بالرياض ساعات منع لحركة الشاحنات الكبيرة على المحاور الرئيسية لتخفيف الزحام. إليك جدول الأوقات وطريقتنا في ضمان وصول أثاثك بموعدك دون أي تأخير."
+                : "The Riyadh Traffic Department enforces strict truck ban hours on major ring roads during peak commuting hours. Here is how our operations navigate around them smoothly."}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <span className="text-xs font-black text-[#002B49] bg-blue-100/60 px-2.5 py-1 rounded-lg inline-block">
+                {lang === "ar" ? "الفترة الصباحية (أيام العمل)" : "Morning Peak Ban"}
+              </span>
+              <h3 className="font-black text-sm text-slate-900">
+                06:30 AM – 09:00 AM
+              </h3>
+              <p className="text-xs text-slate-500 leading-relaxed">
+                {lang === "ar"
+                  ? "منع على الدائري الشمالي وطريق الملك فهد. نقوم ببدء عمليات الفك والتغليف داخل المنزل خلال هذه الفترة ليكون العفش جاهزاً للتحميل فور فتح المسارات."
+                  : "Banned on Northern Ring & King Fahd. We begin in-home dismantling and packing during this window so trucks load right as lanes reopen."}
+              </p>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <span className="text-xs font-black text-[#002B49] bg-blue-100/60 px-2.5 py-1 rounded-lg inline-block">
+                {lang === "ar" ? "فترة الذروة المسائية" : "Evening Peak Ban"}
+              </span>
+              <h3 className="font-black text-sm text-slate-900">
+                03:00 PM – 07:00 PM
+              </h3>
+              <p className="text-xs text-slate-500 leading-relaxed">
+                {lang === "ar"
+                  ? "ذروة عودة الموظفين. نجدول رحلات الانتقال لمسافات طويلة إما بعد الساعة 7:00 مساءً أو خلال الفترة الهادئة ما بين 09:30 صباحاً و 02:30 ظهراً."
+                  : "Evening rush hour. Long-haul highway moves are scheduled either post-7:00 PM or during the calm midday window (09:30 AM to 02:30 PM)."}
+              </p>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-2">
+              <span className="text-xs font-black text-emerald-800 bg-emerald-100 px-2.5 py-1 rounded-lg inline-block">
+                {lang === "ar" ? "ورديات النقل الليلي والويكند" : "Night Shifts & Weekends"}
+              </span>
+              <h3 className="font-black text-sm text-emerald-900">
+                {lang === "ar" ? "حركة سلسة 100%" : "Zero Traffic Restrictions"}
+              </h3>
+              <p className="text-xs text-emerald-800 leading-relaxed">
+                {lang === "ar"
+                  ? "أيام الجمعة والسبت والفترات الليلية تتيح لشاحناتنا التنقل بحرية تامة وسرعة قياسية بين كافة أحياء شمال وشرق وغرب العاصمة."
+                  : "Fridays, weekends, and late evening shifts allow full uninterrupted transit across all Riyadh expressways without delays."}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Section 3: Truck Sizing Matrix */}
+        <div className="bg-[#002B49] text-white rounded-3xl p-6 sm:p-12 shadow-xl border border-blue-900/40 space-y-8">
+          <div className="text-center max-w-2xl mx-auto space-y-2">
+            <h2 className="text-2xl sm:text-3xl font-black text-white">
+              {lang === "ar" ? "جدول اختيار حجم الدينا المناسب لسكنك" : "Which Truck Size Do You Need?"}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-300">
+              {lang === "ar"
+                ? "دليل تقديري يساعدك على معرفة سعة الشاحنة وعدد العمال المناسب لنقل منزلك"
+                : "A practical guide to matching your apartment or villa size with the right truck capacity"}
+            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full text-start text-xs sm:text-sm">
+              <thead>
+                <tr className="border-b border-blue-800 text-slate-300">
+                  <th className="py-3 px-4 font-bold text-start">
+                    {lang === "ar" ? "نوع السكن" : "Residence Size"}
+                  </th>
+                  <th className="py-3 px-4 font-bold text-start">
+                    {lang === "ar" ? "المحتويات المعتادة" : "Typical Furniture"}
+                  </th>
+                  <th className="py-3 px-4 font-bold text-start">
+                    {lang === "ar" ? "الشاحنة الموصى بها" : "Recommended Truck"}
+                  </th>
+                  <th className="py-3 px-4 font-bold text-start">
+                    {lang === "ar" ? "الطاقم المطلوب" : "Crew Sizing"}
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-blue-900/60">
+                {sizingTable.map((row, rIdx) => (
+                  <tr key={rIdx} className="hover:bg-blue-950/40 transition-colors">
+                    <td className="py-4 px-4 font-black text-[#F5A623]">
+                      {row.homeSize[lang]}
+                    </td>
+                    <td className="py-4 px-4 text-slate-300">
+                      {row.items[lang]}
+                    </td>
+                    <td className="py-4 px-4 font-bold text-white">
+                      {row.recommended[lang]}
+                    </td>
+                    <td className="py-4 px-4 text-emerald-400 font-bold">
+                      {row.crew[lang]}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* Section 4: Maintenance & Cleanliness Assurance */}
+        <div className="bg-white rounded-3xl border border-slate-200 p-8 sm:p-12 shadow-sm text-center space-y-4">
+          <div className="w-12 h-12 rounded-2xl bg-amber-50 text-[#F5A623] flex items-center justify-center mx-auto">
+            <Sparkles className="w-6 h-6 text-[#F5A623]" />
+          </div>
+          <h2 className="text-2xl font-black text-[#002B49]">
+            {lang === "ar" ? "تعقيم ونظافة دورية لصناديق الشاحنات" : "Daily Fumigation & Interior Box Cleaning"}
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto leading-relaxed">
+            {lang === "ar"
+              ? "نحرص على كنس وتعقيم صناديق شاحنات الدينا بالكامل بعد كل مشوار نقل، وتجديد البطانات القماشية لضمان عدم انتقال أي أتربة أو روائح إلى مفروشاتك ومراتبك الجديدة."
+              : "Every truck interior undergoes vacuuming, sanitization, and carpet inspection after each job, ensuring your sofas, mattresses, and clothes remain pristine."}
+          </p>
+          <div className="pt-2">
+            <a
+              href={`tel:+${phoneRaw}`}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#002B49] hover:bg-[#001D33] text-white font-black text-sm shadow transition-all"
+            >
+              <Phone className="w-4 h-4 text-[#F5A623]" />
+              <span dir="ltr">{phoneFormatted}</span>
+            </a>
           </div>
         </div>
 

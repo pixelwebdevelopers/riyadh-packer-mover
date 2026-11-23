@@ -3,12 +3,12 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, ArrowUp, MapPin, Clock, ShieldCheck, Mail } from "lucide-react";
+import { Phone, ArrowUp, MapPin, Clock } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
 
 export const Footer: React.FC = () => {
-  const { lang, t } = useLanguage();
+  const { lang, t, localePath } = useLanguage();
   const phoneRaw = "966530328860";
   const phoneFormatted = "+966 53 032 8860";
 
@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
           
           {/* Column 1: Brand & Logo (4 Cols) */}
           <div className="lg:col-span-4 space-y-5">
-            <Link href="/" className="inline-block">
+            <Link href={localePath("/")} className="inline-block">
               <div className="w-[240px] sm:w-[260px] h-[58px] sm:h-[64px] relative bg-white p-2.5 rounded-2xl shadow-lg border border-slate-200">
                 <Image
                   src="/images/logo.png"
@@ -72,37 +72,42 @@ export const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2.5 text-sm sm:text-base">
               <li>
-                <Link href="/" className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                <Link href={localePath("/")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
                   {lang === "ar" ? "الرئيسية" : "Home"}
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                <Link href={localePath("/prices")} className="text-[#F5A623] hover:underline transition-colors font-bold">
+                  {lang === "ar" ? "جدول الأسعار" : "Pricing Guide"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/services")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
                   {t.nav.services}
                 </Link>
               </li>
               <li>
-                <Link href="/fleet" className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                <Link href={localePath("/fleet")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
                   {t.nav.fleet}
                 </Link>
               </li>
               <li>
-                <Link href="/riyadh-districts" className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
-                  {t.nav.districts}
+                <Link href={localePath("/areas")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                  {lang === "ar" ? "أحياء الرياض" : "Riyadh Districts"}
                 </Link>
               </li>
               <li>
-                <Link href="/process" className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
-                  {t.nav.process}
+                <Link href={localePath("/routes")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                  {lang === "ar" ? "النقل بين المدن" : "Intercity Routes"}
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                <Link href={localePath("/about")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
                   {lang === "ar" ? "من نحن" : "About Us"}
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                <Link href={localePath("/contact")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
                   {t.nav.contact}
                 </Link>
               </li>
@@ -117,32 +122,32 @@ export const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2.5 text-sm sm:text-base text-slate-300">
               <li>
-                <Link href="/services/residential-moving" className="hover:text-[#F5A623] transition-colors font-medium block">
+                <Link href={localePath("/services/residential-moving")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "نقل عفش فلل وشقق بالرياض" : "Villa & Apartment Relocation"}
                 </Link>
               </li>
               <li>
-                <Link href="/services/furniture-assembly" className="hover:text-[#F5A623] transition-colors font-medium block">
+                <Link href={localePath("/services/furniture-assembly")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "فك وتركيب غرف نوم وايكيا ومطابخ" : "Furniture Assembly & Carpenters"}
                 </Link>
               </li>
               <li>
-                <Link href="/services/packing-services" className="hover:text-[#F5A623] transition-colors font-medium block">
+                <Link href={localePath("/services/packing-services")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "تغليف كرتوني وفقاعي أصلي" : "Heavy-Duty Multi-Layer Packaging"}
                 </Link>
               </li>
               <li>
-                <Link href="/services/commercial-office-relocation" className="hover:text-[#F5A623] transition-colors font-medium block">
+                <Link href={localePath("/services/commercial-office-relocation")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "نقل مكاتب وشركات ومؤسسات" : "Office & Corporate Relocation"}
                 </Link>
               </li>
               <li>
-                <Link href="/services/ac-installation-removal" className="hover:text-[#F5A623] transition-colors font-medium block">
+                <Link href={localePath("/services/ac-installation-removal")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "فك وتركيب مكيفات سبليت" : "Split AC Servicing & Installation"}
                 </Link>
               </li>
               <li>
-                <Link href="/services/intercity-moving" className="hover:text-[#F5A623] transition-colors font-medium block">
+                <Link href={localePath("/services/intercity-moving")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "نقل من الرياض إلى كافة المدن" : "Intercity Moving (Riyadh to KSA)"}
                 </Link>
               </li>
@@ -211,7 +216,7 @@ export const Footer: React.FC = () => {
             {t.footer.allRightsReserved}
           </p>
 
-          {/* Developer Credit - Increased Size & Prominent Style */}
+          {/* Developer Credit - Prominent Style */}
           <div className="flex items-center gap-2 text-sm text-slate-300 text-center font-medium bg-slate-900/60 px-4 py-2 rounded-xl border border-slate-800">
             <span>{lang === "ar" ? "تصميم وتطوير بواسطة:" : "Developed by"}</span>
             <a

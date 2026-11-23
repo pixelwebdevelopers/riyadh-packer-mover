@@ -41,6 +41,8 @@ export const FaqSection: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleAccordion(idx)}
+                  id={`faq-question-${idx}`}
+                  aria-controls={`faq-answer-${idx}`}
                   className="w-full p-5 text-start font-bold text-sm sm:text-base text-textUi-main flex items-center justify-between gap-4 hover:bg-slate-100/70 transition-colors"
                   aria-expanded={isOpen}
                 >
@@ -55,11 +57,21 @@ export const FaqSection: React.FC = () => {
                   />
                 </button>
 
-                {isOpen && (
-                  <div className="px-5 pb-5 text-xs sm:text-sm text-textUi-body leading-relaxed border-t border-slate-100 pt-3 bg-white">
+                {/* Server-Rendered FAQ Answer (Always in DOM for Googlebot & AI crawlers) */}
+                <div
+                  id={`faq-answer-${idx}`}
+                  role="region"
+                  aria-labelledby={`faq-question-${idx}`}
+                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                    isOpen
+                      ? "max-h-[500px] opacity-100 px-5 pb-5 pt-3 border-t border-slate-100 bg-white"
+                      : "max-h-0 opacity-0 px-5"
+                  }`}
+                >
+                  <p className="text-xs sm:text-sm text-textUi-body leading-relaxed">
                     {item.a}
-                  </div>
-                )}
+                  </p>
+                </div>
               </div>
             );
           })}

@@ -1,155 +1,301 @@
 import React from "react";
+import { SITE_CONFIG } from "@/config/site";
 
 export const StructuredData: React.FC = () => {
-  const localBusinessSchema = {
+  const masterGraph = {
     "@context": "https://schema.org",
-    "@type": "MovingCompany",
-    "name": "شركة نقل عفش بالرياض - Riyadh Movers & Packers",
-    "alternateName": [
-      "نقل عفش بالرياض",
-      "شركة نقل اثاث بالرياض",
-      "دينا نقل عفش بالرياض",
-      "Riyadh Movers Packers"
-    ],
-    "image": "https://riyadhmoverspackers.com/images/hero-movers.jpg",
-    "logo": "https://riyadhmoverspackers.com/images/logo.png",
-    "telephone": "+966530328860",
-    "url": "https://riyadhmoverspackers.com",
-    "priceRange": "$$",
-    "currenciesAccepted": "SAR",
-    "paymentAccepted": "Cash, Credit Card, Bank Transfer, Mada, STC Pay",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "King Fahd Road, Al Olaya",
-      "addressLocality": "Riyadh",
-      "addressRegion": "Riyadh Province",
-      "postalCode": "12211",
-      "addressCountry": "SA"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 24.7136,
-      "longitude": 46.6753
-    },
-    "openingHoursSpecification": [
+    "@graph": [
+      // 1. WebSite Entity
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
+        "@type": "WebSite",
+        "@id": `${SITE_CONFIG.baseUrl}/#website`,
+        "url": SITE_CONFIG.baseUrl,
+        "name": "Riyadh Packers Movers | شركة نقل عفش بالرياض",
+        "alternateName": [
+          "شركة نقل اثاث بالرياض",
+          "دينا نقل عفش بالرياض",
+          "Riyadh Movers and Packers"
         ],
-        "opens": "00:00",
-        "closes": "23:59"
-      }
-    ],
-    "areaServed": [
-      { "@type": "AdministrativeArea", "name": "Riyadh" },
-      { "@type": "Place", "name": "Al Malqa" },
-      { "@type": "Place", "name": "Al Sahafa" },
-      { "@type": "Place", "name": "Al Yasmin" },
-      { "@type": "Place", "name": "Al Rawdah" },
-      { "@type": "Place", "name": "Al Hamra" },
-      { "@type": "Place", "name": "Al Olaya" },
-      { "@type": "Place", "name": "Dhahiat Laban" },
-      { "@type": "Place", "name": "Al Shifa" }
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "850",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "خدمات نقل العفش والأثاث بالرياض",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "نقل عفش الشقق والفلل مع الفك والتركيب والتغليف بالرياض"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "دينا نقل عفش مجهزة ومقفلة بالرياض"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "فك وتركيب وصيانة مكيفات السبلت"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "نقل مكاتب وشركات تجارية بالرياض"
-          }
+        "description":
+          "Premier bilingual residential and corporate relocation service in Riyadh, Saudi Arabia. Certified master carpenters, enclosed Dyna trucks, and 24/7 service.",
+        "inLanguage": ["en-US", "ar-SA"],
+        "publisher": {
+          "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`
         }
-      ]
-    }
-  };
+      },
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+      // 2. LocalBusiness / MovingCompany Entity (Main Authority Grounding)
       {
-        "@type": "Question",
-        "name": "كم سعر نقل العفش داخل الرياض؟",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "تعتمد تكلفة نقل العفش على حجم السكن (عدد الغرف)، عدد سيارات الدينا المطلوبة، الطابق ووجود مصعد، وما إذا كنت تحتاج فك وتركيب مكيفات وتغليف شامل. تبدأ أسعار الشقق الصغيرة عادة من 300 إلى 500 ريال، بينما الفلل الكبيرة يتم تحديدها بدقة بعد المعاينة، ونضمن دائماً تقديم أفضل وأرخص سعر في الرياض."
+        "@type": ["MovingCompany", "LocalBusiness"],
+        "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`,
+        "name": "شركة نقل عفش بالرياض - Riyadh Packers Movers",
+        "legalName": SITE_CONFIG.legalName,
+        "alternateName": [
+          "نقل عفش بالرياض",
+          "شركة نقل اثاث بالرياض",
+          "دينا نقل عفش بالرياض",
+          "ارقام دينا نقل عفش الرياض",
+          "Riyadh Movers Packers",
+          "Riyadh Relocation Services"
+        ],
+        "image": `${SITE_CONFIG.baseUrl}/images/hero-movers.jpg`,
+        "logo": {
+          "@type": "ImageObject",
+          "url": `${SITE_CONFIG.baseUrl}/images/logo.png`,
+          "width": "260",
+          "height": "64"
+        },
+        "telephone": `+${SITE_CONFIG.phoneRaw}`,
+        "url": SITE_CONFIG.baseUrl,
+        "priceRange": "$$",
+        "currenciesAccepted": "SAR",
+        "paymentAccepted": "Cash, Credit Card, Bank Transfer, Mada, STC Pay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": SITE_CONFIG.location.streetAddress,
+          "addressLocality": SITE_CONFIG.location.city,
+          "addressRegion": SITE_CONFIG.location.region,
+          "postalCode": SITE_CONFIG.location.postalCode,
+          "addressCountry": "SA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": SITE_CONFIG.location.lat,
+          "longitude": SITE_CONFIG.location.lng
+        },
+        "hasMap": "https://maps.google.com/?q=Riyadh+Saudi+Arabia",
+        // Knowledge Graph Entity Disambiguation (Princeton/Georgia Tech GEO benchmark)
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q3692", // Riyadh entity
+          "https://en.wikipedia.org/wiki/Riyadh",
+          "https://www.wikidata.org/wiki/Q1148810", // Moving company entity
+          "https://en.wikipedia.org/wiki/Moving_company",
+          "https://www.wikidata.org/wiki/Q858" // Saudi Arabia entity
+        ],
+        "knowsAbout": [
+          "Residential Villa Relocation",
+          "Apartment Moving",
+          "IKEA Furniture Assembly & Disassembly",
+          "Master Carpentry",
+          "Split AC Removal and Installation",
+          "Freon Gas Preservation",
+          "Heavy-Duty Multi-Layer Protective Packing",
+          "Closed Dyna Moving Trucks",
+          "Jumbo 6-Meter Dyna Cargo Transport",
+          "Intercity Relocation Across Saudi Arabia",
+          "نقل عفش بالرياض",
+          "شركة نقل اثاث بالرياض",
+          "فك وتركيب غرف نوم وايكيا",
+          "تغليف كرتوني وفقاعي أصلي",
+          "دينا نقل عفش مقفلة"
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Riyadh",
+            "sameAs": "https://en.wikipedia.org/wiki/Riyadh"
+          },
+          { "@type": "Place", "name": "Al Malqa (حي الملقا)" },
+          { "@type": "Place", "name": "Al Yasmin (حي الياسمين)" },
+          { "@type": "Place", "name": "Hittin (حي حطين)" },
+          { "@type": "Place", "name": "Al Narjis (حي النرجس)" },
+          { "@type": "Place", "name": "Al Sahafa (حي الصحافة)" },
+          { "@type": "Place", "name": "Al Olaya (حي العليا)" },
+          { "@type": "Place", "name": "Al Rawdah (حي الروضة)" },
+          { "@type": "Place", "name": "Al Nakheel (حي النخيل)" },
+          { "@type": "Place", "name": "Dhahiat Laban (ضاحية لبن)" },
+          { "@type": "Place", "name": "Al Hamra (حي الحمراء)" },
+          { "@type": "AdministrativeArea", "name": "Riyadh Province (منطقة الرياض)" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "قائمة باقات وخدمات نقل العفش بالرياض",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Studio / 1-Bedroom Flat Moving",
+              "description": "دينا مقفلة + عمال تحميل + فك وتركيب سرير ودولاب",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "350",
+                "minPrice": "300",
+                "maxPrice": "450",
+                "priceCurrency": "SAR"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "2-Bedroom Apartment Moving",
+              "description": "دينا مقفلة 4.5م + 3 عمال + نجار فك وتركيب غرف نوم ومطابخ",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "550",
+                "minPrice": "450",
+                "maxPrice": "650",
+                "priceCurrency": "SAR"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "3-Bedroom Apartment Moving",
+              "description": "دينا مقفلة أو اثنتين + 4 عمال + نجار متخصص + تغليف للأثاث الحساس",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "800",
+                "minPrice": "650",
+                "maxPrice": "950",
+                "priceCurrency": "SAR"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Full Villa Relocation Service",
+              "description": "أسطول دينا مقفلة + طاقم نجارين وعمال متكامل + تغليف شامل وضمان",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "2000",
+                "minPrice": "1500",
+                "maxPrice": "2800",
+                "priceCurrency": "SAR"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Split AC Removal & Installation",
+              "description": "فني تكييف متخصص لفك وتركيب مكيفات سبليت مع حبس الفريون",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "150",
+                "minPrice": "120",
+                "maxPrice": "180",
+                "priceCurrency": "SAR"
+              }
+            }
+          ]
         }
       },
+
+      // 3. HowTo Entity (Answer Engine Optimization for "How to move" queries)
       {
-        "@type": "Question",
-        "name": "هل توفرون سيارات دينا نقل عفش مقفلة؟",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "نعم، كافة شاحناتنا وسيارات الدينا لدينا مقفلة ومجهزة من الداخل ببطانات قماشية وأحزمة تثبيت خاصة لحماية الأثاث تماماً من حرارة شمس الرياض، الغبار، الأمطار، ومطبات الطرق."
-        }
+        "@type": "HowTo",
+        "@id": `${SITE_CONFIG.baseUrl}/#howto-relocation`,
+        "name": "كيف يتم نقل العفش في الرياض (بروتوكول الـ 4 خطوات) | How Moving Works in Riyadh",
+        "description": "البروتوكول المنظم لنقل الأثاث المنزلي والمكتبي بالرياض مع الحماية التامة والضمان ضد الخدش والكسر.",
+        "totalTime": "PT5H",
+        "estimatedCost": {
+          "@type": "MonetaryAmount",
+          "currency": "SAR",
+          "value": "550"
+        },
+        "supply": [
+          { "@type": "HowToSupply", "name": "رولات تغليف فقاعي هوائي مضاد للصدمات" },
+          { "@type": "HowToSupply", "name": "كراتين نقل سميكة متعددة الأحجام مقواة 3 طبقات" },
+          { "@type": "HowToSupply", "name": "بلاستيك سترتش رول حراري عازل للغبار" },
+          { "@type": "HowToSupply", "name": "بطانيات قماشية مبطنة للشاحنة" }
+        ],
+        "tool": [
+          { "@type": "HowToTool", "name": "دريل ومفكات لاسلكية متخصصة لفك غرف النوم وايكيا" },
+          { "@type": "HowToTool", "name": "تروليات وعربات هيدروليكية لنقل الأجهزة الثقيلة" },
+          { "@type": "HowToTool", "name": "أحزمة تثبيت مشدودة داخل شاحنة الدينا" }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "المعاينة وتحديد السعر الثابت",
+            "text": "يتم إرسال صور العفش وتفاصيل السكن عبر الواتساب لتحديد الحجم المطلوب وعدد سيارات الدينا والعمالة، مع تسعيرة نهائية ملزمة خالية من أي رسوم خفية."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "الفك الدقيق والتغليف الاحترافي الثلاثي",
+            "text": "يقوم نجارون محترفون بفك الدواليب والأسرة والمطابخ، وتغليف كل قطعة بالبابلز والكرتون المقوى والسترتش لحمايتها من الغبار والخدش."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "التحميل الآمن والنقل في دينا مقفلة",
+            "text": "رص الأثاث بنظام هندسي داخل دينا صندوق مقفل ونظيف مع تثبيته بأحزمة خاصة والانطلاق الآمن للمسكن الجديد."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "إعادة التركيب وضبط الميزان والتسليم",
+            "text": "إعادة تركيب غرف النوم والمطابخ والمكيفات والستائر في المواقع المحددة وضبط ميزان الأبواب وتسليم المنزل جاهزاً للسكن."
+          }
+        ]
       },
+
+      // 4. FAQPage Entity (Direct Extraction for Perplexity, ChatGPT & Google AI Overviews)
       {
-        "@type": "Question",
-        "name": "هل لديكم نجارون لفك وتركيب أثاث ايكيا والمطابخ؟",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "بالتأكيد، لدينا طاقم من أمهر النجارين المتخصصين في فك وتركيب جميع أنواع غرف النوم الوطنية والأجنبية، وأثاث ايكيا، والمطابخ الجاهزة والتفصيل، بالإضافة لفنيين لتركيب الستائر والشاشات."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "هل تقدمون ضماناً على سلامة الأثاث أثناء النقل؟",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "نعم، نتحمل المسؤولية الكاملة ونقدم ضماناً معتمداً على سلامة كافة القطع المنقولة ضد أي خدش أو كسر بفضل استخدام مواد تغليف أصلية وطرق تحميل مدروسة."
-        }
+        "@type": "FAQPage",
+        "@id": `${SITE_CONFIG.baseUrl}/#faq`,
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "كم سعر نقل العفش داخل الرياض لعام 2026؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يبدأ سعر نقل العفش في الرياض من 300 إلى 450 ريال للاستوديو والغرفة الواحدة، ومن 450 إلى 650 ريال لشقة غرفتين وصالة، ومن 650 إلى 950 ريال لشقة 3 غرف وصالة، ويبدأ من 1,500 إلى 2,800+ ريال للفلل الكبيرة. السعر يشمل سيارة دينا مقفلة، عمال تحميل مدربين، ونجار فك وتركيب."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل توفرون سيارات دينا نقل عفش مقفلة بالرياض؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، جميع سيارات الأسطول لدينا هي دينا صندوق مقفل ومبطن بالكامل لحماية الأثاث والمفروشات من حرارة الشمس الشديدة، عواصف الغبار، والأمطار أثناء التنقل في شوارع الرياض وخارجها."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تشمل الخدمة نجار فك وتركيب أثاث ايكيا والمطابخ؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، يتضمن فريق العمل نجارين معتمدين متخصصين في فك وإعادة تركيب دواليب وأسرة ايكيا، غرف النوم الإيطالية والوطنية، والمطابخ التفصيل والجاهزة مع قص الرخام وضبط الميزان."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف يتم التعامل مع مكيفات السبليت أثناء نقل العفش؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يتولى فني تكييف معتمد عملية حبس غاز الفريون داخل وحدة الكومبروسر الخارجية قبل فك المواسير النحاسية لمنع أي تسريب، ثم يعاد تركيب المكيف وتمديد المواسير والتأكد من كفاءة التبريد في المنزل الجديد."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تقدمون ضماناً ضد الخدش والكسر أثناء النقل؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، نلتزم بتقديم ضمان كامل وسلامة تامة لجميع قطع الأثاث والأجهزة الكهربائية ضد الخدوش أو الكسر بفضل استخدام مواد تغليف أصلية عالية الكثافة وطرق تحميل مدروسة."
+            }
+          }
+        ]
       }
     ]
   };
 
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-    </>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(masterGraph) }}
+    />
   );
 };

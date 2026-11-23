@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { ServicesPageContent } from "./ServicesPageContent";
+import { getLanguageAlternates } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Professional Moving & Packing Services in Riyadh | Full Catalog",
@@ -13,9 +14,7 @@ export const metadata: Metadata = {
     "شركة نقل اثاث بالرياض خدمات",
     "خدمات فك وتركيب وتغليف عفش",
   ],
-  alternates: {
-    canonical: "https://riyadhmoverspackers.com/services",
-  },
+  alternates: getLanguageAlternates("/services", "en"),
 };
 
 export default function ServicesPage() {

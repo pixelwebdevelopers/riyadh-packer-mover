@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { ContactPageContent } from "./ContactPageContent";
+import { getLanguageAlternates } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contact Riyadh Packers Movers | 24/7 Phone & WhatsApp 0530328860",
@@ -13,9 +14,7 @@ export const metadata: Metadata = {
     "رقم دينا نقل عفش بالرياض",
     "ارقام شركات نقل الاثاث بالرياض",
   ],
-  alternates: {
-    canonical: "https://riyadhmoverspackers.com/contact",
-  },
+  alternates: getLanguageAlternates("/contact", "en"),
 };
 
 export default function ContactPage() {

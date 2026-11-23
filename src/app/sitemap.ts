@@ -1,87 +1,67 @@
 import { MetadataRoute } from "next";
+import { SITE_CONFIG } from "@/config/site";
+import { DISTRICTS_DATA } from "@/data/districtsData";
+import { ROUTES_DATA } from "@/data/routesData";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://riyadhmoverspackers.com";
+  const baseUrl = SITE_CONFIG.baseUrl;
   const now = new Date();
 
-  return [
-    {
-      url: baseUrl,
-      lastModified: now,
-      changeFrequency: "daily",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/residential-moving`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/furniture-assembly`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/packing-services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/commercial-office-relocation`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/ac-installation-removal`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/services/intercity-moving`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/fleet`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/riyadh-districts`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/process`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
+  // Core canonical site paths (excluding redundant redirects like /riyadh-districts)
+  const corePaths = [
+    { path: "", changeFrequency: "daily" as const, priority: 1.0 },
+    { path: "/prices", changeFrequency: "daily" as const, priority: 0.98 },
+    { path: "/services", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/services/residential-moving", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/services/furniture-assembly", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/services/packing-services", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/services/commercial-office-relocation", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/services/ac-installation-removal", changeFrequency: "weekly" as const, priority: 0.85 },
+    { path: "/services/intercity-moving", changeFrequency: "weekly" as const, priority: 0.85 },
+    { path: "/fleet", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/areas", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/routes", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/process", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/about", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/contact", changeFrequency: "weekly" as const, priority: 0.9 },
   ];
+
+  // District detail paths
+  const districtPaths = Object.keys(DISTRICTS_DATA).map((slug) => ({
+    path: `/areas/${slug}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  }));
+
+  // Intercity route paths
+  const routePaths = Object.keys(ROUTES_DATA).map((slug) => ({
+    path: `/routes/${slug}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  }));
+
+  const allPaths = [...corePaths, ...districtPaths, ...routePaths];
+
+  // Generate both English (default root) and Arabic (/ar/ prefix) entries
+  const sitemapEntries: MetadataRoute.Sitemap = [];
+
+  for (const item of allPaths) {
+    // English URL
+    sitemapEntries.push({
+      url: `${baseUrl}${item.path}`,
+      lastModified: now,
+      changeFrequency: item.changeFrequency,
+      priority: item.priority,
+    });
+
+    // Arabic URL
+    sitemapEntries.push({
+      url: `${baseUrl}/ar${item.path}`,
+      lastModified: now,
+      changeFrequency: item.changeFrequency,
+      priority: item.priority,
+    });
+  }
+
+  return sitemapEntries;
 }

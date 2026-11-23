@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   Phone,
   Clock,
@@ -25,8 +26,17 @@ interface HeaderProps {
 }
 
 export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
-  const { lang, toggleLang } = useLanguage();
+  const { lang, switchLanguageUrl, localePath } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
+  const pathname = usePathname() || "";
+
+  const isActive = (href: string) => {
+    const clean = pathname.replace(/^\/ar/, "") || "/";
+    if (href === "/") {
+      return clean === "/";
+    }
+    return clean === href || clean.startsWith(`${href}/`);
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -66,17 +76,17 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
             </div>
           </div>
 
-          {/* Language Switcher Pill */}
+          {/* Language Switcher Pill - Crawlable Link Preserving Page URL */}
           <div className="flex items-center gap-3">
-            <button
-              onClick={toggleLang}
+            <Link
+              href={switchLanguageUrl}
               className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/60 hover:bg-slate-800 text-white font-bold transition-all border border-slate-700/80 text-xs"
               aria-label="Switch language"
               title={lang === "en" ? "تبديل إلى العربية" : "Switch to English"}
             >
               <Globe className="w-3.5 h-3.5 text-[#F5A623]" />
               <span>{lang === "en" ? "العربية" : "English"}</span>
-            </button>
+            </Link>
           </div>
         </div>
       </div>
@@ -93,7 +103,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
           
           {/* Logo with Optional Vertical Divider on Mobile */}
           <div className="flex items-center gap-2 sm:gap-3">
-            <Link href="/" className="flex items-center" aria-label="Riyadh Packers Movers">
+            <Link href={localePath("/")} className="flex items-center" aria-label="Riyadh Packers Movers">
               <div className="w-[160px] xs:w-[185px] sm:w-[240px] md:w-[260px] h-[46px] sm:h-[58px] relative">
                 <Image
                   src="/images/logo.png"
@@ -110,15 +120,22 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
 
           {/* Desktop Navigation Links */}
           <nav className="hidden xl:flex items-center gap-6 text-sm font-bold text-slate-800">
-            <Link href="/" className="hover:text-[#F5A623] transition-colors">
+            <Link
+              href={localePath("/")}
+              className={`transition-colors ${
+                isActive("/") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+              }`}
+            >
               {lang === "ar" ? "الرئيسية" : "Home"}
             </Link>
 
             {/* Services Dropdown */}
             <div className="relative group">
               <Link
-                href="/services"
-                className="hover:text-[#F5A623] transition-colors flex items-center gap-1 py-2"
+                href={localePath("/services")}
+                className={`transition-colors flex items-center gap-1 py-2 ${
+                  isActive("/services") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+                }`}
               >
                 <span>{lang === "ar" ? "خدماتنا" : "Services"}</span>
                 <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform" />
@@ -128,7 +145,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               <div className="absolute top-full start-0 w-80 bg-white rounded-2xl shadow-2xl border border-slate-200/90 p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                 <div className="space-y-1">
                   <Link
-                    href="/services/residential-moving"
+                    href={localePath("/services/residential-moving")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-blue-50 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
@@ -145,7 +162,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   </Link>
 
                   <Link
-                    href="/services/furniture-assembly"
+                    href={localePath("/services/furniture-assembly")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-amber-50 text-[#F5A623] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#F5A623] group-hover/item:text-[#002B49] transition-colors">
@@ -162,7 +179,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   </Link>
 
                   <Link
-                    href="/services/packing-services"
+                    href={localePath("/services/packing-services")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 group-hover/item:bg-emerald-600 group-hover/item:text-white transition-colors">
@@ -179,7 +196,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   </Link>
 
                   <Link
-                    href="/services/commercial-office-relocation"
+                    href={localePath("/services/commercial-office-relocation")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center flex-shrink-0 group-hover/item:bg-purple-600 group-hover/item:text-white transition-colors">
@@ -196,7 +213,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   </Link>
 
                   <Link
-                    href="/services/ac-installation-removal"
+                    href={localePath("/services/ac-installation-removal")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-cyan-50 text-cyan-600 flex items-center justify-center flex-shrink-0 group-hover/item:bg-cyan-600 group-hover/item:text-white transition-colors">
@@ -213,7 +230,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   </Link>
 
                   <Link
-                    href="/services/intercity-moving"
+                    href={localePath("/services/intercity-moving")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center flex-shrink-0 group-hover/item:bg-blue-700 group-hover/item:text-white transition-colors">
@@ -232,7 +249,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
 
                 <div className="mt-2 pt-2 border-t border-slate-100 text-center">
                   <Link
-                    href="/services"
+                    href={localePath("/services")}
                     className="text-xs font-black text-[#002B49] hover:text-[#F5A623] transition-colors"
                   >
                     {lang === "ar" ? "عرض كافة الخدمات بالتفصيل ←" : "View All Services Catalog →"}
@@ -241,35 +258,68 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               </div>
             </div>
 
-            <Link href="/fleet" className="hover:text-[#F5A623] transition-colors">
+            <Link
+              href={localePath("/prices")}
+              className={`transition-colors ${
+                isActive("/prices") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+              }`}
+            >
+              {lang === "ar" ? "الأسعار" : "Pricing"}
+            </Link>
+            <Link
+              href={localePath("/fleet")}
+              className={`transition-colors ${
+                isActive("/fleet") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+              }`}
+            >
               {lang === "ar" ? "أسطول النقل" : "Fleet"}
             </Link>
-            <Link href="/riyadh-districts" className="hover:text-[#F5A623] transition-colors">
+            <Link
+              href={localePath("/areas")}
+              className={`transition-colors ${
+                isActive("/areas") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+              }`}
+            >
               {lang === "ar" ? "أحياء الرياض" : "Riyadh Districts"}
             </Link>
-            <Link href="/process" className="hover:text-[#F5A623] transition-colors">
-              {lang === "ar" ? "طريقة العمل" : "How It Works"}
+            <Link
+              href={localePath("/routes")}
+              className={`transition-colors ${
+                isActive("/routes") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+              }`}
+            >
+              {lang === "ar" ? "بين المدن" : "Routes"}
             </Link>
-            <Link href="/about" className="hover:text-[#F5A623] transition-colors">
+            <Link
+              href={localePath("/about")}
+              className={`transition-colors ${
+                isActive("/about") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+              }`}
+            >
               {lang === "ar" ? "من نحن" : "About Us"}
             </Link>
-            <Link href="/contact" className="hover:text-[#F5A623] transition-colors">
+            <Link
+              href={localePath("/contact")}
+              className={`transition-colors ${
+                isActive("/contact") ? "text-[#F5A623]" : "hover:text-[#F5A623]"
+              }`}
+            >
               {lang === "ar" ? "اتصل بنا" : "Contact Us"}
             </Link>
           </nav>
 
           {/* Right Header Controls (Exact Match to Mobile Mockup) */}
           <div className="flex items-center gap-1.5 xs:gap-2 sm:gap-3">
-            {/* Quick Language Toggle Pill on Mobile/Tablet */}
-            <button
-              onClick={toggleLang}
+            {/* Quick Language Toggle Pill on Mobile/Tablet - Direct Crawlable Link */}
+            <Link
+              href={switchLanguageUrl}
               className="md:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-[#002B49] font-black text-xs transition-all shadow-xs"
               aria-label="Toggle language"
               title={lang === "en" ? "تبديل إلى العربية" : "Switch to English"}
             >
               <Globe className="w-3.5 h-3.5 text-[#F5A623]" />
               <span>{lang === "en" ? "عربي" : "EN"}</span>
-            </button>
+            </Link>
 
             {/* Green WhatsApp Pill Button (Desktop/Tablet only; hidden on mobile since fixed bottom bar handles mobile WhatsApp) */}
             <a
