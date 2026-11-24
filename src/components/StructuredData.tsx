@@ -5,16 +5,18 @@ export const StructuredData: React.FC = () => {
   const masterGraph = {
     "@context": "https://schema.org",
     "@graph": [
-      // 1. WebSite Entity
+      // 1. WebSite Entity (Google Site Name Specification)
       {
         "@type": "WebSite",
         "@id": `${SITE_CONFIG.baseUrl}/#website`,
         "url": SITE_CONFIG.baseUrl,
-        "name": "Riyadh Packers Movers | شركة نقل عفش بالرياض",
+        "name": "Riyadh Movers & Packers",
         "alternateName": [
-          "شركة نقل اثاث بالرياض",
+          "شركة نقل عفش بالرياض",
+          "Riyadh Movers and Packers",
+          "Riyadh Packers Movers",
           "دينا نقل عفش بالرياض",
-          "Riyadh Movers and Packers"
+          "شركة نقل اثاث بالرياض"
         ],
         "description":
           "Premier bilingual residential and corporate relocation service in Riyadh, Saudi Arabia. Certified master carpenters, enclosed Dyna trucks, and 24/7 service.",

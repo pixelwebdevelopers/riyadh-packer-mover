@@ -22,9 +22,9 @@ const tajawal = Tajawal({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.baseUrl),
-  title: "Riyadh Movers & Packers | Reliable House & Office Relocation in Riyadh",
+  title: "Riyadh Movers & Packers | Reliable Relocation in Riyadh",
   description:
-    "Leading movers and packers in Riyadh, Saudi Arabia. Villa, apartment & office relocation with master carpenters, multi-layer packing, closed Dyna trucks, and AC installation. 24/7 service across all Riyadh districts.",
+    "Leading movers and packers in Riyadh. Villa, apartment & office moving with master carpenters, closed Dyna trucks & 100% safety guarantee. Call 0530328860.",
   authors: [{ name: "Riyadh Packers Movers" }],
   creator: "Riyadh Packers Movers",
   publisher: "Riyadh Packers Movers",
@@ -35,11 +35,11 @@ export const metadata: Metadata = {
   },
   alternates: getLanguageAlternates("", "en"),
   openGraph: {
-    title: "Riyadh Packers Movers | Professional Moving & Relocation Services in Riyadh",
+    title: "Riyadh Movers & Packers | Professional Moving & Relocation Services in Riyadh",
     description:
       "24/7 furniture moving, safe packing, master carpenters & enclosed Dyna trucks across all Riyadh districts. Call +966 53 032 8860.",
     url: SITE_CONFIG.baseUrl,
-    siteName: "Riyadh Packers Movers",
+    siteName: "Riyadh Movers & Packers",
     locale: "en_US",
     type: "website",
     images: [
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Riyadh Packers Movers | 24/7 Movers in Riyadh",
+    title: "Riyadh Movers & Packers | 24/7 Movers in Riyadh",
     description: "Stress-free moving with professional packers, carpenters and closed Dyna trucks in Riyadh.",
     images: ["/images/hero-movers.jpg"],
   },
@@ -71,7 +71,9 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
-      { url: "/icon.png", type: "image/png" },
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon.png", sizes: "192x192", type: "image/png" },
     ],
     apple: [
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
@@ -86,11 +88,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" dir="ltr" className={`${cairo.variable} ${tajawal.variable}`}>
-      <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/icon.png" type="image/png" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-      </head>
       <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
         <StructuredData />
         <LanguageProvider>
