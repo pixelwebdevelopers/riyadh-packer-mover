@@ -9,33 +9,349 @@ import {
   Truck,
   ShieldCheck,
   Clock,
-  CheckCircle2,
   HelpCircle,
   ChevronDown,
   Navigation,
   Building,
   Home,
-  Layers,
   ArrowRight,
   ArrowLeft,
+  CheckCircle2,
+  Wind,
+  Lock,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { useLanguage } from "@/context/LanguageContext";
-import { DistrictDetail } from "@/data/districtsData";
+import {
+  DistrictDetail,
+  getDistrictLayoutVariant,
+  getNearbyPublishedDistricts,
+} from "@/data/districtsData";
+import { DistrictLayoutVariant } from "@/data/districtRegistry";
+import { SITE_CONFIG } from "@/config/site";
 
 interface Props {
   district: DistrictDetail;
 }
 
+const VARIANT_IMAGES: Record<DistrictLayoutVariant, string> = {
+  "villa-residential": "/images/service-residential.jpg",
+  "commercial-tower": "/images/service-commercial.jpg",
+  "compact-urban": "/images/fleet-wanait.jpg",
+  "diplomatic-compound": "/images/service-packing.jpg",
+  "family-suburban": "/images/fleet-dyna-medium.jpg",
+};
+
+const VARIANT_H1_SUBTITLE: Record<DistrictLayoutVariant, { en: string; ar: string }> = {
+  "villa-residential": {
+    en: "Villa & Duplex Relocation with Jumbo Dyna Fleet",
+    ar: "نقل الفلل والدبلكسات بدينا جامبو وحماية شاملة",
+  },
+  "commercial-tower": {
+    en: "Corporate Tower, Office & Luxury Apartment Movers",
+    ar: "نقل المكاتب والأبراج والشقق الفاخرة بتصاريح معتمدة",
+  },
+  "compact-urban": {
+    en: "Compact Wanait, Narrow-Street & Stair-Carry Movers",
+    ar: "ونيت ودينا صغيرة للشوارع الضيقة والأدوار العليا",
+  },
+  "diplomatic-compound": {
+    en: "White-Glove Compound & Gate-Cleared Relocation",
+    ar: "نقل عفش راقٍ بتصاريح دخول المجمعات والفلل المحمية",
+  },
+  "family-suburban": {
+    en: "Closed Dyna Trucks, Carpentry & Split AC Setup",
+    ar: "دينا مجهزة مع فك وتركيب الغرف والمكيفات والضمان",
+  },
+};
+
 export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
-  const { lang, dir } = useLanguage();
+  const { lang, dir, localePath } = useLanguage();
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
+  const ArrowIcon = dir === "rtl" ? ArrowLeft : ArrowRight;
+
+  const variant = getDistrictLayoutVariant(district);
+  const nearbyDistricts = getNearbyPublishedDistricts(district, 4);
+  const featureImage = district.heroImage || VARIANT_IMAGES[variant];
+  const pageUrl =
+    lang === "ar"
+      ? `${SITE_CONFIG.baseUrl}/ar/areas/${district.slug}`
+      : `${SITE_CONFIG.baseUrl}/areas/${district.slug}`;
+
+  const districtSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name:
+          lang === "ar"
+            ? `نقل عفش في ${district.name.ar}`
+            : `Movers & Packers in ${district.name.en}`,
+        serviceType: "Furniture Moving and Packing",
+        provider: {
+          "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`,
+        },
+        areaServed: {
+          "@type": "Place",
+          name: `${district.name.en}, ${district.zone.en}, Riyadh, Saudi Arabia`,
+          alternateName: `${district.name.ar}، ${district.zone.ar}، الرياض`,
+        },
+        url: pageUrl,
+        offers: {
+          "@type": "Offer",
+          priceCurrency: "SAR",
+          price: district.startingPrice.replace(/[^\d]/g, "") || "350",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: district.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q[lang],
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: f.a[lang],
+          },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: lang === "ar" ? "الرئيسية" : "Home",
+            item: lang === "ar" ? `${SITE_CONFIG.baseUrl}/ar` : SITE_CONFIG.baseUrl,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: lang === "ar" ? "أحياء الرياض" : "Riyadh Districts",
+            item:
+              lang === "ar"
+                ? `${SITE_CONFIG.baseUrl}/ar/areas`
+                : `${SITE_CONFIG.baseUrl}/areas`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: district.name[lang],
+            item: pageUrl,
+          },
+        ],
+      },
+    ],
+  };
+
+  const renderVariantBanner = () => {
+    if (variant === "commercial-tower") {
+      return (
+        <section className="py-8 px-4 sm:px-6 max-w-7xl mx-auto -mt-6">
+          <div className="bg-white rounded-3xl border border-slate-200 shadow-md p-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <Building className="w-5 h-5 text-[#F5A623] flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? "تنسيق مصاعد الخدمة والأبراج" : "Service Elevator Coordination"}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? "تجهيز تصاريح الدخول ومواعيد التحميل المسائية للأبراج والمكاتب."
+                    : "Pre-booked loading dock windows and protective padding for tower elevators."}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <ShieldCheck className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? "حماية الأجهزة والمكاتب" : "IT & Workstation Crating"}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? "صناديق مبطنة للشاشات والأجهزة المكتبية مع ترقيم كامل للمكاتب."
+                    : "Anti-static bubble wrapping and numbered crates for corporate equipment."}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <Clock className="w-5 h-5 text-[#002B49] flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? `تغطية تبدأ من ${district.startingPrice}` : `Rates from ${district.startingPrice}`}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? `متوسط مدة التنفيذ: ${district.typicalDuration}`
+                    : `Typical completion: ${district.typicalDuration}`}
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    if (variant === "compact-urban") {
+      return (
+        <section className="py-8 px-4 sm:px-6 max-w-7xl mx-auto -mt-6">
+          <div className="bg-white rounded-3xl border border-amber-200/80 shadow-md p-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/60">
+              <Truck className="w-5 h-5 text-[#F5A623] flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? "سيارات مناسبة للشوارع الضيقة" : "Narrow-Street Fleet Access"}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? "ونيت 2 طن ودينا 4.2م للدخول السهل إلى الممرات والمداخل المزدحمة."
+                    : "Agile 2-ton Wanait & 4.2m Dyna trucks built for tight urban streets."}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <CheckCircle2 className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? "طاقم متخصص للأدوار بدون مصعد" : "Stair-Carry Specialists"}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? "أحزمة حمل احترافية لإنزال الأثاث بأمان من الأدوار العليا والسلالم."
+                    : "Trained 4–6 mover stair teams with lifting straps for walk-up apartments."}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <Clock className="w-5 h-5 text-[#002B49] flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? `أسعار اقتصادية من ${district.startingPrice}` : `Economy Moves from ${district.startingPrice}`}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? `نقل سريع في نفس اليوم (${district.typicalDuration})`
+                    : `Fast same-day turnaround (${district.typicalDuration})`}
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    if (variant === "diplomatic-compound") {
+      return (
+        <section className="py-8 px-4 sm:px-6 max-w-7xl mx-auto -mt-6">
+          <div className="bg-white rounded-3xl border border-slate-200 shadow-md p-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <Lock className="w-5 h-5 text-[#002B49] flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? "تصاريح المجمعات والهوية المعتمدة" : "Gate Pass & Security Clearance"}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? "تجهيز بيانات السائقين والمركبات مسبقاً لدخول المجمعات المغلقة بسلاسة."
+                    : "Pre-registered driver IDs & vehicle docs for gated compound approvals."}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <ShieldCheck className="w-5 h-5 text-[#F5A623] flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? "تغليف شامل للتحف والأثاث الفاخر" : "White-Glove Full-Pack Service"}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {lang === "ar"
+                    ? "تغليف ثلاثي الطبقات للرخام، الكريستال، واللوحات الفنية والملابس."
+                    : "Wardrobe cartons, custom art crating, and full marble/parquet floor runners."}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50">
+              <Home className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+              <div>
+                <h2 className="text-xs font-black text-[#002B49]">
+                  {lang === "ar" ? `تبدأ من ${district.startingPrice}` : `Packages from ${district.startingPrice}`}
+                </h2>
+                <p className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                  {district.housingType[lang]}
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    // Default metrics dashboard ("villa-residential" & "family-suburban")
+    return (
+      <section className="py-8 px-4 sm:px-6 max-w-7xl mx-auto -mt-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
+            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
+              <Clock className="w-4 h-4 text-[#F5A623]" />
+              <span>{lang === "ar" ? "الأسعار تبدأ من" : "Starting Price"}</span>
+            </div>
+            <p className="text-lg sm:text-xl font-black text-[#002B49]">
+              {district.startingPrice}
+            </p>
+          </div>
+
+          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
+            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
+              <Truck className="w-4 h-4 text-[#F5A623]" />
+              <span>{lang === "ar" ? "مدة التنفيذ المعتادة" : "Typical Duration"}</span>
+            </div>
+            <p className="text-lg sm:text-xl font-black text-[#002B49]">
+              {district.typicalDuration}
+            </p>
+          </div>
+
+          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
+            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
+              {variant === "family-suburban" ? (
+                <Wind className="w-4 h-4 text-[#F5A623]" />
+              ) : (
+                <Home className="w-4 h-4 text-[#F5A623]" />
+              )}
+              <span>
+                {lang === "ar" ? "طبيعة السكن بالحي" : "Housing Profile"}
+              </span>
+            </div>
+            <p className="text-xs sm:text-sm font-bold text-slate-700 leading-snug">
+              {district.housingType[lang]}
+            </p>
+          </div>
+
+          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
+            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
+              <ShieldCheck className="w-4 h-4 text-[#F5A623]" />
+              <span>{lang === "ar" ? "ضمان الأمان" : "Safety Guarantee"}</span>
+            </div>
+            <p className="text-sm sm:text-base font-black text-emerald-700">
+              {lang === "ar" ? "ضمان 100% ضد الخدش" : "100% Zero-Damage"}
+            </p>
+          </div>
+        </div>
+      </section>
+    );
+  };
+
+  const flipColumns = variant === "compact-urban" || variant === "diplomatic-compound";
 
   return (
     <div className="bg-slate-50 min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(districtSchema) }}
+      />
+
       {/* 1. District Hero Section */}
       <section className="bg-gradient-to-b from-[#002B49] via-[#001D33] to-[#002B49] text-white pt-10 pb-16 px-4 sm:px-6 relative overflow-hidden">
         <div className="max-w-7xl mx-auto">
@@ -64,14 +380,14 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
                 <>
                   شركة نقل عفش في {district.name.ar} <br />
                   <span className="text-[#F5A623]">
-                    دينا مجهزة مع الفك والتركيب والتغليف
+                    {VARIANT_H1_SUBTITLE[variant].ar}
                   </span>
                 </>
               ) : (
                 <>
                   Movers &amp; Packers in {district.name.en} <br />
                   <span className="text-[#F5A623]">
-                    Closed Dyna Trucks &amp; Master Carpenters
+                    {VARIANT_H1_SUBTITLE[variant].en}
                   </span>
                 </>
               )}
@@ -86,8 +402,8 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
               <a
                 href={`https://wa.me/${phoneRaw}?text=${encodeURIComponent(
                   lang === "ar"
-                    ? `السلام عليكم، أرغب بطلب دينا نقل عفش في ${district.name.ar}.`
-                    : `Hello, I would like to book a moving truck in ${district.name.en}.`
+                    ? `السلام عليكم، أحتاج حجز دينا نقل عفش في ${district.name.ar}.`
+                    : `Hello, I need a moving truck in ${district.name.en}, Riyadh.`
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -97,7 +413,7 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
                 <span>
                   {lang === "ar"
                     ? `حجز دينا في ${district.arabicName}`
-                    : `Book Dyna in ${district.name.en}`}
+                    : `Book ${district.name.en} Crew`}
                 </span>
               </a>
 
@@ -113,62 +429,23 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
         </div>
       </section>
 
-      {/* 2. Key Logistics Specs at a Glance */}
-      <section className="py-8 px-4 sm:px-6 max-w-7xl mx-auto -mt-6">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
-            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-              <Clock className="w-4 h-4 text-[#F5A623]" />
-              <span>{lang === "ar" ? "سرعة الوصول للحي" : "Arrival Speed"}</span>
-            </div>
-            <p className="text-sm sm:text-base font-black text-[#002B49]">
-              {lang === "ar" ? "15 - 25 دقيقة فقط" : "15 - 25 Mins Average"}
-            </p>
-          </div>
-
-          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
-            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-              <Truck className="w-4 h-4 text-[#F5A623]" />
-              <span>{lang === "ar" ? "نوع الشاحنات المتمركزة" : "Stationed Trucks"}</span>
-            </div>
-            <p className="text-sm sm:text-base font-black text-[#002B49]">
-              {lang === "ar" ? "دينا مقفلة مجهزة 4.5م" : "4.5m Closed Dyna"}
-            </p>
-          </div>
-
-          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
-            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-              <Home className="w-4 h-4 text-[#F5A623]" />
-              <span>{lang === "ar" ? "متوسط الأسعار بالحي" : "Price Range"}</span>
-            </div>
-            <p className="text-sm sm:text-base font-black text-[#002B49]">
-              {district.startingPrice}
-            </p>
-          </div>
-
-          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-1">
-            <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-              <ShieldCheck className="w-4 h-4 text-[#F5A623]" />
-              <span>{lang === "ar" ? "ضمان الأمان" : "Safety Guarantee"}</span>
-            </div>
-            <p className="text-sm sm:text-base font-black text-emerald-700">
-              {lang === "ar" ? "ضمان 100% ضد الخدش" : "100% Zero-Damage"}
-            </p>
-          </div>
-        </div>
-      </section>
+      {/* 2. Variant-Specific Highlights / Metrics Dashboard */}
+      {renderVariantBanner()}
 
       {/* 3. Detailed Local Overview & Housing Logistics */}
       <section className="py-12 px-4 sm:px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
           {/* Main Context (7 Cols) */}
-          <div className="lg:col-span-7 space-y-6">
+          <div className={`lg:col-span-7 space-y-6 ${flipColumns ? "lg:order-2" : ""}`}>
             <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4">
               <div className="relative w-full h-52 sm:h-64 rounded-2xl overflow-hidden border border-slate-100 shadow-xs">
                 <Image
-                  src="/images/fleet-dyna-medium.jpg"
-                  alt={lang === "ar" ? `دينا نقل عفش مجهزة في ${district.name.ar}` : `Enclosed Dyna moving truck serving ${district.name.en}`}
+                  src={featureImage}
+                  alt={
+                    lang === "ar"
+                      ? `دينا نقل عفش مجهزة في ${district.name.ar}`
+                      : `Enclosed Dyna moving truck serving ${district.name.en}`
+                  }
                   fill
                   className="object-cover"
                 />
@@ -194,6 +471,23 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
                   {paragraph}
                 </p>
               ))}
+
+              {/* Optional Custom Service Highlights */}
+              {district.serviceHighlights && district.serviceHighlights.length > 0 && (
+                <div className="pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {district.serviceHighlights.map((sh, sIdx) => (
+                    <div
+                      key={sIdx}
+                      className="p-3.5 rounded-2xl bg-slate-50 border border-slate-100 space-y-1"
+                    >
+                      <h3 className="text-xs font-black text-[#002B49]">{sh.title[lang]}</h3>
+                      <p className="text-[11px] text-slate-600 leading-relaxed">
+                        {sh.desc[lang]}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
 
               <div className="pt-4 border-t border-slate-100 space-y-3">
                 <h3 className="text-sm font-black text-[#002B49]">
@@ -226,11 +520,13 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
           </div>
 
           {/* Real Local Job Case Study Card (5 Cols) */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className={`lg:col-span-5 space-y-6 ${flipColumns ? "lg:order-1" : ""}`}>
             <div className="bg-gradient-to-br from-[#002B49] to-[#001D33] text-white p-6 sm:p-8 rounded-3xl shadow-xl space-y-5 border border-slate-700">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F5A623]/20 border border-[#F5A623]/40 text-[#F5A623] text-xs font-bold">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                <span>{lang === "ar" ? "نموذج عملية نقل حقيقية بالحي" : "Real Local Move Example"}</span>
+                <span>
+                  {lang === "ar" ? "نموذج عملية نقل حقيقية بالحي" : "Real Local Move Example"}
+                </span>
               </div>
 
               <div>
@@ -272,29 +568,56 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
                 className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#F5A623] hover:bg-[#D98D10] text-[#002B49] font-black text-xs shadow-md transition-all"
               >
                 <WhatsAppIcon className="w-4 h-4 fill-[#002B49]" />
-                <span>{lang === "ar" ? "طلب تسعيرة مماثلة بالواتساب" : "Request Similar Quote"}</span>
+                <span>
+                  {lang === "ar" ? "طلب تسعيرة مماثلة بالواتساب" : "Request Similar Quote"}
+                </span>
               </a>
             </div>
+
+            {/* Optional Local Moving Tips */}
+            {district.accessTips && district.accessTips[lang].length > 0 && (
+              <div className="bg-white border border-slate-200 rounded-3xl p-6 space-y-3 shadow-xs">
+                <h3 className="text-sm font-black text-[#002B49]">
+                  {lang === "ar"
+                    ? `نصائح النقل في ${district.name.ar}`
+                    : `Local Moving Tips for ${district.name.en}`}
+                </h3>
+                <ul className="space-y-2">
+                  {district.accessTips[lang].map((tip, tIdx) => (
+                    <li
+                      key={tIdx}
+                      className="flex items-start gap-2 text-xs text-slate-600 leading-relaxed"
+                    >
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
+                      <span>{tip}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             {/* Price Guide Card Link */}
             <div className="bg-amber-50 border border-amber-200 rounded-3xl p-5 flex items-center justify-between gap-4">
               <div>
                 <p className="text-xs font-black text-amber-900">
-                  {lang === "ar" ? "هل تريد معرفة الأسعار لكافة الأحجام؟" : "Want to see full pricing for all home sizes?"}
+                  {lang === "ar"
+                    ? "هل تريد معرفة الأسعار لكافة الأحجام؟"
+                    : "Want to see full pricing for all home sizes?"}
                 </p>
                 <p className="text-[11px] text-amber-700 mt-0.5">
-                  {lang === "ar" ? "اطلع على جدول الأسعار الرسمي لعام 2026" : "Check our official 2026 price guide table"}
+                  {lang === "ar"
+                    ? "اطلع على جدول الأسعار الرسمي لعام 2026"
+                    : "Check our official 2026 price guide table"}
                 </p>
               </div>
               <Link
-                href="/prices"
+                href={localePath("/prices")}
                 className="px-3.5 py-2 bg-[#002B49] text-white hover:bg-[#F5A623] hover:text-[#002B49] rounded-xl text-xs font-bold transition-colors flex-shrink-0"
               >
                 {lang === "ar" ? "جدول الأسعار" : "Price Guide"}
               </Link>
             </div>
           </div>
-
         </div>
       </section>
 
@@ -355,7 +678,46 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
         </div>
       </section>
 
-      {/* 5. Bottom Direct Dispatch Strip */}
+      {/* 5. Nearby Covered Districts */}
+      {nearbyDistricts.length > 0 && (
+        <section className="py-10 px-4 sm:px-6 max-w-7xl mx-auto border-t border-slate-200">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
+            <h2 className="text-lg sm:text-xl font-black text-[#002B49]">
+              {lang === "ar"
+                ? `أحياء قريبة مخدومة في الرياض`
+                : `Nearby Riyadh Districts We Serve`}
+            </h2>
+            <Link
+              href={localePath("/areas")}
+              className="text-xs font-bold text-[#002B49] hover:text-[#F5A623] inline-flex items-center gap-1"
+            >
+              <span>{lang === "ar" ? "عرض كافة الأحياء" : "View All Districts"}</span>
+              <ArrowIcon className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {nearbyDistricts.map((nd) => (
+              <Link
+                key={nd.slug}
+                href={localePath(`/areas/${nd.slug}`)}
+                className="bg-white border border-slate-200 hover:border-[#F5A623] rounded-2xl p-4 flex items-center justify-between gap-3 shadow-xs transition-all group"
+              >
+                <div>
+                  <p className="text-xs font-black text-[#002B49] group-hover:text-[#F5A623] transition-colors">
+                    {nd.name[lang]}
+                  </p>
+                  <p className="text-[11px] text-slate-500 mt-0.5">
+                    {nd.zone[lang]} • {nd.startingPrice}
+                  </p>
+                </div>
+                <ArrowIcon className="w-4 h-4 text-slate-400 group-hover:text-[#F5A623] flex-shrink-0" />
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* 6. Bottom Direct Dispatch Strip */}
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
           <h2 className="text-2xl sm:text-3xl font-black">

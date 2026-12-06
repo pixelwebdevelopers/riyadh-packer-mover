@@ -2,14 +2,18 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { MapPin, Navigation, Clock, ShieldCheck, Check } from "lucide-react";
+import Link from "next/link";
+import { MapPin, Navigation, Clock, ShieldCheck, Check, ArrowRight, ArrowLeft } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
+import { getPublishedDistricts } from "@/data/districtsData";
 
 export const RiyadhDistricts: React.FC = () => {
-  const { lang, t } = useLanguage();
+  const { lang, dir, t, localePath } = useLanguage();
   const [selectedZone, setSelectedZone] = useState<number>(0);
   const phoneRaw = "966530328860";
+  const ArrowIcon = dir === "rtl" ? ArrowLeft : ArrowRight;
+  const publishedDistricts = getPublishedDistricts();
 
   return (
     <section id="districts" className="py-20 bg-[#002B49] text-white relative overflow-hidden">
@@ -112,8 +116,35 @@ export const RiyadhDistricts: React.FC = () => {
             </div>
           </div>
 
+          {/* Published District Pages Quick Links */}
+          <div className="mt-8 pt-6 border-t border-slate-700/60 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-xs font-extrabold text-[#F5A623] uppercase tracking-wider">
+                {lang === "ar" ? "أدلة نقل العفش التفصيلية حسب الحي:" : "Explore Dedicated District Guides:"}
+              </p>
+              <Link
+                href={localePath("/areas")}
+                className="text-xs font-bold text-slate-300 hover:text-[#F5A623] inline-flex items-center gap-1"
+              >
+                <span>{lang === "ar" ? "كافة الأحياء (97 حياً)" : "All 97 Districts"}</span>
+                <ArrowIcon className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {publishedDistricts.map((d) => (
+                <Link
+                  key={d.slug}
+                  href={localePath(`/areas/${d.slug}`)}
+                  className="px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-[#F5A623] text-slate-200 hover:text-[#002B49] border border-slate-700 hover:border-[#F5A623] text-[11px] font-bold transition-colors"
+                >
+                  {d.name[lang]}
+                </Link>
+              ))}
+            </div>
+          </div>
+
           {/* Coverage Guarantee Note */}
-          <div className="mt-8 pt-5 border-t border-slate-700/60 flex items-center gap-2 text-xs text-slate-300">
+          <div className="mt-6 pt-5 border-t border-slate-700/60 flex items-center gap-2 text-xs text-slate-300">
             <ShieldCheck className="w-4 h-4 text-[#F5A623] flex-shrink-0" />
             <span>{t.districts.coverageNote}</span>
           </div>

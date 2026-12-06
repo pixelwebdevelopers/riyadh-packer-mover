@@ -41,11 +41,13 @@
 - **Split AC Removal & Re-installation:** Certified HVAC technicians with freon containment (https://riyadhmoverpacker.com/services/ac-installation-removal)
 - **Intercity Relocation (KSA):** Daily scheduled trips from Riyadh to Jeddah, Dammam, Qassim, Abha, Al Kharj (https://riyadhmoverpacker.com/services/intercity-moving)
 
-## Riyadh District Coverage (Fast 25-30 Minute Dispatch)
-- **North Riyadh:** Al Malqa (الملقا), Al Yasmin (الياسمين), Hittin (حطين), Al Narjis (النرجس), Al Sahafa (الصحافة), Al Nakheel (النخيل)
-- **Central Riyadh:** Al Olaya (العليا), Al Sulaimaniyah (السليمانية), King Abdullah Financial District (KAFD)
-- **East Riyadh:** Al Rawdah (الروضة), Al Hamra (الحمراء), Al Yarmouk (اليرموك), Al Munsiyah (المنسية)
-- **West & South Riyadh:** Dhahiat Laban, Al Suwaidi, Al Shifa, Diriyah
+## Riyadh District Coverage (Fast 20-30 Minute Dispatch)
+- **Central Riyadh:** Al Olaya (/areas/al-olaya), Al Malaz (/areas/al-malaz), Al Sulaimaniyah (/areas/al-sulaimaniyah), Al Batha (/areas/al-batha)
+- **North Riyadh:** Al Malqa (/areas/al-malqa), Al Yasmin (/areas/al-yasmin), Hittin (/areas/hittin), Al Narjis (/areas/al-narjis), Al Sahafah (/areas/al-sahafa), Al Nakheel (/areas/al-nakheel), Al Aqiq (/areas/al-aqiq), KAFD (/areas/kafd), Diplomatic Quarter (/areas/diplomatic-quarter)
+- **East Riyadh:** Al Rawdah (/areas/al-rawdah), Qurtubah (/areas/qurtubah), Al Hamra, Al Yarmouk, Al Munsiyah
+- **West Riyadh:** Dhahrat Laban (/areas/dhahrat-laban), Al Mahdiyah (/areas/al-mahdiyah), Al Suwaidi, Irqah, Diriyah
+- **South Riyadh:** Al Aziziyah (/areas/al-aziziyah), Al Shifa, Al Dar Al Baida, Badr
+- **Full District Directory (97 Neighborhoods):** https://riyadhmoverpacker.com/areas (Arabic: https://riyadhmoverpacker.com/ar/areas)
 
 ## Extended Documentation
 For comprehensive technical details, process checklists, and full bilingual knowledge vectors, see:

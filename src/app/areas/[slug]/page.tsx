@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { DISTRICTS_DATA } from "@/data/districtsData";
+import { getPublishedDistrict, getPublishedDistrictSlugs } from "@/data/districtsData";
 import { DistrictDetailContent } from "./DistrictDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
@@ -9,30 +9,48 @@ interface PageProps {
 }
 
 export function generateStaticParams() {
-  return Object.keys(DISTRICTS_DATA).map((slug) => ({
+  return getPublishedDistrictSlugs().map((slug) => ({
     slug,
   }));
 }
 
 export function generateMetadata({ params }: PageProps): Metadata {
-  const district = DISTRICTS_DATA[params.slug];
+  const district = getPublishedDistrict(params.slug);
   if (!district) return {};
 
+  const ogImage = district.heroImage || "/images/hero-movers.jpg";
+
   return {
-    title: `${district.metaTitle.ar} | ${district.name.en} Moving Services`,
-    description: district.metaDescription.en || district.metaDescription.ar,
+    title: district.metaTitle.en,
+    description: district.metaDescription.en,
     alternates: getLanguageAlternates(`/areas/${params.slug}`, "en"),
     openGraph: {
-      title: `${district.metaTitle.en} - ${district.metaTitle.ar}`,
-      description: district.metaDescription.en || district.metaDescription.ar,
+      title: district.metaTitle.en,
+      description: district.metaDescription.en,
       url: `${SITE_CONFIG.baseUrl}/areas/${params.slug}`,
+      siteName: "Riyadh Movers & Packers",
+      locale: "en_US",
       type: "website",
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: `${district.name.en} Movers & Packers in Riyadh`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: district.metaTitle.en,
+      description: district.metaDescription.en,
+      images: [ogImage],
     },
   };
 }
 
 export default function DistrictPage({ params }: PageProps) {
-  const district = DISTRICTS_DATA[params.slug];
+  const district = getPublishedDistrict(params.slug);
   if (!district) {
     notFound();
   }

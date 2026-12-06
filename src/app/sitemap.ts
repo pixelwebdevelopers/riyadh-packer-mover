@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 import { SITE_CONFIG } from "@/config/site";
-import { DISTRICTS_DATA } from "@/data/districtsData";
+import { getPublishedDistrictSlugs } from "@/data/districtsData";
 import { ROUTES_DATA } from "@/data/routesData";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -26,8 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/contact", changeFrequency: "weekly" as const, priority: 0.9 },
   ];
 
-  // District detail paths
-  const districtPaths = Object.keys(DISTRICTS_DATA).map((slug) => ({
+  // District detail paths (only published districts with verified bilingual content)
+  const districtPaths = getPublishedDistrictSlugs().map((slug) => ({
     path: `/areas/${slug}`,
     changeFrequency: "weekly" as const,
     priority: 0.9,
