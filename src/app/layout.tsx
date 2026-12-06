@@ -1,25 +1,10 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Cairo, Tajawal } from "next/font/google";
 import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { StructuredData } from "@/components/StructuredData";
 import { SiteShell } from "@/components/SiteShell";
 import { SITE_CONFIG, getLanguageAlternates } from "@/config/site";
-
-const cairo = Cairo({
-  subsets: ["arabic", "latin"],
-  weight: ["500", "600", "700", "800", "900"],
-  variable: "--font-cairo",
-  display: "swap",
-});
-
-const tajawal = Tajawal({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "700", "800"],
-  variable: "--font-tajawal",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.baseUrl),
@@ -88,8 +73,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" dir="ltr" className={`${cairo.variable} ${tajawal.variable}`}>
+    <html lang="en" dir="ltr">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
+        />
         <Script
           id="google-tag-gtm"
           strategy="beforeInteractive"
