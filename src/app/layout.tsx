@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Cairo, Tajawal } from "next/font/google";
 import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
@@ -88,6 +89,22 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" dir="ltr" className={`${cairo.variable} ${tajawal.variable}`}>
+      <head>
+        <Script
+          id="google-tag-gtm"
+          strategy="beforeInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-KSLJXZ52"
+        />
+        <Script
+          id="google-tag-init"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
         <StructuredData />
         <LanguageProvider>
