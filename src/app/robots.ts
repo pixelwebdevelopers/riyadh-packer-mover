@@ -8,9 +8,30 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: "*",
         allow: "/",
       },
+      // Explicit permission for Google Search & Google Ads crawlers
+      {
+        userAgent: "Googlebot",
+        allow: "/",
+      },
+      {
+        userAgent: "Googlebot-Image",
+        allow: "/",
+      },
+      {
+        userAgent: "AdsBot-Google",
+        allow: "/",
+      },
+      {
+        userAgent: "AdsBot-Google-Mobile",
+        allow: "/",
+      },
       // Explicit permission for generative engine & answer engine crawlers (AEO / GEO)
       {
         userAgent: "GPTBot",
+        allow: "/",
+      },
+      {
+        userAgent: "OAI-SearchBot",
         allow: "/",
       },
       {
