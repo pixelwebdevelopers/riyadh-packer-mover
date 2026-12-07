@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { StructuredData } from "@/components/StructuredData";
@@ -75,25 +74,22 @@ export default function RootLayout({
   return (
     <html lang="en" dir="ltr">
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
-        />
-        <Script
-          id="google-tag-gtm"
-          strategy="beforeInteractive"
+        <script
+          async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-KSLJXZ52"
         />
-        <Script
-          id="google-tag-init"
-          strategy="beforeInteractive"
+        <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`,
           }}
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
         />
       </head>
       <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
