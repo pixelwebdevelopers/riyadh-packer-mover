@@ -67,14 +67,30 @@
 **Q: Do you dismantle and install split air conditioners?**
 **A:** Yes. Certified HVAC technicians lock the freon gas inside the condenser unit before disconnection, ensuring zero gas leakage. At the new home, copper piping is inspected and the AC is professionally remounted and tested.
 
-## 6. Official URLs Index
+## 6. Intercity Saudi Moving Routes (Two-Way Express & Return Discounts)
+| Route | Distance | Transit Time | Price Range (SAR) | Reverse Route Included |
+| :--- | :--- | :--- | :--- | :--- |
+| **Riyadh ↔ Jeddah & Makkah** | 950 km | 10–14 hrs | 1,400 – 2,800 SAR | Jeddah to Riyadh (25% backhaul savings) |
+| **Riyadh ↔ Dammam & Khobar** | 400 km | 4–6 hrs (Same-Day) | 900 – 1,800 SAR | Dammam/Khobar/Jubail to Riyadh |
+| **Riyadh ↔ Qassim (Buraidah/Unaizah)** | 350 km | 3.5–5 hrs (Same-Day) | 800 – 1,600 SAR | Qassim to Riyadh daily return |
+| **Riyadh ↔ Abha & Khamis Mushait** | 1,000 km | 12–16 hrs | 1,600 – 3,200 SAR | Asir/Abha to Riyadh (3x weekly) |
+| **Riyadh ↔ Al Kharj** | 85 km | 60–90 mins | 400 – 850 SAR | Continuous two-way hourly shuttle |
+
+## 7. Dedicated Riyadh District Coverage (38 Live Bilingual Neighborhood Guides)
+- **Central Riyadh:** Olaya (`/areas/al-olaya`), Al Malaz (`/areas/al-malaz`), Al Murabba (`/areas/al-murabba`), Al Batha (`/areas/al-batha`), Al Sulaimaniyah (`/areas/al-sulaimaniyah`), Al Wizarat / Hara (`/areas/al-wizarat`), Al Maather (`/areas/al-maather`)
+- **North Riyadh:** Al Malqa (`/areas/al-malqa`), Al Yasmin (`/areas/al-yasmin`), Al Narjis (`/areas/al-narjis`), Al Sahafah (`/areas/al-sahafa`), Hittin (`/areas/hittin`), Al Aqiq (`/areas/al-aqiq`), Al Nakheel (`/areas/al-nakheel`), Al Arid (`/areas/al-arid`), Al Muhammadiyah (`/areas/al-muhammadiyah`), Al Ghadir (`/areas/al-ghadir`), Al Wurud (`/areas/al-wurud`), Diplomatic Quarter (`/areas/diplomatic-quarter`), KAFD (`/areas/kafd`)
+- **East Riyadh:** Al Rawdah (`/areas/al-rawdah`), Al Yarmouk (`/areas/al-yarmouk`), Qurtubah (`/areas/qurtubah`), Al Rimal (`/areas/al-rimal`), Al Hamra (`/areas/al-hamra`), Al Naseem (`/areas/al-naseem`), Al Munsiyah (`/areas/al-munsiyah`), Ishbiliyah (`/areas/ishbiliyah`)
+- **West Riyadh:** Dhahrat Laban (`/areas/dhahrat-laban`), Tuwaiq (`/areas/tuwaiq`), Al Mahdiyah (`/areas/al-mahdiyah`), Diriyah (`/areas/diriyah`), Al Suwaidi (`/areas/al-suwaidi`), Irqah (`/areas/irqah`)
+- **South Riyadh:** Al Aziziyah (`/areas/al-aziziyah`), Al Shifa (`/areas/al-shifa`), Al Dar Al Baida (`/areas/al-dar-al-baida`), Badr (`/areas/badr`)
+
+## 8. Official URLs Index
 - Home (English): https://riyadhmoverpacker.com
 - Home (Arabic): https://riyadhmoverpacker.com/ar
 - Price Guide (English): https://riyadhmoverpacker.com/prices
 - Price Guide (Arabic): https://riyadhmoverpacker.com/ar/prices
 - Services Catalog: https://riyadhmoverpacker.com/services
-- Fleet Specifications: https://riyadhmoverpacker.com/fleet
-- Riyadh Districts Hub: https://riyadhmoverpacker.com/areas
+- Fleet Specifications & Truck Ban Hours: https://riyadhmoverpacker.com/fleet
+- Riyadh Districts Hub (97 Districts): https://riyadhmoverpacker.com/areas
 - Intercity Routes Hub: https://riyadhmoverpacker.com/routes
 - How It Works / Process: https://riyadhmoverpacker.com/process
 - About Company: https://riyadhmoverpacker.com/about

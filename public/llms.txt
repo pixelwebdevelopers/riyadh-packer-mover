@@ -42,11 +42,11 @@
 - **Intercity Relocation (KSA):** Daily scheduled trips from Riyadh to Jeddah, Dammam, Qassim, Abha, Al Kharj (https://riyadhmoverpacker.com/services/intercity-moving)
 
 ## Riyadh District Coverage (Fast 20-30 Minute Dispatch)
-- **Central Riyadh:** Al Olaya (/areas/al-olaya), Al Malaz (/areas/al-malaz), Al Sulaimaniyah (/areas/al-sulaimaniyah), Al Batha (/areas/al-batha), Al Murabba (/areas/al-murabba), Al Wizarat / Hara (/areas/al-wizarat)
-- **North Riyadh:** Al Malqa (/areas/al-malqa), Al Yasmin (/areas/al-yasmin), Hittin (/areas/hittin), Al Narjis (/areas/al-narjis), Al Sahafah (/areas/al-sahafa), Al Nakheel (/areas/al-nakheel), Al Aqiq (/areas/al-aqiq), Al Arid (/areas/al-arid), KAFD (/areas/kafd), Diplomatic Quarter (/areas/diplomatic-quarter)
-- **East Riyadh:** Al Rawdah (/areas/al-rawdah), Qurtubah (/areas/qurtubah), Al Rimal (/areas/al-rimal), Al Yarmouk (/areas/al-yarmouk), Al Hamra (/areas/al-hamra), Al Munsiyah
-- **West Riyadh:** Dhahrat Laban (/areas/dhahrat-laban), Al Mahdiyah (/areas/al-mahdiyah), Tuwaiq (/areas/tuwaiq), Diriyah (/areas/diriyah), Al Suwaidi, Irqah
-- **South Riyadh:** Al Aziziyah (/areas/al-aziziyah), Al Shifa (/areas/al-shifa), Al Dar Al Baida (/areas/al-dar-al-baida), Badr
+- **Central Riyadh:** Al Olaya (/areas/al-olaya), Al Malaz (/areas/al-malaz), Al Sulaimaniyah (/areas/al-sulaimaniyah), Al Batha (/areas/al-batha), Al Murabba (/areas/al-murabba), Al Wizarat / Hara (/areas/al-wizarat), Al Maather (/areas/al-maather)
+- **North Riyadh:** Al Malqa (/areas/al-malqa), Al Yasmin (/areas/al-yasmin), Hittin (/areas/hittin), Al Narjis (/areas/al-narjis), Al Sahafah (/areas/al-sahafa), Al Nakheel (/areas/al-nakheel), Al Aqiq (/areas/al-aqiq), Al Arid (/areas/al-arid), Al Muhammadiyah (/areas/al-muhammadiyah), Al Ghadir (/areas/al-ghadir), Al Wurud (/areas/al-wurud), KAFD (/areas/kafd), Diplomatic Quarter (/areas/diplomatic-quarter)
+- **East Riyadh:** Al Rawdah (/areas/al-rawdah), Qurtubah (/areas/qurtubah), Al Rimal (/areas/al-rimal), Al Yarmouk (/areas/al-yarmouk), Al Hamra (/areas/al-hamra), Al Naseem (/areas/al-naseem), Al Munsiyah (/areas/al-munsiyah), Ishbiliyah (/areas/ishbiliyah)
+- **West Riyadh:** Dhahrat Laban (/areas/dhahrat-laban), Al Mahdiyah (/areas/al-mahdiyah), Tuwaiq (/areas/tuwaiq), Diriyah (/areas/diriyah), Al Suwaidi (/areas/al-suwaidi), Irqah (/areas/irqah)
+- **South Riyadh:** Al Aziziyah (/areas/al-aziziyah), Al Shifa (/areas/al-shifa), Al Dar Al Baida (/areas/al-dar-al-baida), Badr (/areas/badr)
 - **Full District Directory (97 Neighborhoods):** https://riyadhmoverpacker.com/areas (Arabic: https://riyadhmoverpacker.com/ar/areas)
 
 ## Extended Documentation

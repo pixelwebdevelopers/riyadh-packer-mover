@@ -20,6 +20,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 import { ServiceDetail } from "@/data/pagesContent";
+import { SITE_CONFIG } from "@/config/site";
 
 interface ServiceDetailTemplateProps {
   service: ServiceDetail;
@@ -28,7 +29,7 @@ interface ServiceDetailTemplateProps {
 export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
   service,
 }) => {
-  const { lang, dir } = useLanguage();
+  const { lang, dir, localePath } = useLanguage();
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
@@ -42,8 +43,75 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
     { name: service.heroTitle },
   ];
 
+  const serviceUrl =
+    lang === "ar"
+      ? `${SITE_CONFIG.baseUrl}/ar/services/${service.slug}`
+      : `${SITE_CONFIG.baseUrl}/services/${service.slug}`;
+
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name: service.heroTitle[lang],
+        description: service.heroSubtitle[lang],
+        url: serviceUrl,
+        image: `${SITE_CONFIG.baseUrl}${service.image}`,
+        provider: {
+          "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`,
+        },
+        areaServed: {
+          "@type": "City",
+          name: "Riyadh",
+          sameAs: "https://www.wikidata.org/wiki/Q3692",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: service.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.q[lang],
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.a[lang],
+          },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: lang === "ar" ? "الرئيسية" : "Home",
+            item: lang === "ar" ? `${SITE_CONFIG.baseUrl}/ar` : SITE_CONFIG.baseUrl,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: lang === "ar" ? "خدماتنا" : "Services",
+            item:
+              lang === "ar"
+                ? `${SITE_CONFIG.baseUrl}/ar/services`
+                : `${SITE_CONFIG.baseUrl}/services`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: service.heroTitle[lang],
+            item: serviceUrl,
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <div className="min-h-screen bg-slate-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
       {/* Breadcrumb Navigation */}
       <Breadcrumb items={breadcrumbItems} />
 

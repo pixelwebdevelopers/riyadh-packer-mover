@@ -21,6 +21,10 @@ export const StructuredData: React.FC = () => {
         "description":
           "Premier bilingual residential and corporate relocation service in Riyadh, Saudi Arabia. Certified master carpenters, enclosed Dyna trucks, and 24/7 service.",
         "inLanguage": ["en-US", "ar-SA"],
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", "h2", "main p"]
+        },
         "publisher": {
           "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`
         }
@@ -111,8 +115,13 @@ export const StructuredData: React.FC = () => {
           {
             "@type": "City",
             "name": "Riyadh",
-            "sameAs": "https://en.wikipedia.org/wiki/Riyadh"
+            "sameAs": "https://www.wikidata.org/wiki/Q3692"
           },
+          { "@type": "AdministrativeArea", "name": "Central Riyadh" },
+          { "@type": "AdministrativeArea", "name": "North Riyadh" },
+          { "@type": "AdministrativeArea", "name": "East Riyadh" },
+          { "@type": "AdministrativeArea", "name": "West Riyadh" },
+          { "@type": "AdministrativeArea", "name": "South Riyadh" },
           { "@type": "Place", "name": "Al Malqa (حي الملقا)" },
           { "@type": "Place", "name": "Al Yasmin (حي الياسمين)" },
           { "@type": "Place", "name": "Hittin (حي حطين)" },
@@ -123,7 +132,13 @@ export const StructuredData: React.FC = () => {
           { "@type": "Place", "name": "Al Nakheel (حي النخيل)" },
           { "@type": "Place", "name": "Dhahiat Laban (ضاحية لبن)" },
           { "@type": "Place", "name": "Al Hamra (حي الحمراء)" },
-          { "@type": "AdministrativeArea", "name": "Riyadh Province (منطقة الرياض)" }
+          { "@type": "AdministrativeArea", "name": "Riyadh Province (منطقة الرياض)" },
+          { "@type": "City", "name": "Jeddah" },
+          { "@type": "City", "name": "Dammam" },
+          { "@type": "City", "name": "Al Khobar" },
+          { "@type": "City", "name": "Buraidah" },
+          { "@type": "City", "name": "Abha" },
+          { "@type": "City", "name": "Al Kharj" }
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
@@ -287,6 +302,22 @@ export const StructuredData: React.FC = () => {
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "نعم، نلتزم بتقديم ضمان كامل وسلامة تامة لجميع قطع الأثاث والأجهزة الكهربائية ضد الخدوش أو الكسر بفضل استخدام مواد تغليف أصلية عالية الكثافة وطرق تحميل مدروسة."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does furniture moving cost in Riyadh in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Furniture moving in Riyadh starts at 300–450 SAR for a studio or single room, 450–650 SAR for a 2-bedroom apartment, 650–950 SAR for a 3-bedroom apartment, and 1,500–2,800+ SAR for detached villas. Quotes include a closed Dyna truck, loading crew, and master carpentry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Riyadh districts and Saudi cities do you cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Riyadh Packers Movers covers all 5 Riyadh zones (Central, North, East, West, and South Riyadh including Al Malqa, Olaya, KAFD, Diplomatic Quarter, Qurtubah, Al Rimal, Dhahrat Laban, and Al Aziziyah) with 20–30 minute dispatch, plus daily intercity routes to Jeddah, Dammam, Qassim, Abha, and Al Kharj."
             }
           }
         ]

@@ -8,6 +8,9 @@ import { DISTRICTS_BATCH_2 } from "./districtsBatch2";
 import { DISTRICTS_BATCH_3 } from "./districtsBatch3";
 import { DISTRICTS_BATCH_4 } from "./districtsBatch4";
 import { DISTRICTS_BATCH_5 } from "./districtsBatch5";
+import { DISTRICTS_BATCH_6 } from "./districtsBatch6";
+import { DISTRICTS_BATCH_7 } from "./districtsBatch7";
+import { DISTRICTS_BATCH_8 } from "./districtsBatch8";
 
 export interface DistrictDetail {
   slug: string;
@@ -824,6 +827,9 @@ export const DISTRICTS_DATA: Record<string, DistrictDetail> = {
   ...DISTRICTS_BATCH_3,
   ...DISTRICTS_BATCH_4,
   ...DISTRICTS_BATCH_5,
+  ...DISTRICTS_BATCH_6,
+  ...DISTRICTS_BATCH_7,
+  ...DISTRICTS_BATCH_8,
 };
 
 /**

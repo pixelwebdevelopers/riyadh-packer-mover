@@ -21,6 +21,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { useLanguage } from "@/context/LanguageContext";
 import { RouteDetail } from "@/data/routesData";
+import { SITE_CONFIG } from "@/config/site";
 
 interface Props {
   route: RouteDetail;
@@ -32,8 +33,79 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
 
+  const routeUrl =
+    lang === "ar"
+      ? `${SITE_CONFIG.baseUrl}/ar/routes/${route.slug}`
+      : `${SITE_CONFIG.baseUrl}/routes/${route.slug}`;
+
+  const routeSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name: route.name[lang],
+        description: route.heroSubtitle[lang],
+        url: routeUrl,
+        image: `${SITE_CONFIG.baseUrl}/images/service-intercity.jpg`,
+        provider: {
+          "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`,
+        },
+        areaServed: [
+          { "@type": "City", name: route.origin[lang] },
+          { "@type": "Place", name: route.destination[lang] },
+        ],
+        offers: {
+          "@type": "Offer",
+          priceCurrency: "SAR",
+          description: `${route.priceRange} (${route.distance}, ${route.transitTime})`,
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: route.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.q[lang],
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.a[lang],
+          },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: lang === "ar" ? "الرئيسية" : "Home",
+            item: lang === "ar" ? `${SITE_CONFIG.baseUrl}/ar` : SITE_CONFIG.baseUrl,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: lang === "ar" ? "النقل بين المدن" : "Intercity Routes",
+            item:
+              lang === "ar"
+                ? `${SITE_CONFIG.baseUrl}/ar/routes`
+                : `${SITE_CONFIG.baseUrl}/routes`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: route.name[lang],
+            item: routeUrl,
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <div className="bg-slate-50 min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(routeSchema) }}
+      />
       {/* 1. Route Hero */}
       <section className="bg-gradient-to-b from-[#002B49] via-[#001D33] to-[#002B49] text-white pt-10 pb-16 px-4 sm:px-6 relative overflow-hidden">
         <div className="max-w-7xl mx-auto">

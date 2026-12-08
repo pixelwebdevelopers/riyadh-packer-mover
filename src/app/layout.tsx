@@ -91,6 +91,8 @@ gtag('js', new Date());`,
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
         />
+        <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt" />
+        <link rel="alternate" type="text/plain" title="LLMs Full Knowledge Base" href="/llms-full.txt" />
       </head>
       <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
         <StructuredData />
