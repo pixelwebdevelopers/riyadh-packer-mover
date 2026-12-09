@@ -76,12 +76,12 @@
 | **Riyadh ↔ Abha & Khamis Mushait** | 1,000 km | 12–16 hrs | 1,600 – 3,200 SAR | Asir/Abha to Riyadh (3x weekly) |
 | **Riyadh ↔ Al Kharj** | 85 km | 60–90 mins | 400 – 850 SAR | Continuous two-way hourly shuttle |
 
-## 7. Dedicated Riyadh District Coverage (38 Live Bilingual Neighborhood Guides)
+## 7. Dedicated Riyadh District Coverage (48 Live Bilingual Neighborhood Guides)
 - **Central Riyadh:** Olaya (`/areas/al-olaya`), Al Malaz (`/areas/al-malaz`), Al Murabba (`/areas/al-murabba`), Al Batha (`/areas/al-batha`), Al Sulaimaniyah (`/areas/al-sulaimaniyah`), Al Wizarat / Hara (`/areas/al-wizarat`), Al Maather (`/areas/al-maather`)
-- **North Riyadh:** Al Malqa (`/areas/al-malqa`), Al Yasmin (`/areas/al-yasmin`), Al Narjis (`/areas/al-narjis`), Al Sahafah (`/areas/al-sahafa`), Hittin (`/areas/hittin`), Al Aqiq (`/areas/al-aqiq`), Al Nakheel (`/areas/al-nakheel`), Al Arid (`/areas/al-arid`), Al Muhammadiyah (`/areas/al-muhammadiyah`), Al Ghadir (`/areas/al-ghadir`), Al Wurud (`/areas/al-wurud`), Diplomatic Quarter (`/areas/diplomatic-quarter`), KAFD (`/areas/kafd`)
-- **East Riyadh:** Al Rawdah (`/areas/al-rawdah`), Al Yarmouk (`/areas/al-yarmouk`), Qurtubah (`/areas/qurtubah`), Al Rimal (`/areas/al-rimal`), Al Hamra (`/areas/al-hamra`), Al Naseem (`/areas/al-naseem`), Al Munsiyah (`/areas/al-munsiyah`), Ishbiliyah (`/areas/ishbiliyah`)
-- **West Riyadh:** Dhahrat Laban (`/areas/dhahrat-laban`), Tuwaiq (`/areas/tuwaiq`), Al Mahdiyah (`/areas/al-mahdiyah`), Diriyah (`/areas/diriyah`), Al Suwaidi (`/areas/al-suwaidi`), Irqah (`/areas/irqah`)
-- **South Riyadh:** Al Aziziyah (`/areas/al-aziziyah`), Al Shifa (`/areas/al-shifa`), Al Dar Al Baida (`/areas/al-dar-al-baida`), Badr (`/areas/badr`)
+- **North Riyadh:** Al Malqa (`/areas/al-malqa`), Al Yasmin (`/areas/al-yasmin`), Al Narjis (`/areas/al-narjis`), Al Sahafah (`/areas/al-sahafa`), Hittin (`/areas/hittin`), Al Aqiq (`/areas/al-aqiq`), Al Nakheel (`/areas/al-nakheel`), Al Arid (`/areas/al-arid`), Al Muhammadiyah (`/areas/al-muhammadiyah`), Al Ghadir (`/areas/al-ghadir`), Al Wurud (`/areas/al-wurud`), Al Rahmaniyah (`/areas/al-rahmaniyah`), King Fahd District (`/areas/king-fahd-district`), King Abdullah District (`/areas/king-abdullah-district`), Al Qirawan (`/areas/al-qirawan`), Al Taawun (`/areas/al-taawun`), Diplomatic Quarter (`/areas/diplomatic-quarter`), KAFD (`/areas/kafd`)
+- **East Riyadh:** Al Rawdah (`/areas/al-rawdah`), Al Yarmouk (`/areas/al-yarmouk`), Qurtubah (`/areas/qurtubah`), Al Rimal (`/areas/al-rimal`), Al Hamra (`/areas/al-hamra`), Al Naseem (`/areas/al-naseem`), Al Munsiyah (`/areas/al-munsiyah`), Ishbiliyah (`/areas/ishbiliyah`), Al Shuhada (`/areas/al-shuhada`), Al Rabwah (`/areas/al-rabwah`), Al Rayyan (`/areas/al-rayyan`)
+- **West Riyadh:** Dhahrat Laban (`/areas/dhahrat-laban`), Tuwaiq (`/areas/tuwaiq`), Al Mahdiyah (`/areas/al-mahdiyah`), Diriyah (`/areas/diriyah`), Al Suwaidi (`/areas/al-suwaidi`), Irqah (`/areas/irqah`), Al Badiah (`/areas/al-badiah`)
+- **South Riyadh:** Al Aziziyah (`/areas/al-aziziyah`), Al Shifa (`/areas/al-shifa`), Al Dar Al Baida (`/areas/al-dar-al-baida`), Badr (`/areas/badr`), Al Mansurah (`/areas/al-mansurah`)
 
 ## 8. Official URLs Index
 - Home (English): https://riyadhmoverpacker.com
