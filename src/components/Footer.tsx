@@ -111,6 +111,11 @@ export const Footer: React.FC = () => {
                   {t.nav.contact}
                 </Link>
               </li>
+              <li>
+                <Link href={localePath("/terms")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                  {lang === "ar" ? "الشروط والأحكام" : "Terms & Conditions"}
+                </Link>
+              </li>
             </ul>
           </div>
 

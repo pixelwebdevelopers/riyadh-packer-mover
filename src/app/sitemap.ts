@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/process", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/about", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/contact", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/terms", changeFrequency: "monthly" as const, priority: 0.5 },
   ];
 
   // District detail paths (only published districts with verified bilingual content)
