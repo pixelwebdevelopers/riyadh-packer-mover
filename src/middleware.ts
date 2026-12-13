@@ -94,6 +94,10 @@ export function middleware(request: NextRequest) {
   }
 
   const response = NextResponse.next();
+  if (pathname === "/count" || pathname.startsWith("/count/") || pathname.startsWith("/api/")) {
+    response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+    return response;
+  }
   response.headers.set("Link", LINK_HEADER);
   response.headers.set("Vary", "Accept");
   return response;

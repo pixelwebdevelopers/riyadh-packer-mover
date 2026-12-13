@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import {
   Phone,
@@ -19,6 +19,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
+import { trackContactInteraction } from "@/lib/contactTracker";
 
 export const ContactPageContent: React.FC = () => {
   const { lang, t } = useLanguage();
@@ -34,25 +35,15 @@ export const ContactPageContent: React.FC = () => {
   const [message, setMessage] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
-  useEffect(() => {
-    const w = window as unknown as { gtag?: (...args: unknown[]) => void };
-    if (typeof w.gtag === "function") {
-      w.gtag("event", "conversion", {
-        send_to: "AW-18618100717/_BM5CNHV6McdEO3X5q1F",
-      });
-      try {
-        sessionStorage.setItem("rpm_contact_conv_sent", "1");
-      } catch {}
-    }
-  }, []);
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
+    trackContactInteraction("form", window.location.pathname);
 
     const w = window as unknown as { gtag?: (...args: unknown[]) => void };
     if (typeof w.gtag === "function") {
-      w.gtag("event", "contact_form_submit", {
+      w.gtag("event", "generate_lead", {
+        method: "form",
         service_type: service,
         language: lang,
       });

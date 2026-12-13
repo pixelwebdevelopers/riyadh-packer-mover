@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { MobileDrawer } from "@/components/MobileDrawer";
 import { Footer } from "@/components/Footer";
 import { MobileBottomBar } from "@/components/MobileBottomBar";
+import { trackContactInteraction } from "@/lib/contactTracker";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -15,34 +16,31 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       const anchor = target?.closest("a");
       if (!anchor) return;
       const href = anchor.getAttribute("href") || "";
-      const isPhone = href.startsWith("tel:");
-      const isWhatsApp = href.includes("wa.me");
-      if (!isPhone && !isWhatsApp) return;
-
-      const w = window as unknown as { gtag?: (...args: unknown[]) => void };
-      if (typeof w.gtag !== "function") return;
-
-      w.gtag("event", "contact_click", {
-        method: isPhone ? "phone" : "whatsapp",
-        link_url: href,
-      });
-
-      try {
-        if (!sessionStorage.getItem("rpm_contact_conv_sent")) {
-          w.gtag("event", "conversion", {
-            send_to: "AW-18618100717/_BM5CNHV6McdEO3X5q1F",
+      if (href.startsWith("tel:")) {
+        trackContactInteraction("phone", window.location.pathname);
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        if (typeof w.gtag === "function") {
+          w.gtag("event", "generate_lead", {
+            method: "phone",
+            link_url: href,
+            page_path: window.location.pathname,
           });
-          sessionStorage.setItem("rpm_contact_conv_sent", "1");
         }
-      } catch {
-        w.gtag("event", "conversion", {
-          send_to: "AW-18618100717/_BM5CNHV6McdEO3X5q1F",
-        });
+      } else if (href.includes("wa.me")) {
+        trackContactInteraction("whatsapp", window.location.pathname);
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        if (typeof w.gtag === "function") {
+          w.gtag("event", "generate_lead", {
+            method: "whatsapp",
+            link_url: href,
+            page_path: window.location.pathname,
+          });
+        }
       }
     };
 
-    document.addEventListener("click", handleContactClick);
-    return () => document.removeEventListener("click", handleContactClick);
+    document.addEventListener("click", handleContactClick, { capture: true });
+    return () => document.removeEventListener("click", handleContactClick, { capture: true });
   }, []);
 
   return (

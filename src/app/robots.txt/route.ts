@@ -23,7 +23,7 @@ const ALLOWED_BOTS = [
 
 export async function GET() {
   const blocks = ALLOWED_BOTS.map(
-    (ua) => `User-agent: ${ua}\nAllow: /`
+    (ua) => `User-agent: ${ua}\nAllow: /\nDisallow: /count\nDisallow: /api/`
   ).join("\n\n");
 
   const body = [
