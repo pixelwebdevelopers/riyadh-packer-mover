@@ -66,10 +66,6 @@ export default async function CountPage() {
             <h1 className="text-2xl sm:text-3xl font-black text-white mt-1">
               Unique Contact Count
             </h1>
-            <p className="text-sm text-slate-400 mt-1">
-              1 count per visitor session (24-hour deduplication window in{" "}
-              <code className="text-amber-300">riyadh_mover_packer.contact_count</code>)
-            </p>
           </div>
           <a
             href="/count"

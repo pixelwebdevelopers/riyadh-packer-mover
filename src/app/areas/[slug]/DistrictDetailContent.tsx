@@ -621,6 +621,116 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
         </div>
       </section>
 
+      {/* 3.5 Structured Moving Cost, Fleet & Duration Table (SEO + AI Extraction) */}
+      <section className="py-8 px-4 sm:px-6 max-w-5xl mx-auto">
+        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm overflow-hidden">
+          <div className="mb-5">
+            <h2 className="text-xl sm:text-2xl font-black text-[#002B49]">
+              {lang === "ar"
+                ? `جدول أسعار ومواصفات نقل العفش في ${district.name.ar} (2026)`
+                : `2026 Moving Cost, Truck & Crew Guide for ${district.name.en}`}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1">
+              {lang === "ar"
+                ? `تقديرات شاملة لسيارة الدينا المقفلة والعمالة والفك والتركيب داخل ${district.name.ar} (${district.zone.ar}).`
+                : `Transparent SAR benchmarks including closed Dyna truck, loading crew, and carpentry in ${district.name.en}, ${district.zone.en}.`}
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-start border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#002B49] text-white">
+                  <th className="py-3 px-4 text-start font-bold rounded-ss-xl">
+                    {lang === "ar" ? "حجم المنزل / الخدمة" : "Home Size / Service"}
+                  </th>
+                  <th className="py-3 px-4 text-start font-bold">
+                    {lang === "ar" ? "نوع السيارة" : "Vehicle Size"}
+                  </th>
+                  <th className="py-3 px-4 text-start font-bold">
+                    {lang === "ar" ? "العمالة والمدة" : "Crew & Duration"}
+                  </th>
+                  <th className="py-3 px-4 text-start font-bold rounded-se-xl">
+                    {lang === "ar" ? "السعر التقديري (ريال)" : "Estimated Rate (SAR)"}
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200">
+                <tr className="hover:bg-slate-50">
+                  <td className="py-3 px-4 font-bold text-[#002B49]">
+                    {lang === "ar" ? "استوديو / غرفة واحدة" : "Studio / Single Room"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "ونيت مقفل / دينا 4.2م" : "Closed Wanait / 4.2m Dyna"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "2–3 عمال (2–3 ساعات)" : "2–3 Movers (2–3 hrs)"}
+                  </td>
+                  <td className="py-3 px-4 font-black text-emerald-700">
+                    {district.startingPrice} – 450 SAR
+                  </td>
+                </tr>
+                <tr className="hover:bg-slate-50">
+                  <td className="py-3 px-4 font-bold text-[#002B49]">
+                    {lang === "ar" ? "شقة غرفتين وصالة" : "2-Bedroom Apartment"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "دينا مقفلة 4.5 متر" : "4.5m Closed Box Dyna"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "3–4 عمال + نجار (3–4 ساعات)" : "3–4 Movers + Carpenter (3–4 hrs)"}
+                  </td>
+                  <td className="py-3 px-4 font-black text-emerald-700">
+                    450 – 650 SAR
+                  </td>
+                </tr>
+                <tr className="hover:bg-slate-50">
+                  <td className="py-3 px-4 font-bold text-[#002B49]">
+                    {lang === "ar" ? "شقة 3 غرف وصالة" : "3-Bedroom Apartment"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "دينا جامبو 6 متر" : "6m Jumbo Closed Dyna"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? `4–5 عمال + نجار (${district.typicalDuration})` : `4–5 Movers + Carpenter (${district.typicalDuration})`}
+                  </td>
+                  <td className="py-3 px-4 font-black text-emerald-700">
+                    650 – 950 SAR
+                  </td>
+                </tr>
+                <tr className="hover:bg-slate-50">
+                  <td className="py-3 px-4 font-bold text-[#002B49]">
+                    {lang === "ar" ? "فيلا / دبلكس عائلي" : "Family Villa / Duplex"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "2 دينا مقفلة 6 متر" : "2× 6m Jumbo Closed Dynas"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "6+ عمال + نجارين + فني تكييف" : "6+ Movers + Carpenters + AC Tech"}
+                  </td>
+                  <td className="py-3 px-4 font-black text-emerald-700">
+                    1,350 – 2,800+ SAR
+                  </td>
+                </tr>
+                <tr className="hover:bg-slate-50">
+                  <td className="py-3 px-4 font-bold text-[#002B49]">
+                    {lang === "ar" ? "فك وتركيب مكيف سبليت" : "Split AC Removal & Setup"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "فني تكييف معتمد" : "Certified HVAC Technician"}
+                  </td>
+                  <td className="py-3 px-4 text-slate-600">
+                    {lang === "ar" ? "مع حبس الفريون وفحص المواسير" : "Freon Lock + Copper Line Check"}
+                  </td>
+                  <td className="py-3 px-4 font-black text-emerald-700">
+                    120 – 180 SAR / {lang === "ar" ? "وحدة" : "unit"}
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* 4. Local FAQs */}
       <section className="py-12 px-4 sm:px-6 max-w-4xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-8 space-y-2">
