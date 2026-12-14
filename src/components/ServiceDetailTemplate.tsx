@@ -16,7 +16,6 @@ import {
   Sparkles,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 import { ServiceDetail } from "@/data/pagesContent";
@@ -159,11 +158,9 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
-      {/* Breadcrumb Navigation */}
-      <Breadcrumb items={breadcrumbItems} />
-
       {/* Hero Section */}
       <PageHero
+        breadcrumbItems={breadcrumbItems}
         badge={service.heroBadge}
         title={service.heroTitle}
         subtitle={service.heroSubtitle}

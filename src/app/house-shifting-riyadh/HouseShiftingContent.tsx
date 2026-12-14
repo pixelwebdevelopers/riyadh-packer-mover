@@ -22,6 +22,7 @@ import {
   AlertTriangle,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { Breadcrumb } from "@/components/Breadcrumb";
 import { useLanguage } from "@/context/LanguageContext";
 import {
   HOUSE_SHIFTING_FAQS_EN,
@@ -122,18 +123,21 @@ export const HouseShiftingContent: React.FC = () => {
   return (
     <div className="min-h-screen bg-slate-50">
       {/* 1. Hero Section */}
-      <section className="relative bg-[#002B49] text-white py-14 sm:py-20 overflow-hidden">
+      <section className="relative bg-[#002B49] text-white pt-10 pb-14 sm:pb-20 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
           {/* Breadcrumbs */}
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-slate-300 mb-6 flex-wrap">
-            <Link href={localePath("/")} className="hover:text-[#F5A623] transition-colors">
-              {isAr ? "الرئيسية" : "Home"}
-            </Link>
-            <ArrowIcon className="w-3.5 h-3.5 text-slate-400" />
-            <span className="text-[#F5A623] font-bold">
-              {isAr ? "نقل عفش منازل بالرياض" : "House Shifting Riyadh"}
-            </span>
-          </nav>
+          <div className="mb-6">
+            <Breadcrumb
+              items={[
+                {
+                  name: {
+                    en: "House Shifting Riyadh",
+                    ar: "نقل عفش منازل بالرياض",
+                  },
+                },
+              ]}
+            />
+          </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-5">

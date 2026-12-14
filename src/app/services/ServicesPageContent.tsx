@@ -15,7 +15,6 @@ import {
   Clock,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -220,15 +219,12 @@ export const ServicesPageContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <Breadcrumb
-        items={[
+      <PageHero
+        breadcrumbItems={[
           {
             name: { en: "All Relocation Services", ar: "دليل خدمات نقل العفش" },
           },
         ]}
-      />
-
-      <PageHero
         badge={{
           en: "Comprehensive Moving Solutions in Riyadh",
           ar: "خدمات نقل أثاث متكاملة واحترافية في الرياض",

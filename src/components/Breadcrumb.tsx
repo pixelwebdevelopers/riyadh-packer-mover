@@ -15,13 +15,13 @@ interface BreadcrumbProps {
 }
 
 export const Breadcrumb: React.FC<BreadcrumbProps> = ({ items }) => {
-  const { lang, dir } = useLanguage();
+  const { lang, dir, localePath } = useLanguage();
 
   return (
     <nav aria-label="Breadcrumb" className="py-3 px-4 sm:px-6 bg-slate-900/60 border-b border-slate-800 text-xs">
       <div className="max-w-7xl mx-auto flex items-center flex-wrap gap-2 text-slate-300">
         <Link
-          href="/"
+          href={localePath("/")}
           className="flex items-center gap-1.5 hover:text-[#F5A623] transition-colors font-semibold"
         >
           <Home className="w-3.5 h-3.5 text-[#F5A623]" />
@@ -41,7 +41,7 @@ export const Breadcrumb: React.FC<BreadcrumbProps> = ({ items }) => {
                 </span>
               ) : (
                 <Link
-                  href={item.href}
+                  href={localePath(item.href)}
                   className="hover:text-[#F5A623] transition-colors font-medium truncate max-w-[150px] sm:max-w-none"
                 >
                   {item.name[lang]}

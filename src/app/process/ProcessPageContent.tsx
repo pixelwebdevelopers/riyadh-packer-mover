@@ -17,7 +17,6 @@ import {
   CheckSquare,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -169,15 +168,12 @@ export const ProcessPageContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <Breadcrumb
-        items={[
+      <PageHero
+        breadcrumbItems={[
           {
             name: { en: "Our Moving Process", ar: "كيف نعمل" },
           },
         ]}
-      />
-
-      <PageHero
         badge={{
           en: "Systematic 4-Stage Relocation Protocol",
           ar: "بروتوكول احترافي منظم من 4 مراحل لنقل الأثاث",

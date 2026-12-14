@@ -17,7 +17,6 @@ import {
   Layers,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -148,15 +147,8 @@ export const FleetPageContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <Breadcrumb
-        items={[
-          {
-            name: { en: "Our Fleet", ar: "أسطول النقل" },
-          },
-        ]}
-      />
-
       <PageHero
+        breadcrumbItems={[{ name: { en: "Our Fleet", ar: "أسطول النقل" } }]}
         badge={{
           en: "All-Enclosed Padded Dyna Fleet",
           ar: "أسطول متكامل من شاحنات الدينا المقفلة والمجهزة",

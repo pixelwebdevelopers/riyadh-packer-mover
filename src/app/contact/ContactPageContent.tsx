@@ -16,7 +16,6 @@ import {
   Building,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 import { trackContactInteraction } from "@/lib/contactTracker";
@@ -117,15 +116,8 @@ export const ContactPageContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <Breadcrumb
-        items={[
-          {
-            name: { en: "Contact Us", ar: "اتصل بنا" },
-          },
-        ]}
-      />
-
       <PageHero
+        breadcrumbItems={[{ name: { en: "Contact Us", ar: "اتصل بنا" } }]}
         badge={{
           en: "24/7 Available For Immediate Moving Bookings",
           ar: "متاحون على مدار 24 ساعة للحجوزات الفورية في الرياض",

@@ -3,6 +3,7 @@
 import React from "react";
 import { Phone, ShieldCheck, Clock } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { Breadcrumb, BreadcrumbItem } from "@/components/Breadcrumb";
 import { useLanguage } from "@/context/LanguageContext";
 
 interface PageHeroProps {
@@ -10,12 +11,14 @@ interface PageHeroProps {
   title: { en: string; ar: string };
   subtitle: { en: string; ar: string };
   highlightWord?: { en: string; ar: string };
+  breadcrumbItems?: BreadcrumbItem[];
 }
 
 export const PageHero: React.FC<PageHeroProps> = ({
   badge,
   title,
   subtitle,
+  breadcrumbItems,
 }) => {
   const { lang, dir } = useLanguage();
   const phoneRaw = "966530328860";
@@ -26,6 +29,12 @@ export const PageHero: React.FC<PageHeroProps> = ({
       {/* Background Accent Gradients */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-[#F5A623]/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
+
+      {breadcrumbItems && breadcrumbItems.length > 0 && (
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-6 relative z-10">
+          <Breadcrumb items={breadcrumbItems} />
+        </div>
+      )}
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10 text-center">
         {/* Badge */}

@@ -17,7 +17,6 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -126,15 +125,8 @@ export const AboutPageContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <Breadcrumb
-        items={[
-          {
-            name: { en: "About Us", ar: "من نحن" },
-          },
-        ]}
-      />
-
       <PageHero
+        breadcrumbItems={[{ name: { en: "About Us", ar: "من نحن" } }]}
         badge={{
           en: "15+ Years Relocation Excellence in Riyadh",
           ar: "أكثر من 15 عاماً من الخبرة والريادة في نقل العفش بالرياض",

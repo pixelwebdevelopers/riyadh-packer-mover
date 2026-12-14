@@ -3,7 +3,6 @@
 import React from "react";
 import Link from "next/link";
 import { ShieldCheck, FileText, Clock, CreditCard, Phone } from "lucide-react";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
@@ -62,18 +61,15 @@ export const TermsPageContent: React.FC = () => {
   return (
     <main className="min-h-screen bg-slate-50">
       <PageHero
+        breadcrumbItems={[
+          { name: { en: "Terms & Conditions", ar: "الشروط والأحكام" } },
+        ]}
         badge={{ en: "Official Service Policy", ar: "سياسة الخدمة الرسمية" }}
         title={{ en: "Terms & Conditions", ar: "الشروط والأحكام وضمان الخدمة" }}
         subtitle={{
           en: "Booking policy, transparent pricing terms, furniture safety guarantee, and customer rights at Riyadh Packers Movers.",
           ar: "سياسة الحجز، التسعير الشفاف، ضمان سلامة الأثاث، وحقوق العملاء لدى شركة نقل عفش بالرياض.",
         }}
-      />
-
-      <Breadcrumb
-        items={[
-          { name: { en: "Terms & Conditions", ar: "الشروط والأحكام" } },
-        ]}
       />
 
       <section className="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-8">

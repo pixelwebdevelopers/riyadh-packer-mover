@@ -13,7 +13,6 @@ import {
   Sparkles,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -141,15 +140,12 @@ export const DistrictsPageContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <Breadcrumb
-        items={[
+      <PageHero
+        breadcrumbItems={[
           {
             name: { en: "Riyadh Districts Coverage", ar: "تغطية أحياء الرياض" },
           },
         ]}
-      />
-
-      <PageHero
         badge={{
           en: "Capital-Wide 24/7 Relocation Coverage",
           ar: "تغطية شاملة لكل قطاعات العاصمة على مدار 24 ساعة",
