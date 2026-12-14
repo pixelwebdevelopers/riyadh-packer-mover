@@ -20,13 +20,42 @@ import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 
 export const ServicesPageContent: React.FC = () => {
-  const { lang, dir } = useLanguage();
+  const { lang, dir, localePath } = useLanguage();
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
 
   const allServices = [
     {
+      slug: "house-shifting-riyadh",
+      href: "/house-shifting-riyadh",
+      title: {
+        en: "House Shifting in Riyadh (2027 Guide)",
+        ar: "نقل عفش منازل بالرياض (دليل 2027)",
+      },
+      desc: {
+        en: "Turnkey house shifting across Riyadh from 300 SAR. Enclosed Dyna trucks, IKEA/European carpentry, 5-layer packing & gated compound compliance.",
+        ar: "خدمة نقل عفش منازل متكاملة بالرياض تبدأ من 300 ريال مع دينا مقفلة، نجارين محترفين، تغليف خماسي الطبقات، وتصاريح الكمباوندات.",
+      },
+      image: "/images/service-residential.jpg",
+      tag: { en: "Most Requested", ar: "الأكثر طلباً" },
+      features: {
+        en: [
+          "Transparent 2027 SAR rates from 300 SAR",
+          "Apartments, villas & gated compounds",
+          "Master carpentry & split AC transfer",
+          "20–30 min dispatch across all 5 zones",
+        ],
+        ar: [
+          "أسعار 2027 شفافة تبدأ من 300 ريال",
+          "نقل الشقق والفلل والكمباوندات المغلقة",
+          "فك وتركيب غرف النوم والمكيفات",
+          "وصول سريع خلال 20–30 دقيقة بالرياض",
+        ],
+      },
+    },
+    {
       slug: "residential-moving",
+      href: "/services/residential-moving",
       title: {
         en: "Apartment, Villa & Penthouse Moving",
         ar: "نقل عفش الشقق والفلل والقصور",
@@ -242,7 +271,7 @@ export const ServicesPageContent: React.FC = () => {
 
                 <div className="p-6 sm:p-7 space-y-4">
                   <h2 className="text-xl font-black text-slate-900 group-hover:text-[#002B49] transition-colors">
-                    <Link href={`/services/${service.slug}`}>
+                    <Link href={localePath(service.href || `/services/${service.slug}`)}>
                       {service.title[lang]}
                     </Link>
                   </h2>
@@ -263,7 +292,7 @@ export const ServicesPageContent: React.FC = () => {
 
               <div className="p-6 pt-0 space-y-2.5">
                 <Link
-                  href={`/services/${service.slug}`}
+                  href={localePath(service.href || `/services/${service.slug}`)}
                   className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#002B49] hover:bg-[#001D33] text-white text-xs font-black transition-all shadow-sm"
                 >
                   <span>{lang === "ar" ? "تفاصيل الخدمة الكاملة" : "View Service Details"}</span>

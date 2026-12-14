@@ -146,7 +146,7 @@ export const HouseShiftingContent: React.FC = () => {
                 </span>
               </div>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-tight">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-tight text-white">
                 {isAr ? (
                   <>
                     نقل عفش منازل بالرياض <span className="text-[#F5A623]">بأعلى معايير الأمان</span>

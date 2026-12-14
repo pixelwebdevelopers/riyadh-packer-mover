@@ -61,6 +61,11 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
       title: { en: "Furniture Dismantle & Assembly", ar: "فك وتركيب أثاث ومطابخ" },
     },
     {
+      href: "/house-shifting-riyadh",
+      icon: Home,
+      title: { en: "House Shifting in Riyadh", ar: "نقل عفش منازل بالرياض" },
+    },
+    {
       href: "/services/packing-services",
       icon: Package,
       title: { en: "Protective Packing & Boxes", ar: "التغليف الاحترافي والكراتين" },

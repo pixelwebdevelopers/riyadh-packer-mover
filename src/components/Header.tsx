@@ -145,6 +145,23 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               <div className="absolute top-full start-0 w-80 bg-white rounded-2xl shadow-2xl border border-slate-200/90 p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                 <div className="space-y-1">
                   <Link
+                    href={localePath("/house-shifting-riyadh")}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-[#002B49] text-[#F5A623] flex items-center justify-center flex-shrink-0 transition-colors">
+                      <Home className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "نقل عفش منازل بالرياض" : "House Shifting in Riyadh"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "دليل وأسعار نقل المنازل 2027" : "Complete Home & Villa Guide"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
                     href={localePath("/services/residential-moving")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
