@@ -206,8 +206,22 @@ export const StructuredData: React.FC = () => {
             }
           ]
         }
-      },
+      }
+    ]
+  };
 
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(masterGraph) }}
+    />
+  );
+};
+
+export const HomeStructuredData: React.FC = () => {
+  const homeGraph = {
+    "@context": "https://schema.org",
+    "@graph": [
       // 3. HowTo Entity (Answer Engine Optimization for "How to move" queries)
       {
         "@type": "HowTo",
@@ -328,7 +342,7 @@ export const StructuredData: React.FC = () => {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(masterGraph) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(homeGraph) }}
     />
   );
 };

@@ -14,6 +14,15 @@ export interface DistrictRegistryItem {
   layoutVariant: DistrictLayoutVariant;
 }
 
+export interface DistrictSummary {
+  slug: string;
+  name: { en: string; ar: string };
+  zone: { en: string; ar: string };
+  heroSubtitle: { en: string; ar: string };
+  startingPrice: string;
+  typicalDuration: string;
+}
+
 export const RIYADH_ZONES: Record<
   RiyadhZoneKey,
   {

@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { ServiceDetailTemplate } from "@/components/ServiceDetailTemplate";
 import { servicesData } from "@/data/pagesContent";
-import { getLanguageAlternates } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Furniture Dismantling & Assembly Riyadh | Master Carpenters & Handymen",
@@ -18,6 +18,13 @@ export const metadata: Metadata = {
     "نجار بالرياض شاطر",
   ],
   alternates: getLanguageAlternates("/services/furniture-assembly", "en"),
+  ...buildSocialMeta({
+    title: "Furniture Dismantling & Assembly Riyadh | Master Carpenters & Handymen",
+    description: "Professional carpenters in Riyadh for IKEA, Italian, and custom furniture dismantling and assembly. Wardrobes, modular kitchens, beds, curtain mounting, and TV wall brackets. Call 0530328860.",
+    path: "/services/furniture-assembly",
+    lang: "en",
+    image: "/images/service-assembly.jpg",
+  }),
 };
 
 export default function FurnitureAssemblyPage() {

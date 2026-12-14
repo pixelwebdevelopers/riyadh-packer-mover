@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { AboutPageContent } from "./AboutPageContent";
-import { getLanguageAlternates } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "About Riyadh Packers Movers | 15+ Years Relocation Excellence",
@@ -15,6 +15,14 @@ export const metadata: Metadata = {
     "شركة نقل عفش مضمونة ومجربة",
   ],
   alternates: getLanguageAlternates("/about", "en"),
+  ...buildSocialMeta({
+    title: "About Riyadh Packers Movers | 15+ Years Relocation Excellence",
+    description:
+      "Certified carpenters, closed Dyna trucks, 100% damage-free safety guarantee, and 24/7 moving across Riyadh.",
+    path: "/about",
+    lang: "en",
+    image: "/images/crew-team.jpg",
+  }),
 };
 
 export default function AboutPage() {

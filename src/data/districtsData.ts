@@ -1,6 +1,7 @@
 import {
   DISTRICT_REGISTRY,
   DistrictLayoutVariant,
+  DistrictSummary,
   RiyadhZoneKey,
 } from "./districtRegistry";
 import { DISTRICTS_BATCH_1 } from "./districtsBatch1";
@@ -881,6 +882,25 @@ export function getPublishedDistrict(slug: string): DistrictDetail | undefined {
 
 export function getPublishedDistricts(): DistrictDetail[] {
   return Object.values(DISTRICTS_DATA).filter(isDistrictReady);
+}
+
+export function toDistrictSummary(d: DistrictDetail): DistrictSummary {
+  return {
+    slug: d.slug,
+    name: d.name,
+    zone: d.zone,
+    heroSubtitle: d.heroSubtitle,
+    startingPrice: d.startingPrice,
+    typicalDuration: d.typicalDuration,
+  };
+}
+
+export function getPublishedDistrictSummaries(): DistrictSummary[] {
+  return getPublishedDistricts().map(toDistrictSummary);
+}
+
+export function getPublishedDistrictNavLinks(): Array<{ slug: string; name: { en: string; ar: string } }> {
+  return getPublishedDistricts().map((d) => ({ slug: d.slug, name: d.name }));
 }
 
 export function getPublishedDistrictSlugs(): string[] {

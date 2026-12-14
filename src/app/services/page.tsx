@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { ServicesPageContent } from "./ServicesPageContent";
-import { getLanguageAlternates } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Professional Moving & Packing Services in Riyadh | Full Catalog",
@@ -15,6 +15,14 @@ export const metadata: Metadata = {
     "خدمات فك وتركيب وتغليف عفش",
   ],
   alternates: getLanguageAlternates("/services", "en"),
+  ...buildSocialMeta({
+    title: "Moving & Packing Services in Riyadh | Full Catalog",
+    description:
+      "Villa & apartment shifting, IKEA carpentry, 5-layer bubble packaging, office relocation, split AC service, and intercity transport.",
+    path: "/services",
+    lang: "en",
+    image: "/images/service-residential.jpg",
+  }),
 };
 
 export default function ServicesPage() {

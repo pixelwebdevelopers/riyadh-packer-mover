@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { ServiceDetailTemplate } from "@/components/ServiceDetailTemplate";
 import { servicesData } from "@/data/pagesContent";
-import { getLanguageAlternates } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Villa & Apartment Moving in Riyadh | Safe Household Relocation",
@@ -18,6 +18,14 @@ export const metadata: Metadata = {
     "دينا نقل اثاث بالرياض",
   ],
   alternates: getLanguageAlternates("/services/residential-moving", "en"),
+  ...buildSocialMeta({
+    title: "Villa & Apartment Moving in Riyadh | Safe Relocation",
+    description:
+      "Villa, penthouse, and apartment relocation with skilled carpenters, bubble wrap packing, closed Dyna trucks, and zero damage guarantee.",
+    path: "/services/residential-moving",
+    lang: "en",
+    image: "/images/service-residential.jpg",
+  }),
 };
 
 export default function ResidentialMovingPage() {

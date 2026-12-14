@@ -55,3 +55,44 @@ export const getLanguageAlternates = (
     },
   };
 };
+
+export const buildSocialMeta = ({
+  title,
+  description,
+  path,
+  lang = "en",
+  image = "/images/hero-movers.jpg",
+}: {
+  title: string;
+  description: string;
+  path: string;
+  lang?: "en" | "ar";
+  image?: string;
+}) => {
+  const cleanPath = path.startsWith("/") ? path : `/${path}`;
+  const url =
+    lang === "ar"
+      ? `${SITE_CONFIG.baseUrl}/ar${cleanPath === "/" ? "" : cleanPath}`
+      : `${SITE_CONFIG.baseUrl}${cleanPath === "/" ? "" : cleanPath}`;
+  const siteName =
+    lang === "ar" ? "شركة نقل عفش بالرياض" : "Riyadh Movers & Packers";
+  const locale = lang === "ar" ? "ar_SA" : "en_US";
+
+  return {
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName,
+      locale,
+      type: "website" as const,
+      images: [{ url: image, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image" as const,
+      title,
+      description,
+      images: [image],
+    },
+  };
+};

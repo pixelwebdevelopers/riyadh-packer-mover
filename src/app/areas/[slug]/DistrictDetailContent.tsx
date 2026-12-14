@@ -23,16 +23,14 @@ import {
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { useLanguage } from "@/context/LanguageContext";
-import {
-  DistrictDetail,
-  getDistrictLayoutVariant,
-  getNearbyPublishedDistricts,
-} from "@/data/districtsData";
-import { DistrictLayoutVariant } from "@/data/districtRegistry";
+import type { DistrictDetail } from "@/data/districtsData";
+import type { DistrictLayoutVariant, DistrictSummary } from "@/data/districtRegistry";
 import { SITE_CONFIG } from "@/config/site";
 
 interface Props {
   district: DistrictDetail;
+  variant: DistrictLayoutVariant;
+  nearbyDistricts: DistrictSummary[];
 }
 
 const VARIANT_IMAGES: Record<DistrictLayoutVariant, string> = {
@@ -66,15 +64,17 @@ const VARIANT_H1_SUBTITLE: Record<DistrictLayoutVariant, { en: string; ar: strin
   },
 };
 
-export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
+export const DistrictDetailContent: React.FC<Props> = ({
+  district,
+  variant,
+  nearbyDistricts,
+}) => {
   const { lang, dir, localePath } = useLanguage();
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
   const ArrowIcon = dir === "rtl" ? ArrowLeft : ArrowRight;
 
-  const variant = getDistrictLayoutVariant(district);
-  const nearbyDistricts = getNearbyPublishedDistricts(district, 4);
   const featureImage = district.heroImage || VARIANT_IMAGES[variant];
   const pageUrl =
     lang === "ar"
@@ -441,6 +441,8 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
               <div className="relative w-full h-52 sm:h-64 rounded-2xl overflow-hidden border border-slate-100 shadow-xs">
                 <Image
                   src={featureImage}
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 60vw"
                   alt={
                     lang === "ar"
                       ? `دينا نقل عفش مجهزة في ${district.name.ar}`

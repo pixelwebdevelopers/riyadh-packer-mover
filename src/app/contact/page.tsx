@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { ContactPageContent } from "./ContactPageContent";
-import { getLanguageAlternates } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contact Riyadh Packers Movers | 24/7 Phone & WhatsApp 0530328860",
@@ -15,6 +15,13 @@ export const metadata: Metadata = {
     "ارقام شركات نقل الاثاث بالرياض",
   ],
   alternates: getLanguageAlternates("/contact", "en"),
+  ...buildSocialMeta({
+    title: "Contact Riyadh Packers Movers | 24/7 Phone & WhatsApp",
+    description:
+      "Instant quotes, emergency Dyna truck dispatch, and household relocation booking in Riyadh. Call or WhatsApp +966 53 032 8860.",
+    path: "/contact",
+    lang: "en",
+  }),
 };
 
 export default function ContactPage() {

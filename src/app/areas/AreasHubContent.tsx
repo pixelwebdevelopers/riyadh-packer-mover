@@ -16,25 +16,28 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { useLanguage } from "@/context/LanguageContext";
 import {
-  getPublishedDistrict,
-  getPublishedDistricts,
-} from "@/data/districtsData";
-import {
   DISTRICT_REGISTRY,
+  DistrictSummary,
   RIYADH_ZONES,
   RiyadhZoneKey,
 } from "@/data/districtRegistry";
 
 const ZONE_ORDER: RiyadhZoneKey[] = ["central", "north", "east", "west", "south"];
 
-export const AreasHubContent: React.FC = () => {
+interface AreasHubContentProps {
+  districtsList?: DistrictSummary[];
+}
+
+export const AreasHubContent: React.FC<AreasHubContentProps> = ({
+  districtsList = [],
+}) => {
   const { lang, dir, localePath } = useLanguage();
   const [selectedZone, setSelectedZone] = useState<RiyadhZoneKey>("north");
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
   const ArrowIcon = dir === "rtl" ? ArrowLeft : ArrowRight;
 
-  const districtsList = getPublishedDistricts();
+  const publishedSlugs = new Set(districtsList.map((d) => d.slug));
   const activeZoneMeta = RIYADH_ZONES[selectedZone];
   const activeZoneItems = DISTRICT_REGISTRY.filter(
     (item) => item.zoneKey === selectedZone
@@ -285,8 +288,7 @@ export const AreasHubContent: React.FC = () => {
             </h4>
             <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
               {activeZoneItems.map((item) => {
-                const publishedDoc = getPublishedDistrict(item.slug);
-                if (publishedDoc) {
+                if (publishedSlugs.has(item.slug)) {
                   return (
                     <Link
                       key={item.slug}

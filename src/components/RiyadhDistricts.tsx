@@ -6,14 +6,18 @@ import Link from "next/link";
 import { MapPin, Navigation, Clock, ShieldCheck, Check, ArrowRight, ArrowLeft } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
-import { getPublishedDistricts } from "@/data/districtsData";
 
-export const RiyadhDistricts: React.FC = () => {
+interface RiyadhDistrictsProps {
+  publishedDistricts?: Array<{ slug: string; name: { en: string; ar: string } }>;
+}
+
+export const RiyadhDistricts: React.FC<RiyadhDistrictsProps> = ({
+  publishedDistricts = [],
+}) => {
   const { lang, dir, t, localePath } = useLanguage();
   const [selectedZone, setSelectedZone] = useState<number>(0);
   const phoneRaw = "966530328860";
   const ArrowIcon = dir === "rtl" ? ArrowLeft : ArrowRight;
-  const publishedDistricts = getPublishedDistricts();
 
   return (
     <section id="districts" className="py-20 bg-[#002B49] text-white relative overflow-hidden">

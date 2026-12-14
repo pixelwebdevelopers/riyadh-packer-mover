@@ -1,6 +1,12 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getPublishedDistrict, getPublishedDistrictSlugs } from "@/data/districtsData";
+import {
+  getDistrictLayoutVariant,
+  getNearbyPublishedDistricts,
+  getPublishedDistrict,
+  getPublishedDistrictSlugs,
+  toDistrictSummary,
+} from "@/data/districtsData";
 import { DistrictDetailContent } from "@/app/areas/[slug]/DistrictDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
@@ -55,5 +61,11 @@ export default function ArabicDistrictPage({ params }: PageProps) {
     notFound();
   }
 
-  return <DistrictDetailContent district={district} />;
+  return (
+    <DistrictDetailContent
+      district={district}
+      variant={getDistrictLayoutVariant(district)}
+      nearbyDistricts={getNearbyPublishedDistricts(district, 4).map(toDistrictSummary)}
+    />
+  );
 }

@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ServiceDetailTemplate } from "@/components/ServiceDetailTemplate";
 import { servicesData } from "@/data/pagesContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 interface PageProps {
   params: { slug: string };
@@ -22,20 +22,13 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: `${service.metaTitle.ar} | الرياض`,
     description: service.metaDescription.ar,
     alternates: getLanguageAlternates(`/services/${params.slug}`, "ar"),
-    openGraph: {
+    ...buildSocialMeta({
       title: service.metaTitle.ar,
       description: service.metaDescription.ar,
-      url: `${SITE_CONFIG.baseUrl}/ar/services/${params.slug}`,
-      siteName: "شركة نقل عفش بالرياض",
-      locale: "ar_SA",
-      type: "website",
-      images: [
-        {
-          url: service.image,
-          alt: service.metaTitle.ar,
-        },
-      ],
-    },
+      path: `/services/${params.slug}`,
+      lang: "ar",
+      image: service.image,
+    }),
   };
 }
 

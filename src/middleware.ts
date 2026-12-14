@@ -93,7 +93,13 @@ export function middleware(request: NextRequest) {
     });
   }
 
-  const response = NextResponse.next();
+  const requestHeaders = new Headers(request.headers);
+  const isArabic = pathname === "/ar" || pathname.startsWith("/ar/");
+  requestHeaders.set("x-locale", isArabic ? "ar" : "en");
+
+  const response = NextResponse.next({
+    request: { headers: requestHeaders },
+  });
   if (pathname === "/count" || pathname.startsWith("/count/") || pathname.startsWith("/api/")) {
     response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
     return response;

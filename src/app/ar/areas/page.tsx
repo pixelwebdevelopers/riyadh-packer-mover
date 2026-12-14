@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { AreasHubContent } from "@/app/areas/AreasHubContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getPublishedDistrictSummaries } from "@/data/districtsData";
 
 export const metadata: Metadata = {
   title: "أحياء الرياض لنقل العفش | تغطية شاملة لشمال وشرق وغرب وجنوب الرياض",
@@ -18,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function ArabicAreasPage() {
-  return <AreasHubContent />;
+  return <AreasHubContent districtsList={getPublishedDistrictSummaries()} />;
 }

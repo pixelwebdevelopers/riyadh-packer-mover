@@ -19,6 +19,9 @@ const ALLOWED_BOTS = [
   "Applebot-Extended",
   "cohere-ai",
   "Bytespider",
+  "CCBot",
+  "FacebookBot",
+  "Amazonbot",
 ];
 
 export async function GET() {

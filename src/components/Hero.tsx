@@ -30,20 +30,22 @@ export const Hero: React.FC = () => {
             </span>
           </div>
 
-          {/* Main Headline (Semantic H2 on mobile to guarantee exactly 1 H1 per page for SEO) */}
-          <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-[1.18] mb-2.5">
+          {/* Main Headline (Visible H1 on Mobile-First Indexing) */}
+          <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-[1.18] mb-2.5">
             {lang === "ar" ? (
               <>
-                شركة نقل عفش <br />
+                شركة نقل عفش{" "}
+                <br />
                 <span className="text-[#F5A623]">بالرياض مع الفك والتركيب</span>
               </>
             ) : (
               <>
-                Professional Movers &amp;<br />
+                Professional Movers &amp;{" "}
+                <br />
                 Packers <span className="text-[#F5A623]">in Riyadh</span>
               </>
             )}
-          </h2>
+          </h1>
 
           {/* Paragraph */}
           <p className="text-slate-200 text-xs sm:text-sm leading-relaxed mb-4 max-w-md mx-auto">
@@ -236,19 +238,21 @@ export const Hero: React.FC = () => {
               </div>
 
               {/* Headline */}
-              <h1 className="text-[44px] xl:text-[52px] font-black text-white tracking-tight leading-[1.12]">
+              <h2 className="text-[44px] xl:text-[52px] font-black text-white tracking-tight leading-[1.12]">
                 {lang === "ar" ? (
                   <>
-                    شركة نقل عفش <br />
+                    شركة نقل عفش{" "}
+                    <br />
                     <span className="text-[#F5A623]">بالرياض مع الفك والتركيب</span>
                   </>
                 ) : (
                   <>
-                    Professional Movers &amp;<br />
+                    Professional Movers &amp;{" "}
+                    <br />
                     Packers <span className="text-[#F5A623]">in Riyadh</span>
                   </>
                 )}
-              </h1>
+              </h2>
 
               {/* Subtitle */}
               <p className="text-slate-200 text-base leading-relaxed max-w-xl font-normal">
