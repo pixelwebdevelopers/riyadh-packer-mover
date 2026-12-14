@@ -8,13 +8,13 @@ export const MarqueeBanner: React.FC = () => {
   const { lang } = useLanguage();
 
   const itemsEn = [
-    { icon: Truck, text: "LIVE MOVING DISPATCH IN RIYADH" },
+    { icon: Truck, text: "24/7 MOVERS AND PACKERS IN RIYADH" },
     { icon: Clock, text: "FAST 25–30 MINUTE ON-SITE ARRIVAL" },
     { icon: ShieldCheck, text: "100% ZERO-DAMAGE GUARANTEE" },
-    { icon: Wrench, text: "MASTER CARPENTERS FOR IKEA & BEDROOMS" },
-    { icon: Package, text: "HEAVY-DUTY MULTI-LAYER BUBBLE PACKAGING" },
-    { icon: Phone, text: "24/7 DIRECT CALL DESK: 0530328860" },
-    { icon: Sparkles, text: "COVERING NORTH, EAST, WEST & SOUTH RIYADH" },
+    { icon: Wrench, text: "MASTER CARPENTERS FOR VILLA & IKEA MOVING" },
+    { icon: Package, text: "HEAVY-DUTY 5-LAYER BUBBLE PACKAGING" },
+    { icon: Phone, text: "DIRECT DISPATCH DESK: 0530328860" },
+    { icon: Sparkles, text: "NORTH, EAST, CENTRAL, WEST & SOUTH DISTRICTS" },
   ];
 
   const itemsAr = [
@@ -37,11 +37,11 @@ export const MarqueeBanner: React.FC = () => {
       {/* Infinite Scrolling Track */}
       <div className="relative flex overflow-x-hidden">
         <div className="animate-marquee flex items-center gap-8 whitespace-nowrap">
-          {items.concat(items).map((item, idx) => {
+          {items.map((item, idx) => {
             const Icon = item.icon;
             return (
               <div
-                key={idx}
+                key={`a-${idx}`}
                 className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/80 border border-slate-700/70 text-xs sm:text-sm font-bold text-slate-100 shadow-sm"
               >
                 <Icon className="w-4 h-4 text-[#F5A623] flex-shrink-0" />
@@ -50,6 +50,21 @@ export const MarqueeBanner: React.FC = () => {
               </div>
             );
           })}
+          <div className="flex items-center gap-8" aria-hidden="true">
+            {items.map((item, idx) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  key={`b-${idx}`}
+                  className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/80 border border-slate-700/70 text-xs sm:text-sm font-bold text-slate-100 shadow-sm"
+                >
+                  <Icon className="w-4 h-4 text-[#F5A623] flex-shrink-0" />
+                  <span>{item.text}</span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#F5A623] ms-2 opacity-80" />
+                </div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </div>

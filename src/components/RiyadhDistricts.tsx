@@ -147,6 +147,39 @@ export const RiyadhDistricts: React.FC<RiyadhDistrictsProps> = ({
             </div>
           </div>
 
+          {/* Intercity Routes from Riyadh Quick Links */}
+          <div className="mt-6 pt-5 border-t border-slate-700/60 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-xs font-extrabold text-[#F5A623] uppercase tracking-wider">
+                {lang === "ar" ? "خطوط النقل بين المدن من الرياض:" : "Intercity Moving Routes from Riyadh:"}
+              </p>
+              <Link
+                href={localePath("/routes")}
+                className="text-xs font-bold text-slate-300 hover:text-[#F5A623] inline-flex items-center gap-1"
+              >
+                <span>{lang === "ar" ? "جميع خطوط المدن" : "All Intercity Routes"}</span>
+                <ArrowIcon className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {[
+                { slug: "riyadh-to-jeddah", en: "Riyadh → Jeddah", ar: "الرياض ← جدة" },
+                { slug: "riyadh-to-dammam", en: "Riyadh → Dammam & Khobar", ar: "الرياض ← الدمام والخبر" },
+                { slug: "riyadh-to-qassim", en: "Riyadh → Qassim", ar: "الرياض ← القصيم" },
+                { slug: "riyadh-to-abha", en: "Riyadh → Abha", ar: "الرياض ← أبها" },
+                { slug: "riyadh-to-al-kharj", en: "Riyadh → Al Kharj", ar: "الرياض ← الخرج" },
+              ].map((route) => (
+                <Link
+                  key={route.slug}
+                  href={localePath(`/routes/${route.slug}`)}
+                  className="px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-[#F5A623] text-slate-200 hover:text-[#002B49] border border-slate-700 hover:border-[#F5A623] text-[11px] font-bold transition-colors"
+                >
+                  {lang === "ar" ? route.ar : route.en}
+                </Link>
+              ))}
+            </div>
+          </div>
+
           {/* Coverage Guarantee Note */}
           <div className="mt-6 pt-5 border-t border-slate-700/60 flex items-center gap-2 text-xs text-slate-300">
             <ShieldCheck className="w-4 h-4 text-[#F5A623] flex-shrink-0" />

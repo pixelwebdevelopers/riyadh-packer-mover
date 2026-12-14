@@ -292,6 +292,55 @@ export const ServicesPageContent: React.FC = () => {
           ))}
         </div>
 
+        {/* Structured 2027 Services Comparison Table & FAQs (SEO + AI Extraction) */}
+        <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6 overflow-hidden">
+          <div>
+            <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+              {lang === "ar"
+                ? "مقارنة خدمات وأسعار نقل العفش بالرياض (2027)"
+                : "2027 Riyadh Moving Services & Rate Comparison"}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1">
+              {lang === "ar"
+                ? "نظرة شاملة على خدماتنا الأساسية، الوقت التقريبي، والأسعار بالريال السعودي."
+                : "Quick overview of our core relocation services, typical duration, and SAR benchmarks."}
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-start border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#002B49] text-white">
+                  <th className="py-3 px-4 text-start font-bold rounded-ss-xl">{lang === "ar" ? "الخدمة" : "Service"}</th>
+                  <th className="py-3 px-4 text-start font-bold">{lang === "ar" ? "الأكثر ملاءمة لـ" : "Best For"}</th>
+                  <th className="py-3 px-4 text-start font-bold">{lang === "ar" ? "المدة التقريبية" : "Duration"}</th>
+                  <th className="py-3 px-4 text-start font-bold rounded-se-xl">{lang === "ar" ? "السعر (ريال)" : "Starting Rate"}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200">
+                {[
+                  { slug: "residential-moving", name: { en: "Villa & Apartment Moving", ar: "نقل عفش فلل وشقق" }, for: { en: "Studios, apartments & detached villas", ar: "الاستوديوهات والشقق والفلل" }, dur: { en: "3–7 hrs", ar: "3–7 ساعات" }, rate: "300 – 2,800+ SAR" },
+                  { slug: "furniture-assembly", name: { en: "Furniture & IKEA Carpentry", ar: "فك وتركيب الغرف وايكيا" }, for: { en: "Bedrooms, dressing rooms & kitchens", ar: "غرف النوم، الدريسنج والمطابخ" }, dur: { en: "1.5–4.5 hrs", ar: "1.5–4.5 ساعات" }, rate: "150 – 450 SAR" },
+                  { slug: "packing-services", name: { en: "5-Layer Protective Packing", ar: "التغليف الكرتوني والفقاعي" }, for: { en: "Glassware, marble, TVs & sofas", ar: "الأواني، الرخام، الشاشات والكنب" }, dur: { en: "1.5–4 hrs", ar: "1.5–4 ساعات" }, rate: "150 – 750 SAR" },
+                  { slug: "commercial-office-relocation", name: { en: "Office & Corporate Moving", ar: "نقل مكاتب وشركات" }, for: { en: "IT servers, desks & archives", ar: "السيرفرات والمكاتب والأرشيف" }, dur: { en: "3–8 hrs", ar: "3–8 ساعات" }, rate: "750 – 4,500+ SAR" },
+                  { slug: "ac-installation-removal", name: { en: "Split AC Removal & Setup", ar: "فك وتركيب مكيفات سبليت" }, for: { en: "Freon lock & copper line extensions", ar: "حبس الفريون وتمديد النحاس" }, dur: { en: "1–3 hrs", ar: "1–3 ساعات" }, rate: "120 – 180 SAR / unit" },
+                  { slug: "intercity-moving", name: { en: "Intercity Moving (KSA)", ar: "النقل بين مدن المملكة" }, for: { en: "Jeddah, Dammam, Qassim, Abha & Kharj", ar: "جدة، الدمام، القصيم، أبها والخرج" }, dur: { en: "1.5–16 hrs", ar: "1.5–16 ساعة" }, rate: "400 – 3,200 SAR" },
+                ].map((row) => (
+                  <tr key={row.slug} className="hover:bg-slate-50">
+                    <td className="py-3 px-4 font-bold text-[#002B49]">
+                      <Link href={`/services/${row.slug}`} className="hover:text-[#F5A623] underline-offset-4 hover:underline">
+                        {row.name[lang]}
+                      </Link>
+                    </td>
+                    <td className="py-3 px-4 text-slate-600">{row.for[lang]}</td>
+                    <td className="py-3 px-4 text-slate-600">{row.dur[lang]}</td>
+                    <td className="py-3 px-4 font-black text-emerald-700">{row.rate}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         {/* Why Choose Our Relocation Standards Banner */}
         <div className="bg-[#002B49] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
           <div className="max-w-3xl space-y-4 relative z-10">
@@ -321,7 +370,7 @@ export const ServicesPageContent: React.FC = () => {
               </a>
 
               <Link
-                href="/riyadh-districts"
+                href="/areas"
                 className="inline-flex items-center gap-2 bg-slate-900/80 hover:bg-slate-900 text-white font-bold px-6 py-3.5 rounded-xl text-xs sm:text-sm border border-slate-700 transition-all"
               >
                 <Truck className="w-4 h-4 text-[#F5A623]" />

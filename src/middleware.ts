@@ -17,7 +17,7 @@ function buildMarkdownForPath(pathname: string): string {
 - **ساعات العمل:** 24 ساعة / 7 أيام في الأسبوع
 - **المقر الرئيسي:** طريق الملك فهد، حي العليا، الرياض 12211
 
-## الأسعار التقديرية الرسمية (2026)
+## الأسعار التقديرية الرسمية (2027)
 - **استوديو / غرفة واحدة:** 300 – 450 ريال
 - **شقة غرفتين وصالة:** 450 – 650 ريال
 - **شقة 3 غرف وصالة:** 650 – 950 ريال
@@ -45,7 +45,7 @@ function buildMarkdownForPath(pathname: string): string {
 - **Operating Hours:** 24/7 Round the Clock
 - **Headquarters:** King Fahd Road, Al Olaya, Riyadh 12211, Saudi Arabia
 
-## 2026 Moving Price Benchmarks (SAR)
+## 2027 Moving Price Benchmarks (SAR)
 | Move Size | Price Range (SAR) | Included |
 | :--- | :--- | :--- |
 | Studio / Single Room | 300 – 450 SAR | Closed Dyna/Wanait + crew + bed assembly |

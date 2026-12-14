@@ -26,6 +26,53 @@ interface ServiceDetailTemplateProps {
   service: ServiceDetail;
 }
 
+const SERVICE_PRICING_TABLES: Record<
+  string,
+  Array<{
+    item: { en: string; ar: string };
+    scope: { en: string; ar: string };
+    duration: { en: string; ar: string };
+    rate: string;
+  }>
+> = {
+  "residential-moving": [
+    { item: { en: "Studio / 1-Bedroom Flat", ar: "استوديو / غرفة وصالة" }, scope: { en: "Closed Wanait/4.2m Dyna + 2–3 crew", ar: "ونيت / دينا 4.2م + 2–3 عمال" }, duration: { en: "2–3 hrs", ar: "2–3 ساعات" }, rate: "300 – 450 SAR" },
+    { item: { en: "2-Bedroom Apartment", ar: "شقة غرفتين وصالة" }, scope: { en: "4.5m Closed Dyna + 3–4 crew + carpenter", ar: "دينا 4.5م + 3–4 عمال + نجار" }, duration: { en: "3–4 hrs", ar: "3–4 ساعات" }, rate: "450 – 650 SAR" },
+    { item: { en: "3-Bedroom Apartment", ar: "شقة 3 غرف وصالة" }, scope: { en: "6m Jumbo Dyna + 4–5 crew + carpentry", ar: "دينا جامبو 6م + 4–5 عمال + نجارة" }, duration: { en: "4–5.5 hrs", ar: "4–5.5 ساعات" }, rate: "650 – 950 SAR" },
+    { item: { en: "Detached Villa (4–6 BR)", ar: "فيلا مستقلة (4–6 غرف)" }, scope: { en: "2× 6m Dynas + 6+ crew + full packing", ar: "دينتين 6م + 6+ عمال + تغليف شامل" }, duration: { en: "6–8 hrs", ar: "6–8 ساعات" }, rate: "1,500 – 2,800+ SAR" },
+  ],
+  "furniture-assembly": [
+    { item: { en: "IKEA Bed & Wardrobe", ar: "سرير ودولاب ايكيا" }, scope: { en: "Disassembly, labeling & laser-leveled setup", ar: "فك وترقيم وإعادة تركيب بالميزان" }, duration: { en: "1.5–2.5 hrs", ar: "1.5–2.5 ساعة" }, rate: "150 – 280 SAR" },
+    { item: { en: "Master Italian Bedroom", ar: "غرفة نوم إيطالية كاملة" }, scope: { en: "Hinged/sliding closets, dresser & hydraulic bed", ar: "دولاب سحب/مفصلي، تسريحة وسرير هيدروليك" }, duration: { en: "2.5–4 hrs", ar: "2.5–4 ساعات" }, rate: "250 – 400 SAR" },
+    { item: { en: "Custom Dressing Room", ar: "غرفة ملابس مفصلة (دريسنج)" }, scope: { en: "LED wiring care, glass doors & soft-close hinges", ar: "فك الإنارة والأبواب الزجاجية والمفصلات" }, duration: { en: "3–4.5 hrs", ar: "3–4.5 ساعات" }, rate: "300 – 500 SAR" },
+    { item: { en: "Full Kitchen Refitting", ar: "فك وتركيب مطبخ كامل" }, scope: { en: "Cabinets, marble/granite alignment & silicone", ar: "خزائن، وزنية الرخام وتثبيت السيليكون" }, duration: { en: "3–5 hrs", ar: "3–5 ساعات" }, rate: "250 – 450 SAR" },
+  ],
+  "packing-services": [
+    { item: { en: "1-Bedroom Packing Kit", ar: "باقة تغليف شقة غرفة" }, scope: { en: "10 cartons + bubble roll + stretch film", ar: "10 كراتين + رول فقاعات + استرتش" }, duration: { en: "1.5–2 hrs", ar: "1.5–2 ساعة" }, rate: "150 – 220 SAR" },
+    { item: { en: "2–3 Bedroom Full Packing", ar: "تغليف شامل (غرفتين–3 غرف)" }, scope: { en: "20–25 double-wall cartons + 5-layer wrap", ar: "20–25 كرتون مزدوج + تغليف 5 طبقات" }, duration: { en: "2.5–3.5 hrs", ar: "2.5–3.5 ساعات" }, rate: "250 – 400 SAR" },
+    { item: { en: "Full Villa White-Glove Pack", ar: "تغليف فيلا كاملة (فاخر)" }, scope: { en: "40+ cartons, wardrobe boxes, corner shields", ar: "40+ كرتون، كراتين ملابس، زوايا حماية" }, duration: { en: "4–5.5 hrs", ar: "4–5.5 ساعات" }, rate: "450 – 750 SAR" },
+    { item: { en: "Fragile Glass & TV Crating", ar: "تغليف شاشات وتحف وزجاج" }, scope: { en: "Foam sheets, corrugated corners & felt pads", ar: "فوم، زوايا كرتونية ولباد مضاد للصدمات" }, duration: { en: "1 hr", ar: "ساعة واحدة" }, rate: "120 – 250 SAR" },
+  ],
+  "commercial-office-relocation": [
+    { item: { en: "Startup Office (5–8 Desks)", ar: "مكتب ناشئ (5–8 مكاتب)" }, scope: { en: "4.5m Closed Dyna + IT sleeves + file crates", ar: "دينا 4.5م + تغليف شاشات + صناديق أرشيف" }, duration: { en: "3–4 hrs", ar: "3–4 ساعات" }, rate: "750 – 1,200 SAR" },
+    { item: { en: "Mid-Size Office (10–20 Desks)", ar: "شركة متوسطة (10–20 مكتب)" }, scope: { en: "6m Dyna + workstation carpenters + Friday slot", ar: "دينا 6م + نجارو مكاتب + تنفيذ مسائي/جمعة" }, duration: { en: "4–6 hrs", ar: "4–6 ساعات" }, rate: "1,300 – 2,200 SAR" },
+    { item: { en: "Corporate Floor (25+ Desks)", ar: "طابق شركة (25+ مكتب)" }, scope: { en: "Multi-truck fleet + labeled IT & server racks", ar: "أسطول دينا + ترقيم الأقسام والسيرفرات" }, duration: { en: "6–9 hrs", ar: "6–9 ساعات" }, rate: "2,400 – 4,500+ SAR" },
+    { item: { en: "Medical Clinic / Showroom", ar: "عيادة طبية / معرض تجاري" }, scope: { en: "Custom glass/equipment padding & tower permits", ar: "تغليف أجهزة وزجاج وتصاريح الأبراج" }, duration: { en: "4–7 hrs", ar: "4–7 ساعات" }, rate: "1,200 – 2,800+ SAR" },
+  ],
+  "ac-installation-removal": [
+    { item: { en: "Single Split AC Transfer", ar: "نقل مكيف سبليت واحد" }, scope: { en: "Freon pump-down, unmount, mount & test", ar: "حبس الفريون، فك، تركيب وفحص التبريد" }, duration: { en: "60–90 mins", ar: "60–90 دقيقة" }, rate: "120 – 180 SAR" },
+    { item: { en: "3–4 Split AC Apartment Pack", ar: "باقة 3–4 مكيفات سبليت" }, scope: { en: "Full Freon lock, bracket leveling & drainage", ar: "حبس الفريون، ميزان الحوامل وتوصيل الصرف" }, duration: { en: "2.5–3.5 hrs", ar: "2.5–3.5 ساعات" }, rate: "420 – 650 SAR" },
+    { item: { en: "Window AC Removal & Setup", ar: "فك وتركيب مكيف شباك" }, scope: { en: "Frame sealing, foam insulation & secure fit", ar: "إغلاق الإطار، عزل الفوم والتثبيت الآمن" }, duration: { en: "45 mins / unit", ar: "45 دقيقة / وحدة" }, rate: "80 – 120 SAR" },
+    { item: { en: "Copper Pipe / Freon Top-Up", ar: "تمديد نحاس / تعبئة فريون" }, scope: { en: "American/Korean copper lines & R410A refill", ar: "نحاس أصلي وفحص ضغط وتعبئة R410A" }, duration: { en: "45–60 mins", ar: "45–60 دقيقة" }, rate: "100 – 220 SAR" },
+  ],
+  "intercity-moving": [
+    { item: { en: "Riyadh ↔ Al Kharj", ar: "الرياض ↔ الخرج" }, scope: { en: "85 km express shuttle (Closed Dyna + crew)", ar: "85 كم رحلة سريعة (دينا مقفلة + عمال)" }, duration: { en: "60–90 mins transit", ar: "60–90 دقيقة" }, rate: "400 – 850 SAR" },
+    { item: { en: "Riyadh ↔ Qassim (Buraidah)", ar: "الرياض ↔ القصيم (بريدة)" }, scope: { en: "350 km same-day 6m Dyna + carpentry", ar: "350 كم نفس اليوم (دينا 6م + نجار)" }, duration: { en: "3.5–5 hrs transit", ar: "3.5–5 ساعات" }, rate: "800 – 1,600 SAR" },
+    { item: { en: "Riyadh ↔ Dammam & Khobar", ar: "الرياض ↔ الدمام والخبر" }, scope: { en: "400 km same-day Eastern Province express", ar: "400 كم نفس اليوم للمنطقة الشرقية" }, duration: { en: "4–6 hrs transit", ar: "4–6 ساعات" }, rate: "900 – 1,800 SAR" },
+    { item: { en: "Riyadh ↔ Jeddah & Makkah", ar: "الرياض ↔ جدة ومكة" }, scope: { en: "950 km insulated 6m Dyna + return trip discount", ar: "950 كم دينا معزولة + خصم رحلات العودة" }, duration: { en: "10–14 hrs transit", ar: "10–14 ساعة" }, rate: "1,400 – 2,800 SAR" },
+  ],
+};
+
 export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
   service,
 }) => {
@@ -228,6 +275,54 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
                 ))}
               </div>
             </section>
+
+            {/* Structured Pricing & Specs Table (SEO + AI Extraction) */}
+            {SERVICE_PRICING_TABLES[service.slug] && (
+              <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-5 overflow-hidden">
+                <div>
+                  <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+                    {lang === "ar"
+                      ? `جدول أسعار ومواصفات ${service.heroTitle.ar} (2027)`
+                      : `2027 ${service.heroTitle.en} Rates & Specifications`}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-600 mt-1">
+                    {lang === "ar"
+                      ? "تقديرات واضحة شاملة العمالة والفنيين ومعدات الحماية داخل الرياض."
+                      : "Transparent SAR benchmarks including trained crew, technicians, and protective equipment."}
+                  </p>
+                </div>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-start border-collapse text-xs sm:text-sm">
+                    <thead>
+                      <tr className="bg-[#002B49] text-white">
+                        <th className="py-3 px-4 text-start font-bold rounded-ss-xl">
+                          {lang === "ar" ? "الباقة / النوع" : "Package / Tier"}
+                        </th>
+                        <th className="py-3 px-4 text-start font-bold">
+                          {lang === "ar" ? "المواصفات المشمولة" : "Included Scope"}
+                        </th>
+                        <th className="py-3 px-4 text-start font-bold">
+                          {lang === "ar" ? "المدة التقريبية" : "Est. Duration"}
+                        </th>
+                        <th className="py-3 px-4 text-start font-bold rounded-se-xl">
+                          {lang === "ar" ? "السعر (ريال)" : "Rate (SAR)"}
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-200">
+                      {SERVICE_PRICING_TABLES[service.slug].map((row, rIdx) => (
+                        <tr key={rIdx} className="hover:bg-slate-50">
+                          <td className="py-3 px-4 font-bold text-[#002B49]">{row.item[lang]}</td>
+                          <td className="py-3 px-4 text-slate-600">{row.scope[lang]}</td>
+                          <td className="py-3 px-4 text-slate-600">{row.duration[lang]}</td>
+                          <td className="py-3 px-4 font-black text-emerald-700">{row.rate}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            )}
 
             {/* FAQs Accordion */}
             <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-6">

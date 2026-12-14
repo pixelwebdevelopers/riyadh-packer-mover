@@ -213,6 +213,26 @@ export const servicesData: Record<string, ServiceDetail> = {
           ar: "نعم بالتأكيد، كافة سيارات الدينا المخصصة لنقل العفش لدينا مغلقة بصندوق معزول ومبطن لحماية مقتنياتك تماماً من الغبار والحرارة.",
         },
       },
+      {
+        q: {
+          en: "How much does moving an apartment or villa in Riyadh cost in 2027?",
+          ar: "كم تكلفة نقل عفش شقة أو فيلا بالرياض لعام 2027؟",
+        },
+        a: {
+          en: "Studios start at 300–450 SAR, 2-bedroom apartments cost 450–650 SAR, 3-bedroom apartments range from 650–950 SAR, and detached villas start at 1,500–2,800+ SAR.",
+          ar: "تبدأ أسعار الاستوديو من 300 إلى 450 ريال، شقق الغرفتين من 450 إلى 650 ريال، 3 غرف من 650 إلى 950 ريال، والفلل من 1,500 إلى 2,800+ ريال.",
+        },
+      },
+      {
+        q: {
+          en: "Do you carry heavy appliances down stairs without an elevator?",
+          ar: "هل ينقل العمال الثلاجات والغسالات من الأدوار العليا بدون مصعد؟",
+        },
+        a: {
+          en: "Yes, our crews use padded shoulder harnesses and stair dollies to safely lower fridges, washers, and wardrobes down walk-up stairs.",
+          ar: "نعم، عمالنا مجهزون بأحزمة حمل مبطنة وعربات سلالم لإنزال الثلاجات والغسالات والدواليب بأمان تام.",
+        },
+      },
     ],
     pricingNote: {
       en: "Standard apartment moves in Riyadh start from 350 to 600 SAR depending on room count, packing level, and floors. Full villa relocations are quoted based on volume.",
@@ -388,6 +408,36 @@ export const servicesData: Record<string, ServiceDetail> = {
         a: {
           en: "Yes, we bring heavy hammer drills, anchors, and laser levels to securely mount curtains, chandeliers, and wall TVs.",
           ar: "نعم، نأتي مجهزين بالدريل ومسامير الفيشر وموازين الليزر لتركيب الستائر والنجف والشاشات في أماكنها بدقة.",
+        },
+      },
+      {
+        q: {
+          en: "Can you assemble brand-new boxed IKEA, Home Box, or Abyat furniture?",
+          ar: "هل تركبون أثاث ايكيا وهوم بوكس وأبيات الجديد بالكرتون؟",
+        },
+        a: {
+          en: "Yes, our carpenters assemble brand-new boxed wardrobes, Pax closets, beds, and TV units with precision alignment and zero missing screws.",
+          ar: "نعم، يتولى نجارونا تجميع وتركيب الأثاث الجديد بالكرتون من ايكيا وهوم بوكس وأبيات بدقة عالية.",
+        },
+      },
+      {
+        q: {
+          en: "Do you modify and re-fit aluminum or wooden kitchens to a new layout?",
+          ar: "هل تقومون بتعديل وقص الرخام وإعادة تركيب المطابخ حسب المقاس الجديد؟",
+        },
+        a: {
+          en: "Yes, our kitchen technicians adjust cabinet layouts, trim marble/granite countertops, and seal edges with waterproof silicone.",
+          ar: "نعم، يقوم فنيو المطابخ بتعديل توزيع الخزائن وقص الرخام وتثبيت السيليكون العازل للماء.",
+        },
+      },
+      {
+        q: {
+          en: "What does standalone furniture carpentry cost in Riyadh?",
+          ar: "كم تكلفة خدمة نجار فك وتركيب أثاث بالرياض؟",
+        },
+        a: {
+          en: "Standalone carpentry starts from 150–280 SAR for IKEA beds/wardrobes and 250–450 SAR for master bedrooms or full kitchens.",
+          ar: "تبدأ أسعار النجارة المستقلة من 150 إلى 280 ريال لأسرة ودواليب ايكيا، ومن 250 إلى 450 ريال لغرف النوم الكبيرة أو المطابخ.",
         },
       },
     ],
@@ -567,6 +617,36 @@ export const servicesData: Record<string, ServiceDetail> = {
           ar: "نقوم بفك حبات الكريستال والقطع الزجاجية وتغليف كل قطعة بالفقاعات الهوائية ووضعها في كراتين مبطنة بالفوم لمنع أي ارتطام.",
         },
       },
+      {
+        q: {
+          en: "What packing materials do you use in Riyadh's summer heat?",
+          ar: "ما هي مواد التغليف المستخدمة لحماية الأثاث في حرارة صيف الرياض؟",
+        },
+        a: {
+          en: "We use 5-layer thermal bubble wrap, 60-micron stretch film, corrugated cardboard rolls, and thick felt blankets inside insulated Dyna trucks.",
+          ar: "نستخدم رولات فقاعات حرارية 5 طبقات، نايلون استرتش 60 ميكرون، كرتون مموج، ولباد قماشي سميك.",
+        },
+      },
+      {
+        q: {
+          en: "Can you deliver packing cartons to our home before moving day?",
+          ar: "هل يمكنكم توصيل الكراتين الفارغة للمنزل قبل يوم النقل؟",
+        },
+        a: {
+          en: "Yes, we can deliver double-wall cartons, tape, and bubble rolls ahead of time if you prefer packing personal items yourself.",
+          ar: "نعم، يمكننا توصيل الكراتين المقواة والشطرطون ورولات الفقاعات مسبقاً إذا رغبتم بتعبئة الأغراض الشخصية.",
+        },
+      },
+      {
+        q: {
+          en: "Do you provide hanging wardrobe boxes for formal clothes?",
+          ar: "هل توفرون كراتين ملابس معلقة للثياب والفساتين الرسمية؟",
+        },
+        a: {
+          en: "Yes, our villa and full-packing packages include tall wardrobe boxes with steel hanging bars so clothes stay wrinkle-free.",
+          ar: "نعم، تشمل باقات التغليف الكاملة كراتين ملابس طولية بعلاقات معدنية لحفظ الملابس بدون تجعد.",
+        },
+      },
     ],
     pricingNote: {
       en: "Full packing service starts from 200 SAR depending on apartment size and carton quantity required.",
@@ -742,6 +822,36 @@ export const servicesData: Record<string, ServiceDetail> = {
         a: {
           en: "Yes, we provide specialized anti-static bubble bags, monitor protective covers, and padded keyboard/mouse packaging.",
           ar: "نعم، نوفر أكياساً فقاعية مخصصة للأجهزة الإلكترونية وأغطية لحماية شاشات الكمبيوتر ولوحات المفاتيح بأمان.",
+        },
+      },
+      {
+        q: {
+          en: "Can you relocate offices overnight or on Fridays to avoid business downtime?",
+          ar: "هل تنفذون نقل المكاتب والشركات ليلاً أو يوم الجمعة لتجنب تعطيل العمل؟",
+        },
+        a: {
+          en: "Yes, our commercial division operates 24/7 and specializes in overnight and weekend office moves along King Fahd Rd, Olaya, and KAFD.",
+          ar: "نعم، نعمل على مدار 24 ساعة وننفذ نقل الشركات ليلاً أو يوم الجمعة في العليا وكافد وطريق الملك فهد دون أي توقف للعمل.",
+        },
+      },
+      {
+        q: {
+          en: "Do you coordinate service-elevator bookings and loading-bay permits in towers?",
+          ar: "هل تنسقون تصاريح التحميل ومصاعد الخدمة في الأبراج التجارية؟",
+        },
+        a: {
+          en: "Yes, we submit driver IDs, truck registration plates, and protective floor/elevator padding to satisfy building management rules.",
+          ar: "نعم، نوفر بيانات السائقين واللوحات وحمايات المصاعد والأرضيات مسبقاً وفق اشتراطات إدارة الأبراج.",
+        },
+      },
+      {
+        q: {
+          en: "How do you keep archive files and department desks organized?",
+          ar: "كيف تضمنون ترتيب ملفات الأرشيف ومكاتب الأقسام عند النقل؟",
+        },
+        a: {
+          en: "We use color-coded department labels and sealed archive crates so every desk, chair, and file cabinet lands in its exact new room.",
+          ar: "نستخدم ملصقات ملونة ومرقمة حسب القسم وصناديق أرشيف مغلقة لضمان وضع كل مكتب وملف في مكانه الصحيح.",
         },
       },
     ],
@@ -921,6 +1031,36 @@ export const servicesData: Record<string, ServiceDetail> = {
           ar: "سياراتنا مجهزة بنحاس كوري أصلي وعوازل حرارية، ونقوم بتمديد الأمتار الإضافية ولحامها بدقة وتزويد الفريون فوراً.",
         },
       },
+      {
+        q: {
+          en: "How do you prevent Freon gas leakage during split AC removal?",
+          ar: "كيف تمنعون تسرب غاز الفريون أثناء فك مكيفات السبليت؟",
+        },
+        a: {
+          en: "Our HVAC technicians run a pump-down cycle to lock all R410A/R22 refrigerant inside the outdoor compressor before disconnecting copper lines.",
+          ar: "يقوم فني التكييف بحبس غاز الفريون بالكامل داخل وحدة الكومبروسر الخارجية قبل فصل المواسير النحاسية.",
+        },
+      },
+      {
+        q: {
+          en: "Do you also remove and reinstall window ACs and seal wall openings?",
+          ar: "هل تفكون وتركبون مكيفات الشباك مع عزل الفتحات الجدارية؟",
+        },
+        a: {
+          en: "Yes, we handle window AC removal, wooden frame adjustment, and foam weather-stripping at 80–120 SAR per unit.",
+          ar: "نعم، نفك ونركب مكيفات الشباك مع ضبط الإطار الخشبي والعزل الحراري بسعر 80 إلى 120 ريال للوحدة.",
+        },
+      },
+      {
+        q: {
+          en: "Can you clean and test cooling efficiency after installation?",
+          ar: "هل تشمل الخدمة تنظيف الفلاتر وفحص كفاءة التبريد بعد التركيب؟",
+        },
+        a: {
+          en: "Yes, every reinstalled split AC undergoes vacuum/pressure verification, drain-line testing, and thermostat cooling checks.",
+          ar: "نعم، يتم فحص ضغط الفريون وتصريف المياه وكفاءة التبريد لكل مكيف بعد إعادة التركيب.",
+        },
+      },
     ],
     pricingNote: {
       en: "Split AC uninstallation + re-installation typically ranges between 150 to 250 SAR per unit depending on floor level and copper pipe requirements.",
@@ -1096,6 +1236,36 @@ export const servicesData: Record<string, ServiceDetail> = {
         a: {
           en: "No, we provide dedicated private Dyna trucks exclusively for your household, guaranteeing zero mix-ups or delays.",
           ar: "لا، نوفر دينا خاصة ومستقلة لأثاثك بالكامل لضمان الخصوصية التامة وسرعة الوصول دون أي خلط أو تأخير.",
+        },
+      },
+      {
+        q: {
+          en: "Do you offer return-trip discounts from Jeddah, Dammam, Qassim, or Abha to Riyadh?",
+          ar: "هل توفرون خصومات رحلات العودة من جدة والدمام والقصيم وأبها إلى الرياض؟",
+        },
+        a: {
+          en: "Yes! Our daily return-trip backhaul trucks save up to 25% on furniture moves heading back into Riyadh.",
+          ar: "نعم! توفر رحلات العودة اليومية خصماً يصل إلى 25% عند النقل من جدة أو الدمام أو القصيم أو أبها إلى الرياض.",
+        },
+      },
+      {
+        q: {
+          en: "How is furniture secured for 900+ km highway journeys across Saudi Arabia?",
+          ar: "كيف يتم تثبيت الأثاث وحمايته لمسافات تتجاوز 900 كم بين المدن؟",
+        },
+        a: {
+          en: "We use 5-layer thermal bubble wrap, felt blankets, double-wall cartons, and heavy ratchet straps anchored inside insulated 6m Dyna trucks.",
+          ar: "نستخدم تغليفاً خماسياً بالفقاعات واللباد والكراتين المزدوجة مع أحزمة ربط مشدودة داخل دينا 6 متر معزولة.",
+        },
+      },
+      {
+        q: {
+          en: "Are carpentry disassembly and reassembly at the destination city included?",
+          ar: "هل تشمل الخدمة فك الأثاث في الرياض وإعادة تركيبه في المدينة الجديدة؟",
+        },
+        a: {
+          en: "Yes, our crew dismantles bedrooms and kitchens in Riyadh and completes full reassembly upon arrival in Jeddah, Dammam, Qassim, Abha, or Al Kharj.",
+          ar: "نعم، يقوم فريقنا بالفك في الرياض وإعادة التركيب الكامل عند الوصول إلى جدة أو الدمام أو القصيم أو أبها أو الخرج.",
         },
       },
     ],

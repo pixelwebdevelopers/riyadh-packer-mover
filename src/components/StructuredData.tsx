@@ -222,65 +222,14 @@ export const HomeStructuredData: React.FC = () => {
   const homeGraph = {
     "@context": "https://schema.org",
     "@graph": [
-      // 3. HowTo Entity (Answer Engine Optimization for "How to move" queries)
-      {
-        "@type": "HowTo",
-        "@id": `${SITE_CONFIG.baseUrl}/#howto-relocation`,
-        "name": "كيف يتم نقل العفش في الرياض (بروتوكول الـ 4 خطوات) | How Moving Works in Riyadh",
-        "description": "البروتوكول المنظم لنقل الأثاث المنزلي والمكتبي بالرياض مع الحماية التامة والضمان ضد الخدش والكسر.",
-        "totalTime": "PT5H",
-        "estimatedCost": {
-          "@type": "MonetaryAmount",
-          "currency": "SAR",
-          "value": "550"
-        },
-        "supply": [
-          { "@type": "HowToSupply", "name": "رولات تغليف فقاعي هوائي مضاد للصدمات" },
-          { "@type": "HowToSupply", "name": "كراتين نقل سميكة متعددة الأحجام مقواة 3 طبقات" },
-          { "@type": "HowToSupply", "name": "بلاستيك سترتش رول حراري عازل للغبار" },
-          { "@type": "HowToSupply", "name": "بطانيات قماشية مبطنة للشاحنة" }
-        ],
-        "tool": [
-          { "@type": "HowToTool", "name": "دريل ومفكات لاسلكية متخصصة لفك غرف النوم وايكيا" },
-          { "@type": "HowToTool", "name": "تروليات وعربات هيدروليكية لنقل الأجهزة الثقيلة" },
-          { "@type": "HowToTool", "name": "أحزمة تثبيت مشدودة داخل شاحنة الدينا" }
-        ],
-        "step": [
-          {
-            "@type": "HowToStep",
-            "position": 1,
-            "name": "المعاينة وتحديد السعر الثابت",
-            "text": "يتم إرسال صور العفش وتفاصيل السكن عبر الواتساب لتحديد الحجم المطلوب وعدد سيارات الدينا والعمالة، مع تسعيرة نهائية ملزمة خالية من أي رسوم خفية."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 2,
-            "name": "الفك الدقيق والتغليف الاحترافي الثلاثي",
-            "text": "يقوم نجارون محترفون بفك الدواليب والأسرة والمطابخ، وتغليف كل قطعة بالبابلز والكرتون المقوى والسترتش لحمايتها من الغبار والخدش."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 3,
-            "name": "التحميل الآمن والنقل في دينا مقفلة",
-            "text": "رص الأثاث بنظام هندسي داخل دينا صندوق مقفل ونظيف مع تثبيته بأحزمة خاصة والانطلاق الآمن للمسكن الجديد."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 4,
-            "name": "إعادة التركيب وضبط الميزان والتسليم",
-            "text": "إعادة تركيب غرف النوم والمطابخ والمكيفات والستائر في المواقع المحددة وضبط ميزان الأبواب وتسليم المنزل جاهزاً للسكن."
-          }
-        ]
-      },
-
-      // 4. FAQPage Entity (Direct Extraction for Perplexity, ChatGPT & Google AI Overviews)
+      // 3. FAQPage Entity (Direct Extraction for Perplexity, ChatGPT & Google AI Overviews)
       {
         "@type": "FAQPage",
         "@id": `${SITE_CONFIG.baseUrl}/#faq`,
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "كم سعر نقل العفش داخل الرياض لعام 2026؟",
+            "name": "كم سعر نقل العفش داخل الرياض لعام 2027؟",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "يبدأ سعر نقل العفش في الرياض من 300 إلى 450 ريال للاستوديو والغرفة الواحدة، ومن 450 إلى 650 ريال لشقة غرفتين وصالة، ومن 650 إلى 950 ريال لشقة 3 غرف وصالة، ويبدأ من 1,500 إلى 2,800+ ريال للفلل الكبيرة. السعر يشمل سيارة دينا مقفلة، عمال تحميل مدربين، ونجار فك وتركيب."
@@ -320,7 +269,7 @@ export const HomeStructuredData: React.FC = () => {
           },
           {
             "@type": "Question",
-            "name": "How much does furniture moving cost in Riyadh in 2026?",
+            "name": "How much does furniture moving cost in Riyadh in 2027?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Furniture moving in Riyadh starts at 300–450 SAR for a studio or single room, 450–650 SAR for a 2-bedroom apartment, 650–950 SAR for a 3-bedroom apartment, and 1,500–2,800+ SAR for detached villas. Quotes include a closed Dyna truck, loading crew, and master carpentry."

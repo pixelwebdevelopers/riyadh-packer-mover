@@ -3,7 +3,7 @@ import { PricingPageContent } from "./PricingPageContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Moving Prices in Riyadh 2026 | Transparent Relocation Cost Guide",
+  title: "Moving Prices in Riyadh 2027 | Transparent Relocation Cost Guide",
   description:
     "How much does moving cost in Riyadh? Studio from 300 SAR, 2-bedroom 450–650 SAR, 3-bedroom 650–950 SAR, villas 1,500+ SAR. Zero hidden fees, closed Dyna trucks, carpentry included. Call 0530328860.",
   alternates: getLanguageAlternates("/prices", "en"),

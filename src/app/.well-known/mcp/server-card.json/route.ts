@@ -14,7 +14,7 @@ export async function GET() {
     name: "riyadh-packers-movers",
     version: "1.0.0",
     description:
-      "Official Model Context Protocol (MCP) server for Riyadh Packers Movers — providing live 2026 SAR moving rate benchmarks, 58+ Riyadh district coverage, intercity Saudi route estimates, and 24/7 dispatch contact details.",
+      "Official Model Context Protocol (MCP) server for Riyadh Packers Movers — providing live 2027 SAR moving rate benchmarks, 58+ Riyadh district coverage, intercity Saudi route estimates, and 24/7 dispatch contact details.",
     endpoint: `${SITE_CONFIG.baseUrl}/api/mcp`,
     transport: {
       type: "streamable-http",

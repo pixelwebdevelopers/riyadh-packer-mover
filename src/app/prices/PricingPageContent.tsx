@@ -96,8 +96,8 @@ export const PricingPageContent: React.FC = () => {
               <DollarSign className="w-3.5 h-3.5" />
               <span>
                 {lang === "ar"
-                  ? "دليل الأسعار الرسمي المحدث لعام 2026"
-                  : "Official 2026 Transparent Moving Price Guide"}
+                  ? "دليل الأسعار الرسمي المحدث لعام 2027"
+                  : "Official 2027 Transparent Moving Price Guide"}
               </span>
             </div>
 
@@ -484,7 +484,7 @@ export const PricingPageContent: React.FC = () => {
       {/* 6. Bottom Direct Quote CTA */}
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-black">
+          <h2 className="text-2xl sm:text-3xl font-black text-white">
             {lang === "ar"
               ? "احصل على عرض سعر دقيق ومضمون الآن"
               : "Get Your Exact, Guaranteed Moving Quote Today"}

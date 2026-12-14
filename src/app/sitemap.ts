@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Core canonical site paths (excluding redundant redirects like /riyadh-districts)
   const corePaths = [
     { path: "", changeFrequency: "daily" as const, priority: 1.0 },
+    { path: "/house-shifting-riyadh", changeFrequency: "weekly" as const, priority: 0.98 },
     { path: "/prices", changeFrequency: "daily" as const, priority: 0.98 },
     { path: "/services", changeFrequency: "weekly" as const, priority: 0.95 },
     { path: "/services/residential-moving", changeFrequency: "weekly" as const, priority: 0.9 },

@@ -77,6 +77,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link href={localePath("/house-shifting-riyadh")} className="text-[#F5A623] hover:underline transition-colors font-bold">
+                  {lang === "ar" ? "نقل عفش منازل بالرياض" : "House Shifting Riyadh"}
+                </Link>
+              </li>
+              <li>
                 <Link href={localePath("/prices")} className="text-[#F5A623] hover:underline transition-colors font-bold">
                   {lang === "ar" ? "جدول الأسعار" : "Pricing Guide"}
                 </Link>
@@ -126,6 +131,11 @@ export const Footer: React.FC = () => {
               <span>{t.footer.servicesTitle}</span>
             </h3>
             <ul className="space-y-2.5 text-sm sm:text-base text-slate-300">
+              <li>
+                <Link href={localePath("/house-shifting-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
+                  {lang === "ar" ? "نقل عفش منازل بالرياض" : "House Shifting in Riyadh"}
+                </Link>
+              </li>
               <li>
                 <Link href={localePath("/services/residential-moving")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "نقل عفش فلل وشقق بالرياض" : "Villa & Apartment Relocation"}

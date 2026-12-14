@@ -608,8 +608,8 @@ export const DistrictDetailContent: React.FC<Props> = ({
                 </p>
                 <p className="text-[11px] text-amber-700 mt-0.5">
                   {lang === "ar"
-                    ? "اطلع على جدول الأسعار الرسمي لعام 2026"
-                    : "Check our official 2026 price guide table"}
+                    ? "اطلع على جدول الأسعار الرسمي لعام 2027"
+                    : "Check our official 2027 price guide table"}
                 </p>
               </div>
               <Link
@@ -629,8 +629,8 @@ export const DistrictDetailContent: React.FC<Props> = ({
           <div className="mb-5">
             <h2 className="text-xl sm:text-2xl font-black text-[#002B49]">
               {lang === "ar"
-                ? `جدول أسعار ومواصفات نقل العفش في ${district.name.ar} (2026)`
-                : `2026 Moving Cost, Truck & Crew Guide for ${district.name.en}`}
+                ? `جدول أسعار ومواصفات نقل العفش في ${district.name.ar} (2027)`
+                : `2027 Moving Cost, Truck & Crew Guide for ${district.name.en}`}
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1">
               {lang === "ar"
@@ -832,7 +832,7 @@ export const DistrictDetailContent: React.FC<Props> = ({
       {/* 6. Bottom Direct Dispatch Strip */}
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-black">
+          <h2 className="text-2xl sm:text-3xl font-black text-white">
             {lang === "ar"
               ? `احجز دينا نقل عفش في ${district.name.ar} الآن`
               : `Book Your Moving Truck in ${district.name.en} Now`}

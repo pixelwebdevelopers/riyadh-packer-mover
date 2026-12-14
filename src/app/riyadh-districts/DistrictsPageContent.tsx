@@ -246,7 +246,7 @@ export const DistrictsPageContent: React.FC = () => {
 
         {/* Call to Action Banner */}
         <div className="bg-[#002B49] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden text-center max-w-4xl mx-auto">
-          <h3 className="text-2xl sm:text-3xl font-black mb-3">
+          <h3 className="text-2xl sm:text-3xl font-black mb-3 text-white">
             {lang === "ar"
               ? "هل تحتاج دينا نقل عفش في حيك الآن؟"
               : "Need a Moving Truck In Your Riyadh District Right Now?"}

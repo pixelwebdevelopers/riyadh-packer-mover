@@ -261,10 +261,87 @@ export const RoutesHubContent: React.FC = () => {
         </div>
       </section>
 
+      {/* 3.5 Structured Intercity Comparison Table + FAQs (SEO & AI Extraction) */}
+      <section className="py-10 px-4 sm:px-6 max-w-7xl mx-auto space-y-10">
+        <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-5 overflow-hidden">
+          <div>
+            <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+              {lang === "ar"
+                ? "جدول مقارنة المسافات والأسعار للنقل بين المدن (2027)"
+                : "2027 Saudi Intercity Moving Rates & Transit Table"}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1">
+              {lang === "ar"
+                ? "رحلات مباشرة بدينا مقفلة ومعزولة مع نجارين فك وتركيب وخصومات لرحلات العودة."
+                : "Dedicated enclosed Dyna trips with carpentry disassembly/reassembly and 25% return-trip savings."}
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-start border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#002B49] text-white">
+                  <th className="py-3 px-4 text-start font-bold rounded-ss-xl">{lang === "ar" ? "المسار" : "Route"}</th>
+                  <th className="py-3 px-4 text-start font-bold">{lang === "ar" ? "المسافة" : "Distance"}</th>
+                  <th className="py-3 px-4 text-start font-bold">{lang === "ar" ? "مدة الوصول" : "Transit Time"}</th>
+                  <th className="py-3 px-4 text-start font-bold">{lang === "ar" ? "السعر (ريال)" : "Price Range (SAR)"}</th>
+                  <th className="py-3 px-4 text-start font-bold rounded-se-xl">{lang === "ar" ? "رحلة العودة" : "Return Route"}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200">
+                {routesList.map((r) => (
+                  <tr key={r.slug} className="hover:bg-slate-50">
+                    <td className="py-3 px-4 font-bold text-[#002B49]">
+                      <Link href={`/routes/${r.slug}`} className="hover:text-[#F5A623] underline-offset-4 hover:underline">
+                        {r.name[lang]}
+                      </Link>
+                    </td>
+                    <td className="py-3 px-4 text-slate-600">{r.distance}</td>
+                    <td className="py-3 px-4 text-slate-600">{r.transitTime}</td>
+                    <td className="py-3 px-4 font-black text-emerald-700">{r.priceRange}</td>
+                    <td className="py-3 px-4 text-slate-600">{r.reverseRoute.name[lang]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-5">
+          <h2 className="text-2xl font-black text-[#002B49]">
+            {lang === "ar" ? "أسئلة شائعة حول نقل العفش بين المدن" : "Intercity Moving FAQs"}
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {[
+              {
+                q: { en: "Is my furniture shipped in a dedicated truck or shared?", ar: "هل الشاحنة خاصة بأثاثي أم مشتركة مع عملاء آخرين؟" },
+                a: { en: "Every long-distance move uses a dedicated, private closed Dyna truck exclusively for your household with zero mixing.", ar: "جميع رحلاتنا بدينا مقفلة ومستقلة تماماً لأثاثك فقط دون خلط مع أي عميل آخر." },
+              },
+              {
+                q: { en: "Do you offer return-trip backhaul discounts back to Riyadh?", ar: "هل تتوفر خصومات على رحلات العودة إلى الرياض؟" },
+                a: { en: "Yes, our daily return trips from Jeddah, Dammam, Qassim, and Abha to Riyadh save up to 25%.", ar: "نعم، رحلات العودة اليومية من جدة والدمام والقصيم وأبها إلى الرياض توفر خصماً يصل إلى 25%." },
+              },
+              {
+                q: { en: "How is furniture protected on 400–1,000 km desert highways?", ar: "كيف يُحمى الأثاث على الطرق السريعة لمسافات 400–1,000 كم؟" },
+                a: { en: "We apply 5-layer thermal bubble wrap, felt blankets, double-wall cartons, and heavy ratchet straps inside insulated closed Dynas.", ar: "نطبق تغليفاً خماسياً بالفقاعات واللباد والكراتين المزدوجة مع أحزمة ربط داخل دينا معزولة ومقفلة." },
+              },
+              {
+                q: { en: "Are disassembly and reassembly at the destination city included?", ar: "هل يشمل السعر فك الأثاث وتركيبه في المدينة الجديدة؟" },
+                a: { en: "Yes, our carpenters dismantle bedrooms and kitchens before departure and reassemble everything upon arrival.", ar: "نعم، يتولى النجارون الفك قبل الانطلاق وإعادة التركيب الكامل عند الوصول للمنزل الجديد." },
+              },
+            ].map((faq, i) => (
+              <div key={i} className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+                <h3 className="font-black text-sm sm:text-base text-[#002B49]">{faq.q[lang]}</h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{faq.a[lang]}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 4. Bottom CTA */}
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-black">
+          <h2 className="text-2xl sm:text-3xl font-black text-white">
             {lang === "ar"
               ? "هل ترغب بالنقل إلى مدينة أخرى بالمملكة؟"
               : "Moving to Another City in Saudi Arabia?"}

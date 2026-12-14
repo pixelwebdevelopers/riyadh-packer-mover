@@ -3,9 +3,19 @@ import { SITE_CONFIG, getLanguageAlternates } from "@/config/site";
 import { Hero } from "@/components/Hero";
 
 export const metadata: Metadata = {
-  title: "Riyadh Movers & Packers | Reliable Relocation in Riyadh",
+  title: "Movers and Packers in Riyadh | #1 Moving Company (24/7)",
   description:
-    "Leading movers and packers in Riyadh. Villa, apartment & office moving with master carpenters, closed Dyna trucks & 100% safety guarantee. Call 0530328860.",
+    "Trusted movers and packers in Riyadh for villa moving, apartment & office relocation. Master carpenters, closed Dyna trucks & 24/7 service. Call 0530328860.",
+  keywords: [
+    "movers and packers in riyadh",
+    "movers in riyadh",
+    "moving company in riyadh",
+    "house shifting riyadh",
+    "furniture moving riyadh",
+    "villa moving riyadh",
+    "apartment moving riyadh",
+    "نقل عفش بالرياض",
+  ],
   alternates: getLanguageAlternates("", "en"),
   openGraph: {
     title: "Riyadh Movers & Packers | 24/7 Moving & Packing in Riyadh",
@@ -35,6 +45,7 @@ export const metadata: Metadata = {
 import { MarqueeBanner } from "@/components/MarqueeBanner";
 import { TrustSection } from "@/components/TrustSection";
 import { Services } from "@/components/Services";
+import { HouseShiftingSpotlight } from "@/components/HouseShiftingSpotlight";
 import { FleetSection } from "@/components/FleetSection";
 import { RiyadhDistricts } from "@/components/RiyadhDistricts";
 import { ProcessSection } from "@/components/ProcessSection";
@@ -59,6 +70,9 @@ export default function HomePage() {
 
       {/* 4. Core Moving & Packing Services (Real Photos) */}
       <Services />
+
+      {/* 4b. House Shifting Riyadh High-Intent Spotlight */}
+      <HouseShiftingSpotlight />
 
       {/* 5. Moving Fleet & Dyna Truck Specifications */}
       <FleetSection />

@@ -360,6 +360,47 @@ export const FleetPageContent: React.FC = () => {
           </div>
         </div>
 
+        {/* Section 3.5: Riyadh Truck-Ban Hours & Fleet FAQs */}
+        <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6">
+          <div>
+            <h2 className="text-2xl font-black text-[#002B49]">
+              {lang === "ar"
+                ? "أسئلة شائعة حول شاحنات دينا وأوقات المنع في الرياض"
+                : "Riyadh Moving Fleet & Truck-Ban FAQs"}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1">
+              {lang === "ar"
+                ? "إجابات دقيقة حول أوقات التحرك المسموحة، دخول الشوارع الضيقة، وحماية العفش من حرارة الشمس."
+                : "Key details on Riyadh peak-hour permissions, narrow-street truck sizing, and heat insulation."}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {[
+              {
+                q: { en: "Can 4.5m and 6m Dyna trucks enter Riyadh neighborhoods during daytime?", ar: "هل تدخل سيارات الدينا 4.5 و6 متر أحياء الرياض خلال النهار؟" },
+                a: { en: "Yes, our light-to-medium enclosed Dyna box trucks and 2-ton Wanait pickups operate smoothly across residential Riyadh streets between 8:30 AM and 3:30 PM and after evening peak hours.", ar: "نعم، تعمل شاحناتنا المقفلة (4.5 و6 متر) والونيتات بسلاسة داخل أحياء الرياض خارج ذروة المنع الصباحية والمسائية." },
+              },
+              {
+                q: { en: "Which truck fits narrow streets in Al Olaya, Al Malaz, or Al Suwaidi?", ar: "ما هو المقاس المناسب للشوارع الضيقة في العليا والملز والسويدي؟" },
+                a: { en: "We deploy compact 4.2m/4.5m closed Dyna trucks or 2-ton enclosed Wanait pickups designed to park right at tight building entrances.", ar: "نخصص دينا مقفلة صغيرة 4.2/4.5 متر أو ونيت مقفل 2 طن للوصول المباشر أمام المداخل الضيقة." },
+              },
+              {
+                q: { en: "How do your trucks protect furniture from 45°C+ Riyadh summer heat?", ar: "كيف تحمي شاحناتكم الأثاث من حرارة صيف الرياض والغبار؟" },
+                a: { en: "Every box truck has thermally insulated roof panels, sealed dust-proof doors, felt wall lining, and ratchet tie-down straps.", ar: "جميع الصناديق مزودة بعزل حراري للسقف وأبواب محكمة ضد الغبار وبطانات داخلية وأحزمة تثبيت." },
+              },
+              {
+                q: { en: "How many cubic meters does a 6m Jumbo Dyna hold?", ar: "كم تستوعب دينا جامبو 6 متر من الأثاث؟" },
+                a: { en: "A 6m Jumbo Closed Dyna holds roughly 33 m³ (3.5–5 tons), fitting a full 3- to 4-bedroom apartment in a single trip.", ar: "تستوعب دينا جامبو 6 متر نحو 33 متراً مكعباً، ما يكفي لنقل شقة 3 إلى 4 غرف في رحلة واحدة." },
+              },
+            ].map((faq, i) => (
+              <div key={i} className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+                <h3 className="font-black text-sm sm:text-base text-[#002B49]">{faq.q[lang]}</h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{faq.a[lang]}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
         {/* Section 4: Maintenance & Cleanliness Assurance */}
         <div className="bg-white rounded-3xl border border-slate-200 p-8 sm:p-12 shadow-sm text-center space-y-4">
           <div className="w-12 h-12 rounded-2xl bg-amber-50 text-[#F5A623] flex items-center justify-center mx-auto">

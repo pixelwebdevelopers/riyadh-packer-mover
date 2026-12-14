@@ -2,12 +2,14 @@
 
 import React from "react";
 import Image from "next/image";
-import { Truck, Box, Gauge, Phone } from "lucide-react";
+import Link from "next/link";
+import { Truck, Box, Gauge, Phone, ArrowRight, ArrowLeft } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
 
 export const FleetSection: React.FC = () => {
-  const { lang, t } = useLanguage();
+  const { lang, dir, t, localePath } = useLanguage();
+  const ArrowIcon = dir === "rtl" ? ArrowLeft : ArrowRight;
   const phoneRaw = "966530328860";
 
   const fleetImages = [
@@ -123,6 +125,20 @@ export const FleetSection: React.FC = () => {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-10 text-center">
+          <Link
+            href={localePath("/fleet")}
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#002B49] hover:bg-[#001D33] text-white text-xs sm:text-sm font-black shadow-md transition-all"
+          >
+            <span>
+              {lang === "ar"
+                ? "مقارنة مواصفات أسطول الدينا وأوقات المنع"
+                : "Compare Full Dyna Fleet Specs & Truck-Ban Schedule"}
+            </span>
+            <ArrowIcon className="w-4 h-4 text-[#F5A623]" />
+          </Link>
         </div>
 
       </div>

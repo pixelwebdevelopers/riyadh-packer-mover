@@ -278,6 +278,40 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
                 </p>
               </div>
 
+              {/* Structured Route Benchmark Table */}
+              <div className="pt-4 border-t border-slate-100 overflow-x-auto">
+                <table className="w-full text-start border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-[#002B49] text-white">
+                      <th className="py-2.5 px-3 text-start font-bold rounded-ss-lg">{lang === "ar" ? "البند" : "Route Metric"}</th>
+                      <th className="py-2.5 px-3 text-start font-bold rounded-se-lg">{lang === "ar" ? "التفاصيل" : "Specification"}</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-200">
+                    <tr>
+                      <td className="py-2.5 px-3 font-bold text-[#002B49]">{lang === "ar" ? "المسافة الإجمالية" : "Highway Distance"}</td>
+                      <td className="py-2.5 px-3 text-slate-700">{route.distance}</td>
+                    </tr>
+                    <tr>
+                      <td className="py-2.5 px-3 font-bold text-[#002B49]">{lang === "ar" ? "زمن الوصول" : "Estimated Transit"}</td>
+                      <td className="py-2.5 px-3 text-slate-700">{route.transitTime}</td>
+                    </tr>
+                    <tr>
+                      <td className="py-2.5 px-3 font-bold text-[#002B49]">{lang === "ar" ? "نطاق السعر" : "2027 Price Range"}</td>
+                      <td className="py-2.5 px-3 font-black text-emerald-700">{route.priceRange}</td>
+                    </tr>
+                    <tr>
+                      <td className="py-2.5 px-3 font-bold text-[#002B49]">{lang === "ar" ? "الطريق السريع" : "Primary Highway"}</td>
+                      <td className="py-2.5 px-3 text-slate-700">{route.highwaySpecs.highwayName[lang]}</td>
+                    </tr>
+                    <tr>
+                      <td className="py-2.5 px-3 font-bold text-[#002B49]">{lang === "ar" ? "رحلة العودة" : "Return Trip"}</td>
+                      <td className="py-2.5 px-3 text-slate-700">{route.reverseRoute.name[lang]}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
               {/* Highway Logistics & Regulatory Compliance */}
               {route.highwaySpecs && (
                 <div className="pt-5 border-t border-slate-100 space-y-3">
@@ -480,7 +514,7 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
             <div className="bg-white border border-slate-200 rounded-3xl p-5 shadow-xs flex items-center justify-between gap-4">
               <div>
                 <p className="text-xs font-black text-[#002B49]">
-                  {lang === "ar" ? "جدول أسعار النقل الكامل 2026" : "Full 2026 Price Guide"}
+                  {lang === "ar" ? "جدول أسعار النقل الكامل 2027" : "Full 2027 Price Guide"}
                 </p>
                 <p className="text-[11px] text-slate-500 mt-0.5">
                   {lang === "ar" ? "اطلع على أسعار الشقق والفلل" : "Check pricing for all apartment & villa sizes"}
@@ -575,7 +609,7 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
       {/* 5. Bottom Direct Dispatch Strip */}
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-black">
+          <h2 className="text-2xl sm:text-3xl font-black text-white">
             {lang === "ar"
               ? `احجز دينا لنقل عفشك إلى ${route.destination.ar} الآن`
               : `Book Your Direct Route to ${route.destination.en} Now`}

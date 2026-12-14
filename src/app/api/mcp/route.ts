@@ -59,7 +59,7 @@ export async function POST(req: NextRequest) {
         tools: [
           {
             name: "get_moving_rates",
-            description: "Returns official 2026 SAR moving price benchmarks in Riyadh and contact details.",
+            description: "Returns official 2027 SAR moving price benchmarks in Riyadh and contact details.",
             inputSchema: { type: "object", properties: {} },
           },
           {

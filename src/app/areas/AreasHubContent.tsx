@@ -322,7 +322,7 @@ export const AreasHubContent: React.FC<AreasHubContentProps> = ({
       {/* 4. Bottom CTA */}
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-black">
+          <h2 className="text-2xl sm:text-3xl font-black text-white">
             {lang === "ar"
               ? "هل تبحث عن دينا نقل عفش في حي آخر بالرياض؟"
               : "Looking for Moving Service in Another Riyadh Neighborhood?"}
