@@ -1,21 +1,21 @@
 import { Metadata } from "next";
-import { TermsPageContent } from "./TermsPageContent";
+import { TermsPageContent } from "@/app/terms/TermsPageContent";
 import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Riyadh Packers Movers",
+  title: "الشروط والأحكام وضمان الخدمة | شركة نقل عفش بالرياض",
   description:
-    "Read the service terms, fixed-price quote policy, furniture damage guarantee, and payment terms for Riyadh Packers Movers.",
-  alternates: getLanguageAlternates("/terms", "en"),
+    "اطلع على الشروط والأحكام، سياسة التسعير الثابت، ضمان سلامة الأثاث، وطرق الدفع لدى شركة نقل عفش بالرياض.",
+  alternates: getLanguageAlternates("/terms", "ar"),
   ...buildSocialMeta({
-    title: "Terms & Conditions | Riyadh Packers Movers",
+    title: "الشروط والأحكام وضمان الخدمة | شركة نقل عفش بالرياض",
     description:
-      "Service terms, fixed-price quote policy, furniture damage guarantee, and payment terms.",
+      "سياسة الحجز، التسعير الشفاف، ضمان سلامة الأثاث، وطرق الدفع لدى شركة نقل عفش بالرياض.",
     path: "/terms",
-    lang: "en",
+    lang: "ar",
   }),
 };
 
-export default function TermsPage() {
+export default function ArabicTermsPage() {
   return <TermsPageContent />;
 }

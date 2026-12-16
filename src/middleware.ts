@@ -4,11 +4,11 @@ const LINK_HEADER =
   '</llms.txt>; rel="alternate"; type="text/plain", </llms-full.txt>; rel="alternate"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"';
 
 function buildMarkdownForPath(pathname: string): string {
-  const isArabic = pathname === "/ar" || pathname.startsWith("/ar/");
+  const isEnglish = pathname === "/en" || pathname.startsWith("/en/");
   const canonical = `https://riyadhmoverpacker.com${pathname === "/" ? "" : pathname}`;
 
-  if (isArabic) {
-    return `# شركة نقل عفش بالرياض | Riyadh Packers Movers
+  if (!isEnglish) {
+    return `# نقل عفش بالرياض | شركة نقل عفش واثاث 24 ساعة
 
 > شركة نقل عفش وأثاث متكاملة في الرياض تعمل على مدار 24 ساعة بأحدث سيارات الدينا المقفلة والمبطنة، مع نجارين محترفين لفك وتركيب غرف النوم وايكيا، تغليف فقاعي وكرتوني أصلي، وفنيي مكيفات سبليت.
 
@@ -25,14 +25,17 @@ function buildMarkdownForPath(pathname: string): string {
 - **فك وتركيب مكيف سبليت:** 120 – 180 ريال (مع حبس الفريون)
 
 ## الروابط الأساسية
-- [الرئيسية](https://riyadhmoverpacker.com/ar)
-- [جدول الأسعار](https://riyadhmoverpacker.com/ar/prices)
-- [الخدمات](https://riyadhmoverpacker.com/ar/services)
-- [أحياء الرياض (58+ حي)](https://riyadhmoverpacker.com/ar/areas)
-- [النقل بين المدن](https://riyadhmoverpacker.com/ar/routes)
-- [من نحن](https://riyadhmoverpacker.com/ar/about)
-- [اتصل بنا](https://riyadhmoverpacker.com/ar/contact)
-- [الشروط والأحكام](https://riyadhmoverpacker.com/ar/terms)
+- [الرئيسية (نقل عفش بالرياض)](https://riyadhmoverpacker.com/)
+- [دينا نقل عفش بالرياض](https://riyadhmoverpacker.com/dyna-naql-afsh-riyadh)
+- [شركة نقل اثاث بالرياض](https://riyadhmoverpacker.com/naql-athath-riyadh)
+- [جدول الأسعار](https://riyadhmoverpacker.com/prices)
+- [الخدمات](https://riyadhmoverpacker.com/services)
+- [أحياء الرياض (97 حي)](https://riyadhmoverpacker.com/areas)
+- [النقل بين المدن](https://riyadhmoverpacker.com/routes)
+- [تخزين اثاث بالرياض](https://riyadhmoverpacker.com/storage-riyadh)
+- [من نحن](https://riyadhmoverpacker.com/about)
+- [اتصل بنا](https://riyadhmoverpacker.com/contact)
+- [الشروط والأحكام](https://riyadhmoverpacker.com/terms)
 `;
   }
 
@@ -55,21 +58,34 @@ function buildMarkdownForPath(pathname: string): string {
 | Split AC Service | 120 – 180 SAR / unit | Freon gas lock + copper pipe & cooling check |
 
 ## Key Links
-- [Home](https://riyadhmoverpacker.com/)
-- [Pricing Guide](https://riyadhmoverpacker.com/prices)
-- [Services](https://riyadhmoverpacker.com/services)
-- [Fleet Specifications](https://riyadhmoverpacker.com/fleet)
-- [Riyadh Districts (58+ Live Guides)](https://riyadhmoverpacker.com/areas)
-- [Intercity Saudi Routes](https://riyadhmoverpacker.com/routes)
-- [About Us](https://riyadhmoverpacker.com/about)
-- [Contact Desk](https://riyadhmoverpacker.com/contact)
-- [Terms & Conditions](https://riyadhmoverpacker.com/terms)
+- [Home (English)](https://riyadhmoverpacker.com/en)
+- [Pricing Guide](https://riyadhmoverpacker.com/en/prices)
+- [Services](https://riyadhmoverpacker.com/en/services)
+- [Fleet Specifications](https://riyadhmoverpacker.com/en/fleet)
+- [Riyadh Districts (97 Live Guides)](https://riyadhmoverpacker.com/en/areas)
+- [Intercity Saudi Routes](https://riyadhmoverpacker.com/en/routes)
+- [About Us](https://riyadhmoverpacker.com/en/about)
+- [Contact Desk](https://riyadhmoverpacker.com/en/contact)
+- [Terms & Conditions](https://riyadhmoverpacker.com/en/terms)
 - [Full LLM Knowledge Base](https://riyadhmoverpacker.com/llms-full.txt)
 `;
 }
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+
+  // Permanent 301 Redirects: /ar and /ar/* -> / and /* (preserves SEO link equity cleanly)
+  if (pathname === "/ar" || pathname === "/ar/") {
+    const target = request.nextUrl.clone();
+    target.pathname = "/";
+    return NextResponse.redirect(target, 301);
+  }
+  if (pathname.startsWith("/ar/")) {
+    const target = request.nextUrl.clone();
+    target.pathname = pathname.replace(/^\/ar/, "") || "/";
+    return NextResponse.redirect(target, 301);
+  }
+
   const accept = request.headers.get("accept") || "";
 
   // Serve Markdown directly when an AI agent explicitly requests text/markdown
@@ -94,8 +110,8 @@ export function middleware(request: NextRequest) {
   }
 
   const requestHeaders = new Headers(request.headers);
-  const isArabic = pathname === "/ar" || pathname.startsWith("/ar/");
-  requestHeaders.set("x-locale", isArabic ? "ar" : "en");
+  const isEnglish = pathname === "/en" || pathname.startsWith("/en/");
+  requestHeaders.set("x-locale", isEnglish ? "en" : "ar");
 
   const response = NextResponse.next({
     request: { headers: requestHeaders },

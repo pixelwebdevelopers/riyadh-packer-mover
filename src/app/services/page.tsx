@@ -1,30 +1,22 @@
 import { Metadata } from "next";
-import { ServicesPageContent } from "./ServicesPageContent";
-import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
+import { ServicesPageContent } from "@/app/services/ServicesPageContent";
+import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Professional Moving & Packing Services in Riyadh | Full Catalog",
+  title: "خدمات نقل العفش والاثاث بالرياض | فك، تركيب، تغليف، صيانة مكيفات",
   description:
-    "Explore our full range of moving and packing services in Riyadh: residential villa shifting, furniture carpentry assembly, 3-layer bubble packaging, office relocation, AC servicing, and intercity transport across Saudi Arabia. Call 0530328860.",
-  keywords: [
-    "services movers and packers riyadh",
-    "furniture moving services riyadh",
-    "house shifting riyadh services",
-    "خدمات نقل عفش بالرياض",
-    "شركة نقل اثاث بالرياض خدمات",
-    "خدمات فك وتركيب وتغليف عفش",
-  ],
-  alternates: getLanguageAlternates("/services", "en"),
-  ...buildSocialMeta({
-    title: "Moving & Packing Services in Riyadh | Full Catalog",
-    description:
-      "Villa & apartment shifting, IKEA carpentry, 5-layer bubble packaging, office relocation, split AC service, and intercity transport.",
-    path: "/services",
-    lang: "en",
-    image: "/images/service-residential.jpg",
-  }),
+    "دليل خدمات نقل العفش المتكاملة بالرياض: نقل شقق وفلل، فك وتركيب غرف نوم ومطابخ وايكيا، تغليف كرتوني وحراري، فك وتركيب مكيفات سبليت، ونقل بين المدن. اتصل 0530328860.",
+  alternates: getLanguageAlternates("/services", "ar"),
+  openGraph: {
+    title: "خدمات نقل العفش والاثاث بالرياض | شركة نقل معتمدة",
+    description: "حلول شاملة لنقل الأثاث المنزلي والمكتبي بالرياض مع الفك والتركيب والضمان.",
+    url: `${SITE_CONFIG.baseUrl}/services`,
+    siteName: "شركة نقل عفش بالرياض",
+    locale: "ar_SA",
+    type: "website",
+  },
 };
 
-export default function ServicesPage() {
+export default function ArabicServicesPage() {
   return <ServicesPageContent />;
 }

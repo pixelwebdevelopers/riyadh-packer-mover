@@ -22,21 +22,21 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const pathname = usePathname() || "/";
   const router = useRouter();
 
-  // Determine language purely from current URL pathname
-  const isAr = pathname === "/ar" || pathname.startsWith("/ar/");
-  const lang: Language = isAr ? "ar" : "en";
-  const dir: "ltr" | "rtl" = isAr ? "rtl" : "ltr";
+  // Determine language purely from current URL pathname (Arabic default at /, English under /en)
+  const isEn = pathname === "/en" || pathname.startsWith("/en/");
+  const lang: Language = isEn ? "en" : "ar";
+  const dir: "ltr" | "rtl" = isEn ? "ltr" : "rtl";
 
   // Calculate equivalent URL in the opposite language preserving path
   const switchLanguageUrl = useMemo(() => {
-    if (isAr) {
-      const stripped = pathname.replace(/^\/ar(\/|$)/, "/");
+    if (isEn) {
+      const stripped = pathname.replace(/^\/en(\/|$)/, "/");
       return stripped === "" ? "/" : stripped;
     } else {
       const cleanPath = pathname.startsWith("/") ? pathname : `/${pathname}`;
-      return cleanPath === "/" ? "/ar" : `/ar${cleanPath}`;
+      return cleanPath === "/" ? "/en" : `/en${cleanPath}`;
     }
-  }, [pathname, isAr]);
+  }, [pathname, isEn]);
 
   // Synchronize document <html> lang and dir attributes whenever route changes
   useEffect(() => {
@@ -46,7 +46,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   // Helper to keep internal links within the current active language prefix
   const localePath = (path: string): string => {
-    if (!path) return isAr ? "/ar" : "/";
+    if (!path) return isEn ? "/en" : "/";
     if (
       path.startsWith("http") ||
       path.startsWith("tel:") ||
@@ -58,11 +58,15 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
     const normalized = path.startsWith("/") ? path : `/${path}`;
 
-    if (isAr) {
-      if (normalized === "/") return "/ar";
-      if (normalized === "/ar" || normalized.startsWith("/ar/")) return normalized;
-      return `/ar${normalized}`;
+    if (isEn) {
+      if (normalized === "/") return "/en";
+      if (normalized === "/en" || normalized.startsWith("/en/")) return normalized;
+      if (normalized === "/ar") return "/en";
+      if (normalized.startsWith("/ar/")) return `/en${normalized.replace(/^\/ar/, "")}`;
+      return `/en${normalized}`;
     } else {
+      if (normalized === "/en") return "/";
+      if (normalized.startsWith("/en/")) return normalized.replace(/^\/en/, "");
       if (normalized === "/ar") return "/";
       if (normalized.startsWith("/ar/")) return normalized.replace(/^\/ar/, "");
       return normalized;

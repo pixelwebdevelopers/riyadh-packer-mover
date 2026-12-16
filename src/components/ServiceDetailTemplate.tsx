@@ -202,6 +202,52 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
               </div>
             </article>
 
+            {/* Targeted Arabic Keyword Sub-Sections (PDF High-Volume Alignment) */}
+            {lang === "ar" && service.slug === "furniture-assembly" && (
+              <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+                  تركيب ستائر بالرياض مع نجار فك وتركيب بالرياض
+                </h2>
+                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  بالإضافة إلى فك وتركيب غرف نوم ايكيا والمطابخ، نوفر خدمة <strong>تركيب ستائر بالرياض</strong> بكافة أنواعها (الرول، البلاك أوت، الويفي، والستائر المخفية والملكية) باستخدام ميزان الليزر والمثبتات الجدارية القوية، مع إمكانية حجز <strong>نجار فك وتركيب بالرياض</strong> بشكل مستقل أو ضمن باقة النقل الشاملة.
+                </p>
+              </section>
+            )}
+
+            {lang === "ar" && service.slug === "ac-installation-removal" && (
+              <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+                  تركيب مكيفات بالرياض – تركيب مكيف سبليت ونقل المكيفات
+                </h2>
+                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  نقدم خدمة <strong>تركيب مكيفات بالرياض</strong> لجميع الماركات، وخاصة <strong>تركيب مكيف سبليت بالرياض</strong> مع تأسيس وتمديد مواسير النحاس الكوري الأصلي، وفحص ضغط الفريون. كما نوفر خدمة <strong>نقل مكيفات بالرياض</strong> بين المنازل مع حبس الغاز داخل الكمبروسر وتنظيف الفلاتر وفحص التبريد.
+                </p>
+              </section>
+            )}
+
+            {lang === "ar" && service.slug === "intercity-moving" && (
+              <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+                  نقل عفش بين المدن: نقل عفش من الرياض الى جدة والدمام ومكة
+                </h2>
+                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  تغطي رحلات <strong>نقل عفش بين المدن</strong> لدينا كافة مناطق المملكة يومياً بدينات مقفلة ومبطنة. يمكنك تصفح المسارات المباشرة لـ{" "}
+                  <Link href="/routes/riyadh-to-jeddah" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    نقل عفش من الرياض الى جدة
+                  </Link>{" "}
+                  أو{" "}
+                  <Link href="/routes/riyadh-to-dammam" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    نقل عفش من الرياض الى الدمام
+                  </Link>{" "}
+                  أو{" "}
+                  <Link href="/routes/riyadh-to-qassim" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    نقل عفش من الرياض الى القصيم
+                  </Link>{" "}
+                  أو طلب نقل إلى مكة المكرمة والمدينة المنورة بأسعار تنافسية.
+                </p>
+              </section>
+            )}
+
             {/* Core Features Grid */}
             <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-6">
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900">

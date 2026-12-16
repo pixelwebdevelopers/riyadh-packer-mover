@@ -7,8 +7,8 @@
   - City of Operation: Riyadh (Q3692) -> https://www.wikidata.org/wiki/Q3692
   - Industry: Moving Company (Q1148810) -> https://www.wikidata.org/wiki/Q1148810
   - Country: Saudi Arabia (Q858) -> https://www.wikidata.org/wiki/Q858
-- **Primary Domain:** https://riyadhmoverpacker.com
-- **Arabic Endpoint:** https://riyadhmoverpacker.com/ar
+- **Primary Domain (Arabic Default):** https://riyadhmoverpacker.com
+- **English Endpoint:** https://riyadhmoverpacker.com/en
 - **Customer Desk Phone:** +966 53 032 8860
 - **WhatsApp Support Desk:** 0530328860
 - **Physical Operating Hub:** King Fahd Road, Al Olaya, Riyadh 12211, Kingdom of Saudi Arabia.
@@ -84,14 +84,17 @@
 - **South Riyadh:** Al Aziziyah (`/areas/al-aziziyah`), Al Shifa (`/areas/al-shifa`), Al Dar Al Baida (`/areas/al-dar-al-baida`), Badr (`/areas/badr`), Al Mansurah (`/areas/al-mansurah`), Al Hazm (`/areas/al-hazm`), Al Marwah (`/areas/al-marwah`), Okaz (`/areas/okaz`), Al Iskan (`/areas/al-iskan`), Manfuhah (`/areas/manfuhah`)
 
 ## 8. Official URLs Index
-- Home (English): https://riyadhmoverpacker.com
-- Home (Arabic): https://riyadhmoverpacker.com/ar
-- Price Guide (English): https://riyadhmoverpacker.com/prices
-- Price Guide (Arabic): https://riyadhmoverpacker.com/ar/prices
-- Services Catalog: https://riyadhmoverpacker.com/services
-- Fleet Specifications & Truck Ban Hours: https://riyadhmoverpacker.com/fleet
-- Riyadh Districts Hub (97 Districts): https://riyadhmoverpacker.com/areas
-- Intercity Routes Hub: https://riyadhmoverpacker.com/routes
-- How It Works / Process: https://riyadhmoverpacker.com/process
-- About Company: https://riyadhmoverpacker.com/about
-- Contact Desk: https://riyadhmoverpacker.com/contact
+- Home (Arabic Default): https://riyadhmoverpacker.com
+- Home (English): https://riyadhmoverpacker.com/en
+- Dyna & Wanait (Arabic): https://riyadhmoverpacker.com/dyna-naql-afsh-riyadh
+- Furniture Moving "اثاث" (Arabic): https://riyadhmoverpacker.com/naql-athath-riyadh
+- House Shifting Riyadh (EN / AR): https://riyadhmoverpacker.com/en/house-shifting-riyadh | https://riyadhmoverpacker.com/house-shifting-riyadh
+- Price Guide (AR / EN): https://riyadhmoverpacker.com/prices | https://riyadhmoverpacker.com/en/prices
+- Services Catalog: https://riyadhmoverpacker.com/services | https://riyadhmoverpacker.com/en/services
+- Fleet Specifications & Truck Ban Hours: https://riyadhmoverpacker.com/fleet | https://riyadhmoverpacker.com/en/fleet
+- Riyadh Districts Hub (97 Districts): https://riyadhmoverpacker.com/areas | https://riyadhmoverpacker.com/en/areas
+- Intercity Routes Hub: https://riyadhmoverpacker.com/routes | https://riyadhmoverpacker.com/en/routes
+- Furniture Storage Riyadh: https://riyadhmoverpacker.com/storage-riyadh | https://riyadhmoverpacker.com/en/storage-riyadh
+- How It Works / Process: https://riyadhmoverpacker.com/process | https://riyadhmoverpacker.com/en/process
+- About Company: https://riyadhmoverpacker.com/about | https://riyadhmoverpacker.com/en/about
+- Contact Desk: https://riyadhmoverpacker.com/contact | https://riyadhmoverpacker.com/en/contact

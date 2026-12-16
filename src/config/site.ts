@@ -39,19 +39,19 @@ export const getCanonicalUrl = (path: string = ""): string => {
 
 export const getLanguageAlternates = (
   path: string = "",
-  currentLang: "en" | "ar" = "en"
+  currentLang: "en" | "ar" = "ar"
 ) => {
-  const cleanPath = path.replace(/^\/ar(\/|$)/, "/").replace(/\/$/, "");
-  const enPath = cleanPath === "" ? "" : cleanPath;
-  const enUrl = `${SITE_CONFIG.baseUrl}${enPath}`;
-  const arUrl = `${SITE_CONFIG.baseUrl}/ar${enPath}`;
+  const cleanPath = path.replace(/^\/(ar|en)(\/|$)/, "/").replace(/\/$/, "");
+  const arPath = cleanPath === "" ? "" : cleanPath;
+  const arUrl = `${SITE_CONFIG.baseUrl}${arPath}`;
+  const enUrl = `${SITE_CONFIG.baseUrl}/en${arPath}`;
 
   return {
-    canonical: currentLang === "ar" ? arUrl : enUrl,
+    canonical: currentLang === "en" ? enUrl : arUrl,
     languages: {
-      "en-US": enUrl,
       "ar-SA": arUrl,
-      "x-default": enUrl,
+      "en-US": enUrl,
+      "x-default": arUrl,
     },
   };
 };
@@ -60,7 +60,7 @@ export const buildSocialMeta = ({
   title,
   description,
   path,
-  lang = "en",
+  lang = "ar",
   image = "/images/hero-movers.jpg",
 }: {
   title: string;
@@ -69,11 +69,13 @@ export const buildSocialMeta = ({
   lang?: "en" | "ar";
   image?: string;
 }) => {
-  const cleanPath = path.startsWith("/") ? path : `/${path}`;
+  const cleanPath = path.replace(/^\/(ar|en)(\/|$)/, "/");
+  const normalized = cleanPath.startsWith("/") ? cleanPath : `/${cleanPath}`;
+  const suffix = normalized === "/" ? "" : normalized;
   const url =
-    lang === "ar"
-      ? `${SITE_CONFIG.baseUrl}/ar${cleanPath === "/" ? "" : cleanPath}`
-      : `${SITE_CONFIG.baseUrl}${cleanPath === "/" ? "" : cleanPath}`;
+    lang === "en"
+      ? `${SITE_CONFIG.baseUrl}/en${suffix}`
+      : `${SITE_CONFIG.baseUrl}${suffix}`;
   const siteName =
     lang === "ar" ? "شركة نقل عفش بالرياض" : "Riyadh Movers & Packers";
   const locale = lang === "ar" ? "ar_SA" : "en_US";

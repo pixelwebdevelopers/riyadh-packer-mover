@@ -1,50 +1,33 @@
-# Riyadh Packers Movers (شركة نقل عفش بالرياض)
+# شركة نقل عفش بالرياض — Riyadh Packers Movers
 
-> Riyadh Packers Movers is a certified, 24/7 residential and commercial furniture moving company in Riyadh, Saudi Arabia, operating enclosed Dyna box trucks, master IKEA/European furniture carpenters, multi-layer bubble-wrap packers, and Freon-safe split AC technicians across 78+ Riyadh districts and all major Saudi intercity routes.
+> شركة نقل عفش وأثاث متكاملة في الرياض تعمل على مدار 24 ساعة بأحدث سيارات الدينا المقفلة والمبطنة، مع نجارين محترفين لفك وتركيب غرف النوم وايكيا، تغليف فقاعي وكرتوني أصلي، وفنيي مكيفات سبليت. (Arabic is the default root `/`, and English is served under `/en`).
 
-## Core Pages
-- [Home (English)](https://riyadhmoverpacker.com/): Main English portal for 24/7 furniture moving, packing, and closed Dyna trucks in Riyadh.
-- [Home (Arabic / الرئيسية)](https://riyadhmoverpacker.com/ar): البوابة العربية الرئيسية لخدمات نقل العفش والأثاث بالرياض على مدار 24 ساعة.
-- [House Shifting in Riyadh (2027 Complete Guide)](https://riyadhmoverpacker.com/house-shifting-riyadh): Dedicated guide for apartment, villa, and gated compound house shifting in Riyadh with 2027 SAR rates, 6-step process, DIY comparison, and FAQs.
-- [Pricing Guide (2027 Official SAR Rates)](https://riyadhmoverpacker.com/prices): Transparent moving rates starting from 300 SAR for studios, 450–650 SAR for 2BR, 650–950 SAR for 3BR, and 1,500–2,800+ SAR for villas.
-- [Services Catalog](https://riyadhmoverpacker.com/services): Overview of residential, commercial, carpentry, packing, AC, and intercity moving services.
-- [Moving Truck Fleet](https://riyadhmoverpacker.com/fleet): Specifications for 6m Jumbo Closed Dyna, 4.5m Closed Dyna, and 2-ton Express Wanait pickups.
-- [Riyadh Districts Coverage Hub](https://riyadhmoverpacker.com/areas): Directory of 97 Riyadh districts across Central, North, East, West, and South Riyadh (78 live bilingual guides).
-- [Intercity Saudi Routes Hub](https://riyadhmoverpacker.com/routes): Scheduled express two-way furniture transport between Riyadh and Jeddah, Dammam, Qassim, Abha, and Al Kharj.
-- [How It Works / Moving Process](https://riyadhmoverpacker.com/process): 4-stage relocation protocol from WhatsApp survey to final reassembly.
+## Arabic Core Pages (Default Root `/`)
+- [نقل عفش بالرياض (الرئيسية)](https://riyadhmoverpacker.com/): البوابة العربية الرئيسية لخدمات نقل العفش والأثاث بالرياض على مدار 24 ساعة.
+- [دينا نقل عفش بالرياض](https://riyadhmoverpacker.com/dyna-naql-afsh-riyadh): خدمة دينا نقل عفش بالرياض مغطاة 4.5م و6م جامبو وونيت نقل عفش بالرياض للمشاوير السريعة.
+- [شركة نقل اثاث بالرياض](https://riyadhmoverpacker.com/naql-athath-riyadh): نقل اثاث الفلل والشقق والمكاتب وغرف النوم والمطابخ بالرياض.
+- [نقل عفش منازل بالرياض](https://riyadhmoverpacker.com/house-shifting-riyadh): الدليل الشامل وأسعار 2027 لنقل عفش المنازل والشقق والفلل والكمباوندات بالرياض.
+- [تخزين اثاث بالرياض](https://riyadhmoverpacker.com/storage-riyadh): مستودعات تخزين اثاث بالرياض مؤمنة ومراقبة مع النقل والتغليف الشهري.
+- [جدول الأسعار 2027](https://riyadhmoverpacker.com/prices): أسعار شفافة تبدأ من 300 ريال للاستوديو، 450–650 ريال لغرفتين، 650–950 ريال لـ 3 غرف، و1,500+ ريال للفلل.
+- [نقل عفش شمال الرياض](https://riyadhmoverpacker.com/areas/north-riyadh): تغطية الملقا وحطين والياسمين والنرجس والصحافة خلال 20–25 دقيقة.
+- [نقل عفش شرق الرياض](https://riyadhmoverpacker.com/areas/east-riyadh): تغطية الروضة وقرطبة والرمال والمونسية واليرموك.
+- [نقل عفش جنوب الرياض](https://riyadhmoverpacker.com/areas/south-riyadh): تغطية العزيزية والشفا والدار البيضاء وبدر.
+- [نقل عفش غرب الرياض](https://riyadhmoverpacker.com/areas/west-riyadh): تغطية ظهرة لبن وطويق والسويدي والبديعة وعرقة.
+- [فك وتركيب مكيفات بالرياض](https://riyadhmoverpacker.com/services/ac-installation-removal): فنيو تكييف لنقل وتركيب السبليت وحبس الفريون.
+- [نجار فك وتركيب بالرياض](https://riyadhmoverpacker.com/services/furniture-assembly): فك وتركيب غرف ايكيا والمطابخ وتركيب الستائر.
+- [نقل عفش خارج الرياض](https://riyadhmoverpacker.com/services/intercity-moving): رحلات يومية إلى جدة والدمام ومكة والمدينة والقصيم.
 
-## Core Services
-- [Residential Villa & Apartment Moving](https://riyadhmoverpacker.com/services/residential-moving): Full household relocation with padded floor protection and zero-scratch guarantee.
-- [Furniture Assembly & Master Carpentry](https://riyadhmoverpacker.com/services/furniture-assembly): Disassembly and re-leveling for IKEA, Italian bedrooms, dressing rooms, and kitchens.
-- [Protective Packing & Cartons](https://riyadhmoverpacker.com/services/packing-services): 5-layer thermal bubble wrap, 60-micron stretch film, and double-wall export cartons.
-- [Commercial & Corporate Office Relocation](https://riyadhmoverpacker.com/services/commercial-office-relocation): Overnight and Friday IT workstation, server, and office moves with zero downtime.
-- [Split AC Removal & Installation](https://riyadhmoverpacker.com/services/ac-installation-removal): Certified HVAC technicians with Freon gas lock and copper pipe inspection.
-- [Intercity Moving Across Saudi Arabia](https://riyadhmoverpacker.com/services/intercity-moving): Express long-distance Dyna transport with 25% return-trip savings.
-
-## Key Riyadh District Guides (20–30 Min Dispatch)
-- [Al Malqa Movers (North Riyadh)](https://riyadhmoverpacker.com/areas/al-malqa): Luxury villas and modern compounds along King Salman Rd & Anas Ibn Malik St.
-- [Al Yasmin Movers (North Riyadh)](https://riyadhmoverpacker.com/areas/al-yasmin): Family villas and duplexes near Al Thumamah Rd & King Abdulaziz Rd.
-- [Al Olaya Movers (Central Riyadh)](https://riyadhmoverpacker.com/areas/al-olaya): High-rise towers, offices, and apartments along King Fahd Rd & Olaya St.
-- [Al Rahmaniyah Movers (North Riyadh)](https://riyadhmoverpacker.com/areas/al-rahmaniyah): White-glove villa and gated compound relocations off Al Takhassusi St.
-- [King Fahd District Movers (North Riyadh)](https://riyadhmoverpacker.com/areas/king-fahd-district): Corporate towers and apartments along King Fahd Rd & Northern Ring.
-- [Al Rawdah Movers (East Riyadh)](https://riyadhmoverpacker.com/areas/al-rawdah): Family apartments and villas along Khurais Rd & Eastern Ring Exit 11–12.
-- [Qurtubah Movers (East Riyadh)](https://riyadhmoverpacker.com/areas/qurtubah): Upscale villas and compounds near Airport Rd & Granada Business Park.
-- [Dhahrat Laban Movers (West Riyadh)](https://riyadhmoverpacker.com/areas/dhahrat-laban): Rapid West Riyadh dispatch via Makkah Rd & Western Ring.
-- [Al Aziziyah Movers (South Riyadh)](https://riyadhmoverpacker.com/areas/al-aziziyah): Affordable same-day moving along Al Kharj Rd & Southern Ring from 300 SAR.
-
-## Intercity Routes
-- [Riyadh to Jeddah & Makkah](https://riyadhmoverpacker.com/routes/riyadh-to-jeddah): 950 km express relocation (1,400–2,800 SAR) with Jeddah-to-Riyadh return trips.
-- [Riyadh to Dammam & Al Khobar](https://riyadhmoverpacker.com/routes/riyadh-to-dammam): 400 km same-day Eastern Province transport (900–1,800 SAR).
-- [Riyadh to Qassim (Buraidah/Unaizah)](https://riyadhmoverpacker.com/routes/riyadh-to-qassim): 350 km same-day express trips (800–1,600 SAR).
-- [Riyadh to Abha & Khamis Mushait](https://riyadhmoverpacker.com/routes/riyadh-to-abha): 1,000 km southern highland relocation (1,600–3,200 SAR).
-- [Riyadh to Al Kharj](https://riyadhmoverpacker.com/routes/riyadh-to-al-kharj): 85 km 60–90 min shuttle (400–850 SAR).
-
-## Company, Contact & Legal
-- [About Us](https://riyadhmoverpacker.com/about): Company profile, 15+ years experience, quality guarantee, and crew standards.
-- [Contact & 24/7 Dispatch Desk](https://riyadhmoverpacker.com/contact): Direct phone (+966 53 032 8860), WhatsApp booking, and King Fahd Rd address.
-- [Terms & Conditions](https://riyadhmoverpacker.com/terms): Service guarantee, booking terms, damage protection policy, and payment terms.
+## English Portal (`/en`)
+- [Home (English)](https://riyadhmoverpacker.com/en): Main English portal for 24/7 movers and packers in Riyadh.
+- [House Shifting in Riyadh (2027 Guide)](https://riyadhmoverpacker.com/en/house-shifting-riyadh): Dedicated guide for apartment, villa, and gated compound house shifting in Riyadh.
+- [Pricing Guide (2027 Official SAR Rates)](https://riyadhmoverpacker.com/en/prices): Transparent moving rates starting from 300 SAR.
+- [Services Catalog](https://riyadhmoverpacker.com/en/services): Residential, commercial, carpentry, packing, AC, and intercity moving services.
+- [Moving Truck Fleet](https://riyadhmoverpacker.com/en/fleet): Specifications for 6m Jumbo Closed Dyna, 4.5m Closed Dyna, and 2-ton Express Wanait pickups.
+- [Riyadh Districts Coverage Hub (97 Districts)](https://riyadhmoverpacker.com/en/areas): Complete directory of 97 Riyadh districts across Central, North, East, West, and South Riyadh.
+- [Intercity Saudi Routes Hub](https://riyadhmoverpacker.com/en/routes): Express furniture transport between Riyadh and Jeddah, Dammam, Qassim, Abha, and Al Kharj.
+- [Self Storage in Riyadh](https://riyadhmoverpacker.com/en/storage-riyadh): Climate-protected furniture storage warehouses.
 
 ## Optional
-- [Full LLM Knowledge Base (llms-full.txt)](https://riyadhmoverpacker.com/llms-full.txt): Complete bilingual pricing tables, fleet specs, all 58 live district links, and FAQs.
-- [XML Sitemap](https://riyadhmoverpacker.com/sitemap.xml): Complete index of all English and Arabic URLs.
+- [Full LLM Knowledge Base (llms-full.txt)](https://riyadhmoverpacker.com/llms-full.txt): Complete bilingual pricing tables, fleet specs, all district links, and FAQs.
+- [XML Sitemap](https://riyadhmoverpacker.com/sitemap.xml): Complete index of all Arabic (root) and English (`/en`) URLs.
 - [MCP Server Card](https://riyadhmoverpacker.com/.well-known/mcp/server-card.json): Model Context Protocol server metadata and tool discovery endpoint.

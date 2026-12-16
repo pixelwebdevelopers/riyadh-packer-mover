@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
-export default function RiyadhDistrictsPage() {
+export default function ArabicRiyadhDistrictsPage() {
   redirect("/areas");
 }

@@ -1,61 +1,49 @@
 import { Metadata } from "next";
-import { FleetPageContent } from "./FleetPageContent";
+import { FleetPageContent } from "@/app/fleet/FleetPageContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Dyna Moving Trucks in Riyadh | Enclosed & Padded Moving Fleet",
+  title: "أسطول سيارات دينا نقل عفش بالرياض | دينا مقفلة ووانيت حديث ومجهز",
   description:
-    "Explore our modern fleet of closed and padded Dyna trucks in Riyadh. Jumbo 6m Dyna, medium 4.5m trucks, and express Wanait pickups for safe villa, apartment, and office moving. 25-30 min arrival. Call 0530328860.",
-  keywords: [
-    "dyna moving truck riyadh",
-    "closed dyna riyadh",
-    "wanait moving truck riyadh",
-    "furniture moving dyna riyadh",
-    "دينا نقل عفش بالرياض",
-    "دينا مقفلة نقل اثاث",
-    "ونيت نقل عفش بالرياض",
-    "ارقام دينا نقل عفش",
-    "اسطول سيارات نقل اثاث الرياض",
-  ],
-  alternates: getLanguageAlternates("/fleet", "en"),
+    "تعرف على أسطول سيارات دينا نقل عفش بالرياض. دينا صندوق مقفل لحماية الأثاث من الغبار والأمطار، دينا 6 أمتار للقصور والفلل، ووانيت للمشاوير السريعة. احجز دينا الآن 0530328860.",
+  alternates: getLanguageAlternates("/fleet", "ar"),
   openGraph: {
-    title: "Moving Fleet & Dyna Truck Specifications in Riyadh",
-    description: "Closed box Dyna trucks, 6-meter jumbo transports, and express pickups with hydraulic lifts.",
+    title: "أسطول دينا نقل عفش بالرياض | سيارات نقل أثاث مجهزة",
+    description: "دينا نقل عفش مقفلة ونظيفة ومجهزة بأحدث وسائل التثبيت والحماية داخل الرياض وخارجها.",
     url: `${SITE_CONFIG.baseUrl}/fleet`,
+    siteName: "شركة نقل عفش بالرياض",
+    locale: "ar_SA",
     type: "website",
   },
 };
 
-export default function FleetPage() {
-  const fleetSchema = {
+export default function ArabicFleetPage() {
+  const arabicFleetSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Riyadh Moving Fleet & Dyna Truck Specifications",
-    "description": "Modern fleet of fully enclosed, padded moving trucks servicing all Riyadh neighborhoods.",
+    "name": "أسطول سيارات دينا نقل عفش بالرياض",
+    "description": "سيارات دينا مقفلة ومبطنة ومجهزة لنقل الأثاث في الرياض",
     "itemListElement": [
       {
         "@type": "Vehicle",
         "position": 1,
-        "name": "Jumbo 6-Meter Dyna Truck (دينا جامبو 6 متر)",
-        "description": "6.0m x 2.3m x 2.4m closed cargo box (~33.1 m³ volume). Ideal for 4-5 bedroom villas and large corporate office relocations.",
-        "vehicleConfiguration": "Enclosed Box Truck with Padded Rails and Hydraulic Lift",
-        "payload": "4500 kg"
+        "name": "دينا جامبو 6 متر مقفلة (Jumbo 6m Dyna)",
+        "description": "صندوق بطول 6 متر وعرض 2.3 متر وارتفاع 2.4 متر (سعة 33 متر مكعب)، مخصصة لنقل أثاث الفلل الكبيرة والقصور والشركات دفعة واحدة.",
+        "payload": "4500 كجم"
       },
       {
         "@type": "Vehicle",
         "position": 2,
-        "name": "Standard 4.5-Meter Closed Dyna Truck (دينا 4.5 متر مقفلة)",
-        "description": "4.5m x 2.1m x 2.2m closed box (~20.8 m³ volume). Ideal for 2-3 bedroom apartments in Riyadh.",
-        "vehicleConfiguration": "Enclosed Box Truck with Weather-Proof Seal",
-        "payload": "3500 kg"
+        "name": "دينا وسط 4.5 متر مقفلة (Standard 4.5m Dyna)",
+        "description": "صندوق بطول 4.5 متر وعرض 2.1 متر (سعة 21 متر مكعب)، مثالية لشقق العوائل غرفتين وثلاث غرف وتناسب شوارع الرياض السكنية.",
+        "payload": "3500 كجم"
       },
       {
         "@type": "Vehicle",
         "position": 3,
-        "name": "Express Wanait Pickup (ونيت نقل عفش سريع)",
-        "description": "High-mobility pickup truck for single rooms, emergency deliveries, and quick residential transfers.",
-        "vehicleConfiguration": "Light Commercial Moving Pickup",
-        "payload": "1500 kg"
+        "name": "ونيت نقل عفش سريع (Express Wanait Pickup)",
+        "description": "سيارة وانيت لنقل الغرف الفردية والأجهزة الكهربائية والمشاوير الطارئة داخل أحياء الرياض.",
+        "payload": "1500 كجم"
       }
     ]
   };
@@ -64,7 +52,7 @@ export default function FleetPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(fleetSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(arabicFleetSchema) }}
       />
       <FleetPageContent />
     </>

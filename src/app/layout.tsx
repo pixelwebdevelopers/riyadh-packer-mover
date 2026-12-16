@@ -6,11 +6,11 @@ import { SITE_CONFIG } from "@/config/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.baseUrl),
   title: {
-    default: "Riyadh Movers & Packers | Reliable Relocation in Riyadh",
+    default: "نقل عفش بالرياض | شركة نقل عفش واثاث 24 ساعة",
     template: "%s",
   },
   description:
-    "Leading movers and packers in Riyadh. Villa, apartment & office moving with master carpenters, closed Dyna trucks & 100% safety guarantee. Call 0530328860.",
+    "نقل عفش بالرياض بسيارات دينا مغطاة وعمالة مدربة ونجارين لفك وتركيب الاثاث والمكيفات. خدمة 24 ساعة في جميع احياء الرياض. اتصل 0530328860.",
   authors: [{ name: "Riyadh Packers Movers" }],
   creator: "Riyadh Packers Movers",
   publisher: "Riyadh Packers Movers",
@@ -49,10 +49,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const localeHeader = headers().get("x-locale");
-  const isArabic = localeHeader === "ar";
+  const isEnglish = localeHeader === "en";
 
   return (
-    <AppRootLayout lang={isArabic ? "ar" : "en"} dir={isArabic ? "rtl" : "ltr"}>
+    <AppRootLayout lang={isEnglish ? "en" : "ar"} dir={isEnglish ? "ltr" : "rtl"}>
       {children}
     </AppRootLayout>
   );

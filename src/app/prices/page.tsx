@@ -1,56 +1,57 @@
 import { Metadata } from "next";
-import { PricingPageContent } from "./PricingPageContent";
+import { PricingPageContent } from "@/app/prices/PricingPageContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Moving Prices in Riyadh 2027 | Transparent Relocation Cost Guide",
+  title: "كم سعر نقل العفش بالرياض؟ | جدول أسعار دينا نقل الأثاث وتكلفة الفك والتركيب",
   description:
-    "How much does moving cost in Riyadh? Studio from 300 SAR, 2-bedroom 450–650 SAR, 3-bedroom 650–950 SAR, villas 1,500+ SAR. Zero hidden fees, closed Dyna trucks, carpentry included. Call 0530328860.",
-  alternates: getLanguageAlternates("/prices", "en"),
+    "دليل وتكلفة نقل العفش في الرياض بالتفصيل. تعرف على أسعار نقل الشقق والفلل وسعر مشوار الدينا وتكلفة الفك والتركيب والتغليف بدون أي تكاليف خفية. اتصل 0530328860.",
+  alternates: getLanguageAlternates("/prices", "ar"),
   openGraph: {
-    title: "Moving Prices in Riyadh | Transparent Relocation Cost Guide",
-    description:
-      "Comprehensive price breakdown for villa and apartment moving in Riyadh with closed Dyna trucks, master carpenters, and zero hidden costs.",
+    title: "كم سعر نقل العفش بالرياض؟ | جدول وتكلفة دينا النقل الرسمية",
+    description: "أسعار شفافة لنقل أثاث الشقق والفلل مع الدينا والنجارين والتغليف بالرياض.",
     url: `${SITE_CONFIG.baseUrl}/prices`,
+    siteName: "شركة نقل عفش بالرياض",
+    locale: "ar_SA",
     type: "website",
   },
 };
 
-export default function PricingPage() {
-  const pricingSchema = {
+export default function ArabicPricingPage() {
+  const pricingArabicSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How much does moving furniture cost inside Riyadh on average?",
+        "name": "كم متوسط تكلفة وسعر نقل العفش داخل الرياض؟",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Moving prices inside Riyadh typically start from 300 to 450 SAR for a single room or studio, 450 to 650 SAR for a 2-bedroom apartment, 650 to 950 SAR for a 3-bedroom apartment, and 1,500 to 2,800+ SAR for detached villas. Prices include a closed Dyna truck, loading crew, and master carpentry dismantling and reassembly."
+          "text": "يبدأ سعر نقل العفش داخل الرياض عموماً من 300 إلى 450 ريال للاستوديو والغرفة الواحدة، ومن 450 إلى 650 ريال لشقة غرفتين وصالة، ومن 650 إلى 950 ريال لشقة 3 غرف وصالة، ويبدأ من 1,500 ريال للفلل الكاملة. السعر يشمل دينا مقفلة، عمال تحميل، وفك وتركيب غرف النوم."
         }
       },
       {
         "@type": "Question",
-        "name": "Does the quote include carpentry disassembly and reassembly?",
+        "name": "هل السعر المعروض يشمل خدمات الفك والتركيب والنجارة؟",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, standard pricing packages include professional carpenters to dismantle beds, wardrobes, and closets in your current home and reassemble and level them in your new home."
+          "text": "نعم، كافة باقاتنا الأساسية تشمل نجارين متخصصين لفك الدواليب والأسرة والمجالس في الموقع القديم وإعادة تركيبها وضبط ميزان الأبواب والأدراج في المسكن الجديد."
         }
       },
       {
         "@type": "Question",
-        "name": "Are there any hidden costs or unexpected extra fees on moving day?",
+        "name": "هل توجد أي رسوم إضافية أو تكاليف خفية غير متفق عليها؟",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. We believe in 100% transparent pricing. Once the volume of furniture, floor numbers, and requirements are agreed upon via WhatsApp or phone, that fixed quote is final with zero surprise charges."
+          "text": "لا توجد أي رسوم خفية إطلاقاً. السعر المتفق عليه بعد توضيح حجم العفش والطوابق والخدمات المطلوبة يكون نهائياً وشاملاً لكافة مراحل النقل المتفق عليها."
         }
       },
       {
         "@type": "Question",
-        "name": "How much does split AC removal and installation cost in Riyadh?",
+        "name": "كم تكلفة فك وتركيب مكيف سبليت في الرياض؟",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Split AC removal and re-installation costs 120 to 180 SAR per unit, which includes freon gas containment within the condenser unit and pipe reconnection."
+          "text": "تبلغ تكلفة فك وتركيب مكيف السبليت من 120 إلى 180 ريال للوحدة، وتتضمن عملية حبس غاز الفريون داخل الكمبروسر لضمان عدم تسريبه مع إعادة التركيب والتأكد من التبريد."
         }
       }
     ]
@@ -60,7 +61,7 @@ export default function PricingPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingArabicSchema) }}
       />
       <PricingPageContent />
     </>

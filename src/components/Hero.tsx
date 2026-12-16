@@ -57,12 +57,11 @@ export const Hero: React.FC = () => {
               </div>
 
               {/* Single Visible H1 Across Mobile & Desktop */}
-              <h1 className="text-2xl sm:text-3xl lg:text-[44px] xl:text-[52px] font-black text-white tracking-tight leading-[1.18] lg:leading-[1.12]">
+              <h1 className="text-2xl sm:text-3xl lg:text-[42px] xl:text-[48px] font-black text-white tracking-tight leading-[1.18] lg:leading-[1.14]">
                 {lang === "ar" ? (
                   <>
-                    شركة نقل عفش{" "}
-                    <br />
-                    <span className="text-[#F5A623]">بالرياض مع الفك والتركيب</span>
+                    شركة نقل عفش بالرياض –{" "}
+                    <span className="text-[#F5A623]">نقل اثاث مع فك وتركيب وتغليف</span>
                   </>
                 ) : (
                   <>
@@ -76,7 +75,7 @@ export const Hero: React.FC = () => {
               {/* Subtitle */}
               <p className="text-slate-200 text-xs sm:text-sm lg:text-base leading-relaxed max-w-md lg:max-w-xl mx-auto lg:mx-0 font-normal">
                 {lang === "ar"
-                  ? "نقدم لك أفضل تجربة نقل أثاث آمنة وسريعة في مدينة الرياض مع نجارين متخصصين، تغليف حراري وفقاعي عالي الجودة، وضمان شامل ضد الخدش والكسر."
+                  ? "نقل عفش بالرياض مع أفضل شركة نقل عفش بالرياض على مدار 24 ساعة. نوفر عمالة مدربة ونجارين محترفين لفك وتركيب غرف النوم والمطابخ والمكيفات وتغليف آمن مع ضمان شامل ضد الخدش والكسر."
                   : "Your full-service moving company in Riyadh for villa moving, apartment moving, furniture moving, and office relocation. Skilled carpenters, 5-layer bubble packing, and 100% zero-damage guarantee."}
               </p>
 

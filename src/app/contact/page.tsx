@@ -1,29 +1,22 @@
 import { Metadata } from "next";
-import { ContactPageContent } from "./ContactPageContent";
-import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
+import { ContactPageContent } from "@/app/contact/ContactPageContent";
+import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Contact Riyadh Packers Movers | 24/7 Phone & WhatsApp 0530328860",
+  title: "اتصل بنا | رقم دينا نقل عفش بالرياض 0530328860 خدمة 24 ساعة",
   description:
-    "Get in touch with Riyadh Packers Movers for instant quotes, emergency Dyna truck dispatch, and household relocation booking in Riyadh. Call or WhatsApp +966 53 032 8860.",
-  keywords: [
-    "contact movers riyadh",
-    "movers riyadh phone number",
-    "whatsapp movers riyadh",
-    "اتصل بشركة نقل عفش بالرياض",
-    "رقم دينا نقل عفش بالرياض",
-    "ارقام شركات نقل الاثاث بالرياض",
-  ],
-  alternates: getLanguageAlternates("/contact", "en"),
-  ...buildSocialMeta({
-    title: "Contact Riyadh Packers Movers | 24/7 Phone & WhatsApp",
-    description:
-      "Instant quotes, emergency Dyna truck dispatch, and household relocation booking in Riyadh. Call or WhatsApp +966 53 032 8860.",
-    path: "/contact",
-    lang: "en",
-  }),
+    "تواصل مع أفضل شركة نقل عفش بالرياض على مدار الساعة. اتصل هاتفياً أو عبر الواتساب على 0530328860 للحصول على تسعيرة فورية وتأكيد حجز الدينا والعمالة بأي وقت.",
+  alternates: getLanguageAlternates("/contact", "ar"),
+  openGraph: {
+    title: "اتصل بنا | رقم دينا نقل عفش بالرياض 0530328860",
+    description: "حجز فوري وخدمة عملاء على مدار 24 ساعة لنقل الأثاث في كافة أحياء الرياض.",
+    url: `${SITE_CONFIG.baseUrl}/contact`,
+    siteName: "شركة نقل عفش بالرياض",
+    locale: "ar_SA",
+    type: "website",
+  },
 };
 
-export default function ContactPage() {
+export default function ArabicContactPage() {
   return <ContactPageContent />;
 }

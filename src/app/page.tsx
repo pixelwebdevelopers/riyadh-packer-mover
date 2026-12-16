@@ -1,96 +1,46 @@
 import { Metadata } from "next";
-import { SITE_CONFIG, getLanguageAlternates } from "@/config/site";
-import { Hero } from "@/components/Hero";
+import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { HomePageView } from "@/components/HomePage";
 
 export const metadata: Metadata = {
-  title: "Movers and Packers in Riyadh | #1 Moving Company (24/7)",
+  title: "نقل عفش بالرياض | شركة نقل عفش واثاث 24 ساعة",
   description:
-    "Trusted movers and packers in Riyadh for villa moving, apartment & office relocation. Master carpenters, closed Dyna trucks & 24/7 service. Call 0530328860.",
+    "نقل عفش بالرياض بسيارات دينا مغطاة وعمالة مدربة ونجارين لفك وتركيب الاثاث والمكيفات. خدمة 24 ساعة في جميع احياء الرياض. اتصل 0530328860.",
   keywords: [
-    "movers and packers in riyadh",
-    "movers in riyadh",
-    "moving company in riyadh",
-    "house shifting riyadh",
-    "furniture moving riyadh",
-    "villa moving riyadh",
-    "apartment moving riyadh",
     "نقل عفش بالرياض",
+    "شركة نقل عفش بالرياض",
+    "نقل عفش",
+    "شركة نقل عفش",
+    "نقل عفش الرياض",
+    "افضل شركة نقل عفش بالرياض",
+    "ارخص شركة نقل عفش بالرياض",
   ],
-  alternates: getLanguageAlternates("", "en"),
+  alternates: getLanguageAlternates("", "ar"),
   openGraph: {
-    title: "Riyadh Movers & Packers | 24/7 Moving & Packing in Riyadh",
+    title: "نقل عفش بالرياض | شركة نقل عفش واثاث 24 ساعة",
     description:
-      "24/7 furniture moving, safe packing, master carpenters & enclosed Dyna trucks across all Riyadh districts. Call +966 53 032 8860.",
-    url: SITE_CONFIG.baseUrl,
-    siteName: "Riyadh Movers & Packers",
-    locale: "en_US",
+      "نقل عفش بالرياض بسيارات دينا مغطاة وعمالة مدربة ونجارين لفك وتركيب الاثاث والمكيفات. خدمة 24 ساعة في جميع احياء الرياض.",
+    url: `${SITE_CONFIG.baseUrl}`,
+    siteName: "شركة نقل عفش بالرياض",
+    locale: "ar_SA",
     type: "website",
     images: [
       {
         url: "/images/hero-movers.jpg",
         width: 1200,
         height: 630,
-        alt: "Riyadh Packers Movers Moving Team & Truck",
+        alt: "دينا نقل عفش بالرياض وفريق العمل",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Riyadh Movers & Packers | 24/7 Movers in Riyadh",
-    description:
-      "Stress-free moving with professional packers, carpenters and closed Dyna trucks in Riyadh.",
+    title: "شركة نقل عفش بالرياض | دينا مقفلة لنقل الأثاث",
+    description: "نقل اثاث وفك وتركيب وتغليف احترافي بأرخص الأسعار في كافة أحياء الرياض.",
     images: ["/images/hero-movers.jpg"],
   },
 };
-import { MarqueeBanner } from "@/components/MarqueeBanner";
-import { TrustSection } from "@/components/TrustSection";
-import { Services } from "@/components/Services";
-import { HouseShiftingSpotlight } from "@/components/HouseShiftingSpotlight";
-import { FleetSection } from "@/components/FleetSection";
-import { RiyadhDistricts } from "@/components/RiyadhDistricts";
-import { ProcessSection } from "@/components/ProcessSection";
-import { Testimonials } from "@/components/Testimonials";
-import { FaqSection } from "@/components/FaqSection";
-import { ContactSection } from "@/components/ContactSection";
-import { HomeStructuredData } from "@/components/StructuredData";
-import { getPublishedDistrictNavLinks } from "@/data/districtsData";
 
-export default function HomePage() {
-  return (
-    <>
-      <HomeStructuredData />
-      {/* 1. Hero with Mockup Curved Wave Split & Realistic Outdoor Truck Photography */}
-      <Hero />
-
-      {/* 2. Live Moving Ticker / Continuous Marquee */}
-      <MarqueeBanner />
-
-      {/* 3. Trust, Guarantees & Real Moving Crew */}
-      <TrustSection />
-
-      {/* 4. Core Moving & Packing Services (Real Photos) */}
-      <Services />
-
-      {/* 4b. House Shifting Riyadh High-Intent Spotlight */}
-      <HouseShiftingSpotlight />
-
-      {/* 5. Moving Fleet & Dyna Truck Specifications */}
-      <FleetSection />
-
-      {/* 6. Riyadh Local District Coverage with Skyline */}
-      <RiyadhDistricts publishedDistricts={getPublishedDistrictNavLinks()} />
-
-      {/* 7. Systematic 4-Stage Moving Protocol */}
-      <ProcessSection />
-
-      {/* 8. Authentic Riyadh Customer Testimonials */}
-      <Testimonials />
-
-      {/* 9. Comprehensive FAQ Accordion */}
-      <FaqSection />
-
-      {/* 10. Direct Contact & Instant WhatsApp Dispatch */}
-      <ContactSection />
-    </>
-  );
+export default function ArabicRootHomePage() {
+  return <HomePageView />;
 }

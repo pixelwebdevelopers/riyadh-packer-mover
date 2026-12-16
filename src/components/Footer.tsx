@@ -136,6 +136,35 @@ export const Footer: React.FC = () => {
                   {lang === "ar" ? "نقل عفش منازل بالرياض" : "House Shifting in Riyadh"}
                 </Link>
               </li>
+              {lang === "ar" && (
+                <>
+                  <li>
+                    <Link href="/dyna-naql-afsh-riyadh" className="hover:text-[#F5A623] transition-colors font-medium block">
+                      دينا نقل عفش بالرياض
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/naql-athath-riyadh" className="hover:text-[#F5A623] transition-colors font-medium block">
+                      شركة نقل اثاث بالرياض
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/areas/north-riyadh" className="hover:text-[#F5A623] transition-colors font-medium block">
+                      نقل عفش شمال الرياض
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/areas/east-riyadh" className="hover:text-[#F5A623] transition-colors font-medium block">
+                      نقل عفش شرق الرياض
+                    </Link>
+                  </li>
+                </>
+              )}
+              <li>
+                <Link href={localePath("/storage-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
+                  {lang === "ar" ? "تخزين اثاث بالرياض" : "Furniture & Self Storage"}
+                </Link>
+              </li>
               <li>
                 <Link href={localePath("/services/residential-moving")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "نقل عفش فلل وشقق بالرياض" : "Villa & Apartment Relocation"}

@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ROUTES_DATA } from "@/data/routesData";
-import { RouteDetailContent } from "./RouteDetailContent";
+import { RouteDetailContent } from "@/app/routes/[slug]/RouteDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 interface PageProps {
@@ -19,35 +19,35 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!route) return {};
 
   return {
-    title: route.metaTitle.en,
-    description: route.metaDescription.en,
-    alternates: getLanguageAlternates(`/routes/${params.slug}`, "en"),
+    title: route.metaTitle.ar,
+    description: route.metaDescription.ar,
+    alternates: getLanguageAlternates(`/routes/${params.slug}`, "ar"),
     openGraph: {
-      title: route.metaTitle.en,
-      description: route.metaDescription.en,
+      title: route.metaTitle.ar,
+      description: route.metaDescription.ar,
       url: `${SITE_CONFIG.baseUrl}/routes/${params.slug}`,
-      siteName: "Riyadh Movers & Packers",
-      locale: "en_US",
+      siteName: "شركة نقل عفش بالرياض",
+      locale: "ar_SA",
       type: "website",
       images: [
         {
           url: "/images/service-intercity.jpg",
           width: 1200,
           height: 630,
-          alt: route.name.en,
+          alt: route.name.ar,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: route.metaTitle.en,
-      description: route.metaDescription.en,
+      title: route.metaTitle.ar,
+      description: route.metaDescription.ar,
       images: ["/images/service-intercity.jpg"],
     },
   };
 }
 
-export default function RoutePage({ params }: PageProps) {
+export default function ArabicRouteDetailPage({ params }: PageProps) {
   const route = ROUTES_DATA[params.slug];
   if (!route) {
     notFound();

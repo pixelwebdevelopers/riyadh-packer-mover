@@ -31,7 +31,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
   const pathname = usePathname() || "";
 
   const isActive = (href: string) => {
-    const clean = pathname.replace(/^\/ar/, "") || "/";
+    const clean = pathname.replace(/^\/en/, "") || "/";
     if (href === "/") {
       return clean === "/";
     }

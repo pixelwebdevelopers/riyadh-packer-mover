@@ -7,7 +7,7 @@ import {
   getPublishedDistrictSlugs,
   toDistrictSummary,
 } from "@/data/districtsData";
-import { DistrictDetailContent } from "./DistrictDetailContent";
+import { DistrictDetailContent } from "@/app/areas/[slug]/DistrictDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 interface PageProps {
@@ -27,35 +27,35 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const ogImage = district.heroImage || "/images/hero-movers.jpg";
 
   return {
-    title: district.metaTitle.en,
-    description: district.metaDescription.en,
-    alternates: getLanguageAlternates(`/areas/${params.slug}`, "en"),
+    title: district.metaTitle.ar,
+    description: district.metaDescription.ar,
+    alternates: getLanguageAlternates(`/areas/${params.slug}`, "ar"),
     openGraph: {
-      title: district.metaTitle.en,
-      description: district.metaDescription.en,
+      title: district.metaTitle.ar,
+      description: district.metaDescription.ar,
       url: `${SITE_CONFIG.baseUrl}/areas/${params.slug}`,
-      siteName: "Riyadh Movers & Packers",
-      locale: "en_US",
+      siteName: "شركة نقل عفش بالرياض",
+      locale: "ar_SA",
       type: "website",
       images: [
         {
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: `${district.name.en} Movers & Packers in Riyadh`,
+          alt: `نقل عفش ${district.name.ar} بالرياض`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: district.metaTitle.en,
-      description: district.metaDescription.en,
+      title: district.metaTitle.ar,
+      description: district.metaDescription.ar,
       images: [ogImage],
     },
   };
 }
 
-export default function DistrictPage({ params }: PageProps) {
+export default function ArabicDistrictPage({ params }: PageProps) {
   const district = getPublishedDistrict(params.slug);
   if (!district) {
     notFound();

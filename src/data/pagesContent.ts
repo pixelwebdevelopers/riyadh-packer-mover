@@ -244,15 +244,15 @@ export const servicesData: Record<string, ServiceDetail> = {
     slug: "furniture-assembly",
     metaTitle: {
       en: "Furniture Dismantling & Assembly Riyadh | Master Carpenters",
-      ar: "فك وتركيب أثاث ومطابخ بالرياض | نجار محترف ايكيا وغرف نوم",
+      ar: "نجار فك وتركيب بالرياض | ايكيا وغرف نوم ومطابخ وستائر",
     },
     metaDescription: {
       en: "Professional carpenters in Riyadh for IKEA, Italian, and custom furniture dismantling and assembly. Wardrobes, modular kitchens, beds, curtain mounting, and TV wall brackets.",
-      ar: "أفضل نجار فك وتركيب أثاث بالرياض. فك وتركيب غرف نوم ايكيا، غرف إيطالية، مطابخ جاهزة وتفصيل، تركيب ستائر وشاشات جدارية بأحدث المعدات وأسرع وقت.",
+      ar: "نجار فك وتركيب بالرياض لغرف نوم ايكيا، الغرف الإيطالية، المطابخ الجاهزة والتفصيل، مع خدمة تركيب ستائر بالرياض وشاشات جدارية بدقة تامة. اتصل 0530328860.",
     },
     metaKeywords: {
       en: "furniture assembly riyadh, ikea furniture assembly riyadh, carpenter riyadh, dismantle furniture riyadh, kitchen installation riyadh",
-      ar: "نجار فك وتركيب اثاث بالرياض, تركيب غرف نوم ايكيا, فك وتركيب مطابخ بالرياض, نجار بالرياض شاطر, تركيب ستائر بالرياض",
+      ar: "نجار فك وتركيب بالرياض, تركيب ستائر بالرياض, تركيب غرف نوم ايكيا, فك وتركيب مطابخ بالرياض, نجار بالرياض شاطر",
     },
     heroBadge: {
       en: "Certified Master Relocation Carpenters",
@@ -260,11 +260,11 @@ export const servicesData: Record<string, ServiceDetail> = {
     },
     heroTitle: {
       en: "Furniture Dismantling & Precision Assembly",
-      ar: "فك وتركيب الأثاث والمطابخ وغرف النوم بالرياض",
+      ar: "نجار فك وتركيب بالرياض",
     },
     heroSubtitle: {
       en: "Specialized handymen for IKEA systems, Italian luxury bedroom sets, modular kitchen cabinetry, wall-hung TVs, and designer curtains across Riyadh.",
-      ar: "أمهر النجارين والفنيين المتخصصين في التعامل مع قطع الأثاث المعقدة، أنظمة ايكيا، المطابخ الألمانية والأمريكية، وتثبيت اللوحات والشاشات الجدارية بدقة تامة.",
+      ar: "نجار فك وتركيب بالرياض متخصص في غرف نوم ايكيا والمطابخ، بالإضافة إلى قسم متكامل لخدمة تركيب ستائر بالرياض والشاشات الجدارية بدقة تامة.",
     },
     image: "/images/service-assembly.jpg",
     overviewHeading: {
@@ -865,15 +865,15 @@ export const servicesData: Record<string, ServiceDetail> = {
     slug: "ac-installation-removal",
     metaTitle: {
       en: "Split AC Disconnection & Installation Riyadh | HVAC Technicians",
-      ar: "فك وتركيب مكيفات سبليت بالرياض | فني تكييف وغسيل وتعبئة فريون",
+      ar: "فك وتركيب مكيفات بالرياض | نقل وتركيب سبليت وفريون",
     },
     metaDescription: {
       en: "Expert split and window AC uninstallation, relocation, and installation services in Riyadh. Copper pipe extensions, Freon gas top-up, deep coil washing, and cooling testing.",
-      ar: "فني فك وتركيب مكيفات سبليت وشباك ودولابي في الرياض. فحص وتعبئة غاز الفريون الأمريكي، تمديد النحاس المعزول، تنظيف الفلاتر، وضمان التبريد 100%.",
+      ar: "فك وتركيب مكيفات بالرياض بواسطة فنيين: نقل المكيف، تمديد نحاس، تعبئة فريون وفحص التبريد بعد التركيب. اتصل 0530328860.",
     },
     metaKeywords: {
       en: "split ac installation riyadh, ac uninstallation riyadh, hvac technician riyadh, freon gas topup riyadh, ac moving riyadh",
-      ar: "فك وتركيب مكيفات سبليت بالرياض, فني تكييف بالرياض, تعبئة فريون مكيف سبليت, نقل مكيفات بالرياض, غسيل مكيفات سبليت",
+      ar: "فك وتركيب مكيفات, فك وتركيب مكيفات بالرياض, تركيب مكيفات بالرياض, تركيب مكيف سبليت بالرياض, نقل مكيفات بالرياض",
     },
     heroBadge: {
       en: "Certified HVAC Relocation Specialists",
@@ -881,11 +881,11 @@ export const servicesData: Record<string, ServiceDetail> = {
     },
     heroTitle: {
       en: "Split AC Disconnection, Installation & Servicing",
-      ar: "فك وتركيب وصيانة مكيفات السبلت بالرياض",
+      ar: "فك وتركيب مكيفات بالرياض",
     },
     heroSubtitle: {
       en: "Don't let amateur movers damage your expensive air conditioning units. Our licensed technicians safely pump-down refrigerant, disconnect copper piping, transport, and re-install with cooling performance guaranteed.",
-      ar: "حافظ على كفاءة تكييف منزلك وتجنب تسريب الفريون؛ نوفر فنيين متخصصين لفك المكيفات مع حبس الغاز داخل الوحدة، ونقلها وإعادة تركيبها وتمديد النحاس مع الضمان.",
+      ar: "فك وتركيب مكيفات مع فنيين معتمدين في الرياض: نقل مكيفات بالرياض، تركيب مكيف سبليت بالرياض، تمديد النحاس، وحبس غاز الفريون مع ضمان التبريد.",
     },
     image: "/images/service-ac.jpg",
     overviewHeading: {
@@ -1072,27 +1072,27 @@ export const servicesData: Record<string, ServiceDetail> = {
     slug: "intercity-moving",
     metaTitle: {
       en: "Intercity Moving from Riyadh to Jeddah & Dammam | KSA Relocation",
-      ar: "نقل عفش من الرياض إلى جدة والدمام وكافة مدن المملكة | دينا بين المدن",
+      ar: "نقل عفش خارج الرياض | الى جدة والدمام ومكة والمدينة",
     },
     metaDescription: {
       en: "Long-distance furniture moving from Riyadh to Jeddah, Dammam, Khobar, Makkah, Madinah, Qassim, and Tabuk. Heavy-duty enclosed trucks, real-time tracking, and express door-to-door delivery.",
-      ar: "شركة نقل عفش من الرياض إلى جدة، مكة، الدمام، الخبر، القصيم، المدينة، وتبوك. شاحنات دينا مقفلة مجهزة للسفر الطويل، تثبيت محكم للأثاث، وتوصيل سريع من الباب للباب.",
+      ar: "نقل عفش خارج الرياض ونقل عفش بين المدن إلى جدة، الدمام، مكة، المدينة، والقصيم بشاحنات مقفلة وتغليف محكم وتوصيل من الباب للباب. اتصل 0530328860.",
     },
     metaKeywords: {
       en: "moving from riyadh to jeddah, moving riyadh to dammam, intercity movers saudi arabia, long distance relocation ksa, riyadh to khobar furniture moving",
-      ar: "نقل عفش من الرياض الى جدة, نقل اثاث من الرياض الى الدمام, شركة نقل عفش بين المدن, شحن اثاث داخل السعودية, دينا نقل بين مدن المملكة",
+      ar: "نقل عفش خارج الرياض, نقل عفش من الرياض الى جدة, نقل عفش من الرياض الى الدمام, نقل عفش بين المدن, نقل عفش من الرياض الى مكة",
     },
     heroBadge: {
       en: "Kingdom-Wide Long-Distance Moving Solutions",
-      ar: "خدمات نقل العفش وشحن الأثاث بين كافة مدن المملكة",
+      ar: "نقل عفش خارج الرياض وبين كافة مدن المملكة",
     },
     heroTitle: {
       en: "Intercity Relocation Across Saudi Arabia",
-      ar: "نقل العفش من الرياض إلى كافة مدن المملكة",
+      ar: "نقل عفش من الرياض الى جميع مدن المملكة",
     },
     heroSubtitle: {
       en: "Daily scheduled departures from Riyadh to Western, Eastern, and Northern provinces. Safe door-to-door relocation with long-haul heavy-duty Dyna trucks, tie-down anchoring, and dedicated transit coordinators.",
-      ar: "رحلات يومية منتظمة من الرياض إلى جدة، ومكة المكرمة، والدمام، والخبر، والقصيم، والمدينة المنورة، وتبوك بشاحنات مقفلة وسائقين متمرسين مع التوصيل والتركيب حتى باب بيتك الجديد.",
+      ar: "خدمة نقل عفش خارج الرياض برحلات يومية إلى جدة، الدمام، مكة المكرمة، المدينة المنورة، والقصيم بشاحنات دينا مقفلة وتغليف متكامل.",
     },
     image: "/images/service-intercity.jpg",
     overviewHeading: {

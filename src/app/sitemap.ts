@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const corePaths = [
     { path: "", changeFrequency: "daily" as const, priority: 1.0 },
     { path: "/house-shifting-riyadh", changeFrequency: "weekly" as const, priority: 0.98 },
+    { path: "/storage-riyadh", changeFrequency: "weekly" as const, priority: 0.92 },
     { path: "/prices", changeFrequency: "daily" as const, priority: 0.98 },
     { path: "/services", changeFrequency: "weekly" as const, priority: 0.95 },
     { path: "/services/residential-moving", changeFrequency: "weekly" as const, priority: 0.9 },
@@ -21,6 +22,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/intercity-moving", changeFrequency: "weekly" as const, priority: 0.85 },
     { path: "/fleet", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/areas", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/areas/north-riyadh", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/areas/east-riyadh", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/areas/south-riyadh", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/areas/west-riyadh", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/routes", changeFrequency: "weekly" as const, priority: 0.95 },
     { path: "/process", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/about", changeFrequency: "monthly" as const, priority: 0.8 },
@@ -44,11 +49,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const allPaths = [...corePaths, ...districtPaths, ...routePaths];
 
-  // Generate both English (default root) and Arabic (/ar/ prefix) entries
+  // Generate both Arabic (default root) and English (/en prefix) entries
   const sitemapEntries: MetadataRoute.Sitemap = [];
 
   for (const item of allPaths) {
-    // English URL
+    // Arabic URL (default root)
     sitemapEntries.push({
       url: `${baseUrl}${item.path}`,
       lastModified: now,
@@ -56,14 +61,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: item.priority,
     });
 
-    // Arabic URL
+    // English URL (/en prefix)
     sitemapEntries.push({
-      url: `${baseUrl}/ar${item.path}`,
+      url: `${baseUrl}/en${item.path}`,
       lastModified: now,
       changeFrequency: item.changeFrequency,
       priority: item.priority,
     });
   }
+
+  // Arabic-only high-volume money pages at root
+  sitemapEntries.push(
+    {
+      url: `${baseUrl}/dyna-naql-afsh-riyadh`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/naql-athath-riyadh`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.95,
+    }
+  );
 
   return sitemapEntries;
 }

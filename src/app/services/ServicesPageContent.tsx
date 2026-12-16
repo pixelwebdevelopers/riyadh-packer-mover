@@ -395,7 +395,7 @@ export const ServicesPageContent: React.FC = () => {
               </a>
 
               <Link
-                href="/areas"
+                href={localePath("/areas")}
                 className="inline-flex items-center gap-2 bg-slate-900/80 hover:bg-slate-900 text-white font-bold px-6 py-3.5 rounded-xl text-xs sm:text-sm border border-slate-700 transition-all"
               >
                 <Truck className="w-4 h-4 text-[#F5A623]" />

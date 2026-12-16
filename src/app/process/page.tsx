@@ -1,70 +1,64 @@
 import { Metadata } from "next";
-import { ProcessPageContent } from "./ProcessPageContent";
+import { ProcessPageContent } from "@/app/process/ProcessPageContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Our 4-Step Moving Process in Riyadh | How Relocation Works",
+  title: "مراحل وخطوات نقل العفش | كيف نعمل في نقل الأثاث بالرياض",
   description:
-    "Discover how our stress-free 4-step relocation protocol works: booking & survey, precision dismantling & multi-layer packing, enclosed Dyna transit, and complete reassembly in Riyadh. Call 0530328860.",
-  keywords: [
-    "moving process riyadh",
-    "how to move in riyadh",
-    "furniture relocation steps",
-    "طريقة نقل العفش بالرياض",
-    "خطوات نقل الاثاث",
-    "كيف يتم نقل العفش",
-  ],
-  alternates: getLanguageAlternates("/process", "en"),
+    "بروتوكول نقل العفش المنظم في الرياض: المعاينة، فك الأثاث والتكييف، التغليف الحراري والفقاعي، التحميل في الدينا المقفلة، والنقل وإعادة التركيب والترتيب في الموقع الجديد.",
+  alternates: getLanguageAlternates("/process", "ar"),
   openGraph: {
-    title: "Systematic 4-Step Relocation Protocol in Riyadh",
-    description: "Learn how we safely dismantle, pack with 3 layers, transport in closed Dynas, and reassemble your home.",
+    title: "مراحل وخطوات نقل الأثاث المنزلي بالرياض | بروتوكول معتمد",
+    description: "تعرف على خطوات العمل الاحترافية لضمان سلامة أثاثك 100% دون أي خدش.",
     url: `${SITE_CONFIG.baseUrl}/process`,
+    siteName: "شركة نقل عفش بالرياض",
+    locale: "ar_SA",
     type: "website",
   },
 };
 
-export default function ProcessPage() {
-  const howToSchema = {
+export default function ArabicProcessPage() {
+  const arabicHowToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": "How to Move Furniture and Household in Riyadh (4-Step Protocol)",
-    "description": "The standardized protocol for stress-free residential and office relocation in Riyadh with master carpenters, protective multi-layer packaging, and closed Dyna transit.",
+    "name": "كيف يتم نقل العفش في الرياض (بروتوكول الـ 4 مراحل)",
+    "description": "خطوات العمل المنظمة لنقل الأثاث المنزلي والمكتبي بالرياض مع الفك والتركيب والتغليف والضمان.",
     "totalTime": "PT5H",
     "supply": [
-      { "@type": "HowToSupply", "name": "Multi-layer shockproof bubble wrap" },
-      { "@type": "HowToSupply", "name": "Heavy-duty 3-ply moving boxes" },
-      { "@type": "HowToSupply", "name": "Industrial 60-micron stretch film" },
-      { "@type": "HowToSupply", "name": "Padded protective transit blankets" }
+      { "@type": "HowToSupply", "name": "بلاستيك فقاعي مضاد للصدمات" },
+      { "@type": "HowToSupply", "name": "كراتين نقل سميكة ومقواة" },
+      { "@type": "HowToSupply", "name": "رولات تغليف حراري وسترتش ناعم" },
+      { "@type": "HowToSupply", "name": "بطانيات قماشية مبطنة للشاحنة" }
     ],
     "tool": [
-      { "@type": "HowToTool", "name": "Cordless precision drills & carpentry tools" },
-      { "@type": "HowToTool", "name": "Hydraulic furniture dollies and hand trucks" },
-      { "@type": "HowToTool", "name": "Ratcheted tie-down cargo straps" }
+      { "@type": "HowToTool", "name": "معدات ومفكات نجارين كهربائية لفك غرف النوم" },
+      { "@type": "HowToTool", "name": "عربات نقل وتروليات أجهزة كهربائية ثقيلة" },
+      { "@type": "HowToTool", "name": "أحزمة ربط وتثبيت قوية داخل صندوق الدينا" }
     ],
     "step": [
       {
         "@type": "HowToStep",
         "position": 1,
-        "name": "Survey & Transparent Fixed Price",
-        "text": "Share pictures or item list over WhatsApp (+966 53 032 8860) to receive an immediate fixed quote with zero hidden charges."
+        "name": "المعاينة وتحديد السعر الثابت",
+        "text": "تحديد حجم العفش وإصدار تسعيرة نهائية واضحة وثابتة بدون أي تكاليف خفية."
       },
       {
         "@type": "HowToStep",
         "position": 2,
-        "name": "Precision Carpentry Dismantling & 3-Layer Packing",
-        "text": "Master carpenters disassemble bedroom wardrobes, beds, and modular kitchens. Fragile surfaces are wrapped in shock-absorbing bubble wrap, corrugated sheets, and dustproof stretch wrap."
+        "name": "الفك الدقيق والتغليف الاحترافي",
+        "text": "فك غرف النوم والمطابخ والمكيفات وتغليف كل قطعة بالبابلز والكرتون والسترتش المقاوم للغبار."
       },
       {
         "@type": "HowToStep",
         "position": 3,
-        "name": "Enclosed Dyna Transit & Secure Tie-Down",
-        "text": "Items are carefully arranged in closed, padded Dyna trucks, secured against road vibrations, and safely transported across Riyadh."
+        "name": "النقل في دينا مقفلة ومؤمنة",
+        "text": "رص العفش وتثبيته بأحزمة خاصة داخل دينا صندوق مقفل يحميه من حرارة الشمس والغبار."
       },
       {
         "@type": "HowToStep",
         "position": 4,
-        "name": "Reassembly, Leveling & Final Placement",
-        "text": "All items are reconstructed in their designated new rooms, doors and hinges aligned, curtains and TVs mounted, and packing debris removed."
+        "name": "التركيب وضبط الميزان في المنزل الجديد",
+        "text": "إعادة تركيب الأثاث في الغرف وضبط الأبواب وتركيب الستائر وتسليم المسكن جاهزاً."
       }
     ]
   };
@@ -73,7 +67,7 @@ export default function ProcessPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(arabicHowToSchema) }}
       />
       <ProcessPageContent />
     </>
