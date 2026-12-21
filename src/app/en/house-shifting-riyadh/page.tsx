@@ -51,23 +51,6 @@ export default function HouseShiftingRiyadhPage() {
         isPartOf: { "@id": `${SITE_CONFIG.baseUrl}/#website` },
       },
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Home",
-            item: SITE_CONFIG.baseUrl,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "House Shifting Riyadh",
-            item: pageUrl,
-          },
-        ],
-      },
-      {
         "@type": "Service",
         "@id": `${pageUrl}#service`,
         name: "House Shifting in Riyadh",

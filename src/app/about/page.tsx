@@ -1,20 +1,19 @@
 import { Metadata } from "next";
 import { AboutPageContent } from "@/app/about/AboutPageContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "من نحن | شركة نقل عفش معتمدة بالرياض بخبرة 15 عاماً",
   description:
-    "تعرف على فريق وشركة نقل عفش بالرياض. أكثر من 15 عاماً من الخبرة في خدمات نقل الأثاث المنزلي والمكتبي، فك وتركيب غرف النوم، تغليف عالي الجودة وضمان سلامة المنقولات بنسبة 100%.",
+    "تعرف على شركة نقل عفش بالرياض: أكثر من 15 عاماً خبرة في نقل الأثاث المنزلي والمكتبي، فك وتركيب غرف النوم، تغليف أصلي وضمان سلامة 100%. اتصل 0530328860.",
   alternates: getLanguageAlternates("/about", "ar"),
-  openGraph: {
-    title: "من نحن | شركة نقل عفش معتمدة في الرياض",
+  ...buildSocialMeta({
+    title: "من نحن | شركة نقل عفش معتمدة بالرياض بخبرة 15 عاماً",
     description: "خبرة 15 عاماً وأكثر من 850 عميل راضٍ في نقل الأثاث والفك والتركيب بالرياض.",
-    url: `${SITE_CONFIG.baseUrl}/about`,
-    siteName: "شركة نقل عفش بالرياض",
-    locale: "ar_SA",
-    type: "website",
-  },
+    path: "/about",
+    lang: "ar",
+    image: "/images/crew-team.jpg",
+  }),
 };
 
 export default function ArabicAboutPage() {

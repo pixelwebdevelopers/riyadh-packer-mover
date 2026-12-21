@@ -48,23 +48,6 @@ export default function ArabicHouseShiftingPage() {
         isPartOf: { "@id": `${SITE_CONFIG.baseUrl}/#website` },
       },
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "الرئيسية",
-            item: `${SITE_CONFIG.baseUrl}`,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "نقل عفش منازل بالرياض",
-            item: pageUrl,
-          },
-        ],
-      },
-      {
         "@type": "Service",
         "@id": `${pageUrl}#service`,
         name: "نقل عفش منازل بالرياض",

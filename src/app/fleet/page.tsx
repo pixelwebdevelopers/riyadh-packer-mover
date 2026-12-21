@@ -1,20 +1,19 @@
 import { Metadata } from "next";
 import { FleetPageContent } from "@/app/fleet/FleetPageContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "أسطول سيارات دينا نقل عفش بالرياض | دينا مقفلة ووانيت حديث ومجهز",
+  title: "أسطول دينا نقل عفش بالرياض | دينا مقفلة ووانيت 24 ساعة",
   description:
-    "تعرف على أسطول سيارات دينا نقل عفش بالرياض. دينا صندوق مقفل لحماية الأثاث من الغبار والأمطار، دينا 6 أمتار للقصور والفلل، ووانيت للمشاوير السريعة. احجز دينا الآن 0530328860.",
+    "أسطول سيارات دينا نقل عفش بالرياض: دينا جامبو 6م للفلل، دينا 4.5م للشقق، وونيت للمشاوير السريعة لحماية الأثاث من الغبار والشمس. اتصل 0530328860.",
   alternates: getLanguageAlternates("/fleet", "ar"),
-  openGraph: {
-    title: "أسطول دينا نقل عفش بالرياض | سيارات نقل أثاث مجهزة",
+  ...buildSocialMeta({
+    title: "أسطول دينا نقل عفش بالرياض | دينا مقفلة ووانيت 24 ساعة",
     description: "دينا نقل عفش مقفلة ونظيفة ومجهزة بأحدث وسائل التثبيت والحماية داخل الرياض وخارجها.",
-    url: `${SITE_CONFIG.baseUrl}/fleet`,
-    siteName: "شركة نقل عفش بالرياض",
-    locale: "ar_SA",
-    type: "website",
-  },
+    path: "/fleet",
+    lang: "ar",
+    image: "/images/fleet-dyna-large.jpg",
+  }),
 };
 
 export default function ArabicFleetPage() {
@@ -48,11 +47,54 @@ export default function ArabicFleetPage() {
     ]
   };
 
+  const fleetFaqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "هل تدخل سيارات الدينا 4.5 و6 متر أحياء الرياض خلال النهار؟",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "نعم، تعمل شاحناتنا المقفلة (4.5 و6 متر) والونيتات بسلاسة داخل أحياء الرياض خارج ذروة المنع الصباحية والمسائية.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "ما هو المقاس المناسب للشوارع الضيقة في العليا والملز والسويدي؟",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "نخصص دينا مقفلة صغيرة 4.2/4.5 متر أو ونيت مقفل 2 طن للوصول المباشر أمام المداخل الضيقة.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "كيف تحمي شاحناتكم الأثاث من حرارة صيف الرياض والغبار؟",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "جميع الصناديق مزودة بعزل حراري للسقف وأبواب محكمة ضد الغبار وبطانات داخلية وأحزمة تثبيت.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "كم تستوعب دينا جامبو 6 متر من الأثاث؟",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "تستوعب دينا جامبو 6 متر نحو 33 متراً مكعباً، ما يكفي لنقل شقة 3 إلى 4 غرف في رحلة واحدة.",
+        },
+      },
+    ],
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(arabicFleetSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(fleetFaqSchema) }}
       />
       <FleetPageContent />
     </>

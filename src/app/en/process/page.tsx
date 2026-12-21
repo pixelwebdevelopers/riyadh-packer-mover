@@ -1,26 +1,25 @@
 import { Metadata } from "next";
 import { ProcessPageContent } from "@/app/process/ProcessPageContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Our 4-Step Moving Process in Riyadh | How Relocation Works",
+  title: "4-Step Moving Process in Riyadh | How Relocation Works",
   description:
-    "Discover how our stress-free 4-step relocation protocol works: booking & survey, precision dismantling & multi-layer packing, enclosed Dyna transit, and complete reassembly in Riyadh. Call 0530328860.",
+    "Our 4-step Riyadh moving protocol: free survey, precision dismantling & 5-layer packing, enclosed Dyna transit, and full reassembly. Call 0530328860.",
   keywords: [
     "moving process riyadh",
     "how to move in riyadh",
     "furniture relocation steps",
     "طريقة نقل العفش بالرياض",
-    "خطوات نقل الاثاث",
-    "كيف يتم نقل العفش",
   ],
   alternates: getLanguageAlternates("/process", "en"),
-  openGraph: {
-    title: "Systematic 4-Step Relocation Protocol in Riyadh",
-    description: "Learn how we safely dismantle, pack with 3 layers, transport in closed Dynas, and reassemble your home.",
-    url: `${SITE_CONFIG.baseUrl}/process`,
-    type: "website",
-  },
+  ...buildSocialMeta({
+    title: "4-Step Moving Process in Riyadh | How Relocation Works",
+    description: "Learn how we dismantle, pack with 5 layers, transport in closed Dynas, and reassemble your home.",
+    path: "/process",
+    lang: "en",
+    image: "/images/crew-team.jpg",
+  }),
 };
 
 export default function ProcessPage() {

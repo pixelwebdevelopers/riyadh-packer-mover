@@ -1,19 +1,20 @@
 import { Metadata } from "next";
 import { PricingPageContent } from "@/app/prices/PricingPageContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Moving Prices in Riyadh 2027 | Transparent Relocation Cost Guide",
+  title: "Moving Prices in Riyadh 2027 | Transparent Cost Guide",
   description:
-    "How much does moving cost in Riyadh? Studio from 300 SAR, 2-bedroom 450–650 SAR, 3-bedroom 650–950 SAR, villas 1,500+ SAR. Zero hidden fees, closed Dyna trucks, carpentry included. Call 0530328860.",
+    "2027 moving prices in Riyadh: Studio from 300 SAR, 2BR 450–650 SAR, 3BR 650–950 SAR, villas 1,500+ SAR. Closed Dyna trucks & carpentry included. Call 0530328860.",
   alternates: getLanguageAlternates("/prices", "en"),
-  openGraph: {
-    title: "Moving Prices in Riyadh | Transparent Relocation Cost Guide",
+  ...buildSocialMeta({
+    title: "Moving Prices in Riyadh 2027 | Transparent Cost Guide",
     description:
-      "Comprehensive price breakdown for villa and apartment moving in Riyadh with closed Dyna trucks, master carpenters, and zero hidden costs.",
-    url: `${SITE_CONFIG.baseUrl}/prices`,
-    type: "website",
-  },
+      "Transparent 2027 price breakdown for villa and apartment moving in Riyadh with closed Dyna trucks and master carpenters.",
+    path: "/prices",
+    lang: "en",
+    image: "/images/hero-movers.jpg",
+  }),
 };
 
 export default function PricingPage() {

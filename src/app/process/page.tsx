@@ -1,20 +1,19 @@
 import { Metadata } from "next";
 import { ProcessPageContent } from "@/app/process/ProcessPageContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "مراحل وخطوات نقل العفش | كيف نعمل في نقل الأثاث بالرياض",
+  title: "خطوات ومراحل نقل العفش بالرياض | كيف نعمل بأمان 100%",
   description:
-    "بروتوكول نقل العفش المنظم في الرياض: المعاينة، فك الأثاث والتكييف، التغليف الحراري والفقاعي، التحميل في الدينا المقفلة، والنقل وإعادة التركيب والترتيب في الموقع الجديد.",
+    "مراحل نقل العفش بالرياض: المعاينة، فك الأثاث والمكيفات، التغليف الحراري والفقاعي، التحميل في الدينا المقفلة، والتركيب في منزلك الجديد. اتصل 0530328860.",
   alternates: getLanguageAlternates("/process", "ar"),
-  openGraph: {
-    title: "مراحل وخطوات نقل الأثاث المنزلي بالرياض | بروتوكول معتمد",
+  ...buildSocialMeta({
+    title: "خطوات ومراحل نقل العفش بالرياض | كيف نعمل بأمان 100%",
     description: "تعرف على خطوات العمل الاحترافية لضمان سلامة أثاثك 100% دون أي خدش.",
-    url: `${SITE_CONFIG.baseUrl}/process`,
-    siteName: "شركة نقل عفش بالرياض",
-    locale: "ar_SA",
-    type: "website",
-  },
+    path: "/process",
+    lang: "ar",
+    image: "/images/crew-team.jpg",
+  }),
 };
 
 export default function ArabicProcessPage() {

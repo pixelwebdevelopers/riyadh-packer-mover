@@ -1,20 +1,19 @@
 import { Metadata } from "next";
 import { ServicesPageContent } from "@/app/services/ServicesPageContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "خدمات نقل العفش والاثاث بالرياض | فك، تركيب، تغليف، صيانة مكيفات",
+  title: "خدمات نقل العفش بالرياض | فك وتركيب وتغليف ومكيفات",
   description:
-    "دليل خدمات نقل العفش المتكاملة بالرياض: نقل شقق وفلل، فك وتركيب غرف نوم ومطابخ وايكيا، تغليف كرتوني وحراري، فك وتركيب مكيفات سبليت، ونقل بين المدن. اتصل 0530328860.",
+    "خدمات نقل العفش بالرياض: نقل شقق وفلل، فك وتركيب غرف ايكيا ومطابخ، تغليف كرتوني وفقاعي، صيانة مكيفات سبليت، ونقل بين المدن. اتصل 0530328860.",
   alternates: getLanguageAlternates("/services", "ar"),
-  openGraph: {
-    title: "خدمات نقل العفش والاثاث بالرياض | شركة نقل معتمدة",
+  ...buildSocialMeta({
+    title: "خدمات نقل العفش بالرياض | فك وتركيب وتغليف ومكيفات",
     description: "حلول شاملة لنقل الأثاث المنزلي والمكتبي بالرياض مع الفك والتركيب والضمان.",
-    url: `${SITE_CONFIG.baseUrl}/services`,
-    siteName: "شركة نقل عفش بالرياض",
-    locale: "ar_SA",
-    type: "website",
-  },
+    path: "/services",
+    lang: "ar",
+    image: "/images/service-residential.jpg",
+  }),
 };
 
 export default function ArabicServicesPage() {

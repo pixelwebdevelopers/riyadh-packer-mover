@@ -117,32 +117,6 @@ export const DistrictDetailContent: React.FC<Props> = ({
           },
         })),
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: lang === "ar" ? "الرئيسية" : "Home",
-            item: lang === "ar" ? `${SITE_CONFIG.baseUrl}/ar` : SITE_CONFIG.baseUrl,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: lang === "ar" ? "أحياء الرياض" : "Riyadh Districts",
-            item:
-              lang === "ar"
-                ? `${SITE_CONFIG.baseUrl}/ar/areas`
-                : `${SITE_CONFIG.baseUrl}/areas`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: district.name[lang],
-            item: pageUrl,
-          },
-        ],
-      },
     ],
   };
 

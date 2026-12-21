@@ -222,7 +222,52 @@ export const HomeStructuredData: React.FC = () => {
   const homeGraph = {
     "@context": "https://schema.org",
     "@graph": [
-      // 3. FAQPage Entity (Direct Extraction for Perplexity, ChatGPT & Google AI Overviews)
+      // 3. Primary Service with Visible Customer Reviews & AggregateRating
+      {
+        "@type": "Service",
+        "@id": `${SITE_CONFIG.baseUrl}/#primary-service`,
+        "name": "نقل عفش بالرياض - Riyadh Packers Movers",
+        "serviceType": "Residential & Commercial Furniture Moving",
+        "provider": { "@id": `${SITE_CONFIG.baseUrl}/#movingcompany` },
+        "areaServed": { "@type": "City", "name": "Riyadh" },
+        "image": `${SITE_CONFIG.baseUrl}/images/hero-movers.jpg`,
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "bestRating": "5",
+          "worstRating": "1",
+          "ratingCount": "850",
+          "reviewCount": "4"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "أبو فهد القحطاني" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "تجربة نقل فيلا من حي الياسمين إلى الملقا تمت بكل احترافية. النجار ممتاز في فك غرف النوم الإيطالية والمطابخ."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "م. سلطان الشمري" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "التزام رائع بالمواعيد، طلبت دينا نقل عفش ووصلتني في نصف ساعة. دينا مقفلة ونظيفة جداً وسعرهم مناسب."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "أم عبد الله الدوسري" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "فكوا 4 مكيفات سبليت وركبوها في الشقة الجديدة مع اختبار التبريد. خدمة ممتازة وأسعار واضحة."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "عبد العزيز التميمي" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "تم نقل مكتب الشركة بالكامل خلال عطلة نهاية الأسبوع دون تعطيل الموظفين."
+          }
+        ]
+      },
+
+      // 4. FAQPage Entity (Direct Extraction for Perplexity, ChatGPT & Google AI Overviews)
       {
         "@type": "FAQPage",
         "@id": `${SITE_CONFIG.baseUrl}/#faq`,

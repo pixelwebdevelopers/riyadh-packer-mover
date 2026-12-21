@@ -1,20 +1,19 @@
 import { Metadata } from "next";
 import { PricingPageContent } from "@/app/prices/PricingPageContent";
-import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { getLanguageAlternates, buildSocialMeta } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "كم سعر نقل العفش بالرياض؟ | جدول أسعار دينا نقل الأثاث وتكلفة الفك والتركيب",
+  title: "كم سعر نقل العفش بالرياض 2027؟ | جدول أسعار دينا النقل",
   description:
-    "دليل وتكلفة نقل العفش في الرياض بالتفصيل. تعرف على أسعار نقل الشقق والفلل وسعر مشوار الدينا وتكلفة الفك والتركيب والتغليف بدون أي تكاليف خفية. اتصل 0530328860.",
+    "أسعار نقل العفش بالرياض 2027: الاستوديو من 300 ريال، غرفتين 450–650 ريال، 3 غرف 650–950 ريال، والفلل 1,500+ ريال شاملة الدينا والنجارين. اتصل 0530328860.",
   alternates: getLanguageAlternates("/prices", "ar"),
-  openGraph: {
-    title: "كم سعر نقل العفش بالرياض؟ | جدول وتكلفة دينا النقل الرسمية",
+  ...buildSocialMeta({
+    title: "كم سعر نقل العفش بالرياض 2027؟ | جدول أسعار دينا النقل",
     description: "أسعار شفافة لنقل أثاث الشقق والفلل مع الدينا والنجارين والتغليف بالرياض.",
-    url: `${SITE_CONFIG.baseUrl}/prices`,
-    siteName: "شركة نقل عفش بالرياض",
-    locale: "ar_SA",
-    type: "website",
-  },
+    path: "/prices",
+    lang: "ar",
+    image: "/images/hero-movers.jpg",
+  }),
 };
 
 export default function ArabicPricingPage() {

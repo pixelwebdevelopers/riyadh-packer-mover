@@ -71,32 +71,6 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
           },
         })),
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: lang === "ar" ? "الرئيسية" : "Home",
-            item: lang === "ar" ? `${SITE_CONFIG.baseUrl}/ar` : SITE_CONFIG.baseUrl,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: lang === "ar" ? "النقل بين المدن" : "Intercity Routes",
-            item:
-              lang === "ar"
-                ? `${SITE_CONFIG.baseUrl}/ar/routes`
-                : `${SITE_CONFIG.baseUrl}/routes`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: route.name[lang],
-            item: routeUrl,
-          },
-        ],
-      },
     ],
   };
 

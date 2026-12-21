@@ -123,32 +123,6 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
           },
         })),
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: lang === "ar" ? "الرئيسية" : "Home",
-            item: lang === "ar" ? `${SITE_CONFIG.baseUrl}/ar` : SITE_CONFIG.baseUrl,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: lang === "ar" ? "خدماتنا" : "Services",
-            item:
-              lang === "ar"
-                ? `${SITE_CONFIG.baseUrl}/ar/services`
-                : `${SITE_CONFIG.baseUrl}/services`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: service.heroTitle[lang],
-            item: serviceUrl,
-          },
-        ],
-      },
     ],
   };
 
