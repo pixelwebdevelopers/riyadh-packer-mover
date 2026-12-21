@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { PageHero } from "@/components/PageHero";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import { ServiceDetail } from "@/data/pagesContent";
 import { SITE_CONFIG } from "@/config/site";
@@ -275,6 +276,46 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
             </section>
 
             {/* Key Advantages / Benefits */}
+            {service.slug !== "ac-installation-removal" && (
+              <PackingVideosSection
+                variant="embedded"
+                badgeText={{
+                  en: `On-Site ${service.heroTitle.en}`,
+                  ar: `توثيق ميداني: ${service.heroTitle.ar}`,
+                }}
+                titleText={
+                  service.slug === "residential-moving"
+                    ? {
+                        en: "Our Team Packing & Wrapping Villa and Apartment Furniture",
+                        ar: "فريقنا أثناء تغليف عفش الفلل والشقق في الرياض",
+                      }
+                    : service.slug === "packing-services"
+                      ? {
+                          en: "5-Layer Bubble Wrap, Stretch Film & Carton Packing in Action",
+                          ar: "شاهد خطوات التغليف الفقاعي والكرتوني بـ 5 طبقات حماية",
+                        }
+                      : service.slug === "furniture-assembly"
+                        ? {
+                            en: "Dismantling, Wrapping & Protecting Bedrooms Before Carpentry Transfer",
+                            ar: "تغليف وحماية غرف النوم والمطابخ قبل الفك والتركيب بالرياض",
+                          }
+                        : service.slug === "commercial-office-relocation"
+                          ? {
+                              en: "Wrapping Office Desks, Glass Partitions & IT Workstations",
+                              ar: "تغليف أثاث المكاتب والشركات والأجهزة الحساسة بالرياض",
+                            }
+                          : {
+                              en: "Long-Haul Thermal & Bubble Wrapping for Intercity Furniture Moving",
+                              ar: "التغليف الحراري والفقاعي لحماية العفش في النقل بين المدن",
+                            }
+                }
+                subtitleText={{
+                  en: `See how our trained crew prepares and wraps every piece for ${service.heroTitle.en.toLowerCase()} with zero scratches or transit damage.`,
+                  ar: `لقطات حقيقية توضح التزام طاقمنا بأعلى معايير التغليف والحماية ضمن خدمة ${service.heroTitle.ar} في الرياض.`,
+                }}
+              />
+            )}
+
             <section className="bg-[#002B49] text-white rounded-3xl p-6 sm:p-9 shadow-lg space-y-6">
               <div className="flex items-center gap-2 text-[#F5A623] text-xs font-bold uppercase tracking-wider">
                 <Sparkles className="w-4 h-4" />

@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import type { DistrictDetail } from "@/data/districtsData";
 import type { DistrictLayoutVariant, DistrictSummary } from "@/data/districtRegistry";
@@ -708,6 +709,21 @@ export const DistrictDetailContent: React.FC<Props> = ({
       </section>
 
       {/* 4. Local FAQs */}
+      <PackingVideosSection
+        badgeText={{
+          en: `Packing Crew in ${district.name.en}`,
+          ar: `فريق التغليف في ${district.name.ar}`,
+        }}
+        titleText={{
+          en: `Our Team Packing & Moving Furniture in ${district.name.en}, Riyadh`,
+          ar: `فريقنا أثناء تغليف ونقل العفش في ${district.name.ar} بالرياض`,
+        }}
+        subtitleText={{
+          en: `Watch how our ${district.name.en} moving crew wraps villas, apartments, and household furniture with 5-layer bubble wrap before loading.`,
+          ar: `شاهد كيف يقوم فريق نقل العفش في ${district.name.ar} بتغليف أثاث الفلل والشقق بطبقات الفقاعات والاسترتش قبل التحميل في الدينا.`,
+        }}
+      />
+
       <section className="py-12 px-4 sm:px-6 max-w-4xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-8 space-y-2">
           <h2 className="text-xl sm:text-2xl font-black text-[#002B49]">

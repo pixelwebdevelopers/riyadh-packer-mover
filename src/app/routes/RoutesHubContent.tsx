@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import { ROUTES_DATA } from "@/data/routesData";
 
@@ -339,6 +340,21 @@ export const RoutesHubContent: React.FC = () => {
       </section>
 
       {/* 4. Bottom CTA */}
+      <PackingVideosSection
+        badgeText={{
+          en: "Highway-Grade Protection",
+          ar: "تغليف احترافي للنقل بين المدن",
+        }}
+        titleText={{
+          en: "How We Wrap Furniture for Safe Intercity Moves Across Saudi Arabia",
+          ar: "شاهد تغليف العفش المخصص للرحلات الطويلة بين مدن المملكة",
+        }}
+        subtitleText={{
+          en: "Multi-layer bubble wrap and stretch sealing designed to protect furniture across hundreds of kilometers from Riyadh.",
+          ar: "تغليف خماسي الطبقات بالفقاعات والاسترتش والكراتين المقواة لحماية أثاثك خلال السفر من الرياض إلى جدة والدمام وكافة المدن.",
+        }}
+      />
+
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
           <h2 className="text-2xl sm:text-3xl font-black text-white">

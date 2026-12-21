@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { PageHero } from "@/components/PageHero";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export const FleetPageContent: React.FC = () => {
@@ -394,6 +395,22 @@ export const FleetPageContent: React.FC = () => {
         </div>
 
         {/* Section 4: Maintenance & Cleanliness Assurance */}
+        <PackingVideosSection
+          variant="embedded"
+          badgeText={{
+            en: "Loaded With Care",
+            ar: "تغليف قبل التحميل بالشاحنات",
+          }}
+          titleText={{
+            en: "Furniture Wrapping Before Loading Into Our Enclosed Dyna Fleet",
+            ar: "تجهيز وتغليف العفش قبل تحميله داخل أسطول سيارات الدينا",
+          }}
+          subtitleText={{
+            en: "See how every piece is wrapped and cushioned before being secured inside our 4.5m and 6m felt-lined box trucks.",
+            ar: "شاهد كيف نغلف الأثاث ونحميه قبل ترتيبه وتثبيته بالأحزمة داخل شاحنات الدينا المبطنة 4.5م و6م.",
+          }}
+        />
+
         <div className="bg-white rounded-3xl border border-slate-200 p-8 sm:p-12 shadow-sm text-center space-y-4">
           <div className="w-12 h-12 rounded-2xl bg-amber-50 text-[#F5A623] flex items-center justify-center mx-auto">
             <Sparkles className="w-6 h-6 text-[#F5A623]" />

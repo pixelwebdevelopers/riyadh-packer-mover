@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import {
   HOUSE_SHIFTING_FAQS_EN,
@@ -423,6 +424,22 @@ export const HouseShiftingContent: React.FC = () => {
             ))}
           </div>
         </section>
+
+        <PackingVideosSection
+          variant="embedded"
+          badgeText={{
+            en: "House & Villa Shifting in Action",
+            ar: "توثيق عملي لنقل عفش المنازل",
+          }}
+          titleText={{
+            en: "Our Team Packing & Shifting Villas and Apartments in Riyadh",
+            ar: "فريقنا أثناء تغليف وتجهيز عفش المنازل والفلل والشقق بالرياض",
+          }}
+          subtitleText={{
+            en: "Watch how we wrap family sofas, bedrooms, and household belongings for same-day villa and apartment shifting in Riyadh.",
+            ar: "شاهد دقة طاقمنا في تغليف الكنب وغرف النوم ومحتويات المنزل بالكامل لضمان نقل عفش منازل وفلل آمن في نفس اليوم.",
+          }}
+        />
 
         {/* 5. House Shifting by Property Type (Apartments, Villas, Gated Compounds) */}
         <section id="property-types" className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-8">

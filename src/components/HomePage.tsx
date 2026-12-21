@@ -4,6 +4,7 @@ import { MarqueeBanner } from "@/components/MarqueeBanner";
 import { TrustSection } from "@/components/TrustSection";
 import { Services } from "@/components/Services";
 import { HouseShiftingSpotlight } from "@/components/HouseShiftingSpotlight";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { ArabicHomepageSeoBlock } from "@/components/ArabicHomepageSeoBlock";
 import { FleetSection } from "@/components/FleetSection";
 import { RiyadhDistricts } from "@/components/RiyadhDistricts";
@@ -23,6 +24,7 @@ export const HomePageView: React.FC = () => {
       <TrustSection />
       <Services />
       <HouseShiftingSpotlight />
+      <PackingVideosSection />
       <ArabicHomepageSeoBlock />
       <FleetSection />
       <RiyadhDistricts publishedDistricts={getPublishedDistrictNavLinks()} />

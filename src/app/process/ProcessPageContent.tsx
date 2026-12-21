@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { PageHero } from "@/components/PageHero";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export const ProcessPageContent: React.FC = () => {
@@ -273,6 +274,22 @@ export const ProcessPageContent: React.FC = () => {
         </div>
 
         {/* Section 2: Moving Day Hour-by-Hour Timeline */}
+        <PackingVideosSection
+          variant="embedded"
+          badgeText={{
+            en: "Step 2: On-Site Packing Workflow",
+            ar: "المرحلة الثانية: التغليف الميداني",
+          }}
+          titleText={{
+            en: "How Our Crew Packs & Wraps Your Home on Moving Day",
+            ar: "شاهد خطوات تغليف وتجهيز المنزل يوم الانتقال بالرياض",
+          }}
+          subtitleText={{
+            en: "A closer look at our organized room-by-room wrapping protocol using export-grade cartons, bubble wrap, and stretch film.",
+            ar: "نظرة عملية على آلية عمل فريقنا في تغليف الغرف والمقتنيات وترتيب الكراتين وفق جدول يوم النقل.",
+          }}
+        />
+
         <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-12 shadow-sm space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-[#002B49] text-xs font-bold border border-blue-200">

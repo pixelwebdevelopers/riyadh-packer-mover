@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import {
   DISTRICT_REGISTRY,
@@ -320,6 +321,21 @@ export const AreasHubContent: React.FC<AreasHubContentProps> = ({
       </section>
 
       {/* 4. Bottom CTA */}
+      <PackingVideosSection
+        badgeText={{
+          en: "All 97 Riyadh Districts",
+          ar: "تغطية شاملة لـ 97 حياً بالرياض",
+        }}
+        titleText={{
+          en: "Our Packing & Moving Teams Working Across Riyadh Neighborhoods",
+          ar: "فريقنا أثناء تغليف ونقل العفش في أحياء شمال وشرق وغرب وجنوب الرياض",
+        }}
+        subtitleText={{
+          en: "Consistent 5-layer furniture wrapping and careful room setup delivered to every Riyadh district in 20–30 minutes.",
+          ar: "نفس معايير التغليف الخماسي والترتيب الدقيق نقدمها في كل حي من أحياء الرياض خلال 20–30 دقيقة.",
+        }}
+      />
+
       <section className="bg-[#002B49] text-white py-12 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-4">
           <h2 className="text-2xl sm:text-3xl font-black text-white">

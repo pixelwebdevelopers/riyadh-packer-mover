@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { PageHero } from "@/components/PageHero";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export const DistrictsPageContent: React.FC = () => {
@@ -241,6 +242,23 @@ export const DistrictsPageContent: React.FC = () => {
         </div>
 
         {/* Call to Action Banner */}
+        <PackingVideosSection
+          variant="embedded"
+          className="mb-12"
+          badgeText={{
+            en: "District Dispatch & Packing",
+            ar: "تغليف ونقل داخل أحياء الرياض",
+          }}
+          titleText={{
+            en: "Watch Our Neighborhood Moving Crew Wrap & Prepare Furniture",
+            ar: "شاهد طاقمنا الميداني أثناء تغليف الأثاث داخل أحياء الرياض",
+          }}
+          subtitleText={{
+            en: "Trained local crews equipped with bubble wrap, stretch film, and heavy-duty cartons for fast neighborhood relocations.",
+            ar: "طواقم ميدانية مزودة بكافة خامات التغليف والكراتين لتنفيذ نقل العفش داخل أحياء الرياض بأسرع وقت.",
+          }}
+        />
+
         <div className="bg-[#002B49] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden text-center max-w-4xl mx-auto">
           <h3 className="text-2xl sm:text-3xl font-black mb-3 text-white">
             {lang === "ar"

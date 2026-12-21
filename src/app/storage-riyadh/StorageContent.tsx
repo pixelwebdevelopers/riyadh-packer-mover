@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Phone, ShieldCheck, CheckCircle2, Warehouse, Lock, ThermometerSnowflake, Package, ArrowLeft, ArrowRight } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import { STORAGE_FAQS_AR, STORAGE_FAQS_EN } from "@/data/moneyPagesFaqs";
 
@@ -255,6 +256,22 @@ export const StorageContent: React.FC = () => {
         </section>
 
         {/* FAQs */}
+        <PackingVideosSection
+          variant="embedded"
+          badgeText={{
+            en: "Storage-Grade Packing",
+            ar: "تغليف مخصص للتخزين طويل الأمد",
+          }}
+          titleText={{
+            en: "Dust & Moisture-Sealed Wrapping Before Furniture Storage",
+            ar: "تغليف الأثاث المقاوم للغبار والرطوبة قبل دخوله مستودعات التخزين",
+          }}
+          subtitleText={{
+            en: "Before entering our climate-monitored Riyadh warehouses, every sofa, mattress, and cabinet is sealed in 5-layer stretch and bubble wrap.",
+            ar: "قبل حفظ ممتلكاتك في مستودعات تخزين الأثاث بالرياض، نغلف الكنب والمراتب والأخشاب بطبقات عازلة للرطوبة والغبار.",
+          }}
+        />
+
         <section className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-6">
           <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
             {isAr ? "الأسئلة الشائعة عن مستودعات تخزين الاثاث بالرياض" : "Riyadh Furniture Storage FAQs"}

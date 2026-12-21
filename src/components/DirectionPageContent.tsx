@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Phone, MapPin, Clock, ShieldCheck, ArrowRight, ArrowLeft, CheckCircle2, Truck, Wrench, Package } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import { DISTRICT_REGISTRY } from "@/data/districtRegistry";
 import type { DirectionPageConfig } from "@/data/directionsData";
@@ -232,6 +233,22 @@ export const DirectionPageContent: React.FC<{ config: DirectionPageConfig }> = (
         </section>
 
         {/* FAQs */}
+        <PackingVideosSection
+          variant="embedded"
+          badgeText={{
+            en: `${config.h1.en} Field Crew`,
+            ar: `توثيق ميداني: ${config.h1.ar}`,
+          }}
+          titleText={{
+            en: `Packing & Wrapping Standards for ${config.h1.en}`,
+            ar: `شاهد فريق ${config.h1.ar} أثناء تغليف وتجهيز الأثاث`,
+          }}
+          subtitleText={{
+            en: `Real clips showing how our dedicated sector teams wrap sofas, bedrooms, and household goods across ${config.h1.en}.`,
+            ar: `مقاطع حقيقية توضح دقة طاقمنا في تغليف وتجهيز عفش المنازل والفلل لخدمة ${config.h1.ar} بأعلى درجات الأمان.`,
+          }}
+        />
+
         <section className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-6">
           <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
             {isAr ? `الأسئلة الشائعة عن ${config.h1.ar}` : `${config.h1.en} FAQs`}

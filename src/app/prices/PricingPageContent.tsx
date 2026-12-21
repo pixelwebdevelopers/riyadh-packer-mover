@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import { PRICING_TABLE, ADDON_PRICING, PRICE_FACTORS } from "@/data/pricingData";
 
@@ -389,6 +390,21 @@ export const PricingPageContent: React.FC = () => {
       </section>
 
       {/* 4. What Factors Influence the Final Price? */}
+      <PackingVideosSection
+        badgeText={{
+          en: "Included Packing Value",
+          ar: "قيمة التغليف المشمولة بالسعر",
+        }}
+        titleText={{
+          en: "See the Packing & Wrapping Quality Included in Our Moving Rates",
+          ar: "شاهد جودة التغليف وحماية الأثاث المشمولة في باقات أسعارنا",
+        }}
+        subtitleText={{
+          en: "Transparent 2027 SAR pricing with real bubble wrap, stretch film, and protective handling — no hidden material fees.",
+          ar: "أسعار شفافة بالريال السعودي لعام 2027 تشمل تغليفاً حقيقياً بالفقاعات والاسترتش وحماية كاملة للأثاث دون رسوم خفية.",
+        }}
+      />
+
       <section className="py-12 px-4 sm:px-6 max-w-5xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
           <h2 className="text-xl sm:text-2xl font-black text-[#002B49]">

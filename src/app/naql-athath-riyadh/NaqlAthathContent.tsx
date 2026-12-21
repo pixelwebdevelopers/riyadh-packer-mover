@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Phone, ShieldCheck, CheckCircle2, Building2, Home, Wrench, Package, ArrowLeft, Award } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { ATHATH_FAQS } from "@/data/moneyPagesFaqs";
 
 export const NaqlAthathContent: React.FC = () => {
@@ -227,6 +228,22 @@ export const NaqlAthathContent: React.FC = () => {
         </section>
 
         {/* FAQs */}
+        <PackingVideosSection
+          variant="embedded"
+          badgeText={{
+            en: "Luxury & Home Furniture Care",
+            ar: "العناية بالأثاث والكنب والغرف",
+          }}
+          titleText={{
+            en: "Our Team Wrapping Sofas, Bedrooms & Home Furniture in Riyadh",
+            ar: "فريقنا أثناء تغليف الأثاث الفاخر والكنب وغرف النوم قبل النقل",
+          }}
+          subtitleText={{
+            en: "Real clips of our furniture-moving specialists protecting upholstery, wood panels, and glass surfaces against scratches.",
+            ar: "مقاطع حقيقية توضح عناية طاقم نقل الأثاث بتغليف المجالس والخشب والزجاج لمنع أي خدش أو احتكاك.",
+          }}
+        />
+
         <section className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-6">
           <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
             الأسئلة الشائعة حول نقل اثاث بالرياض

@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { PageHero } from "@/components/PageHero";
+import { PackingVideosSection } from "@/components/PackingVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export const ServicesPageContent: React.FC = () => {
@@ -367,6 +368,23 @@ export const ServicesPageContent: React.FC = () => {
         </div>
 
         {/* Why Choose Our Relocation Standards Banner */}
+        <PackingVideosSection
+          variant="embedded"
+          className="mb-16"
+          badgeText={{
+            en: "Real Field Execution",
+            ar: "توثيق عملي لخدماتنا",
+          }}
+          titleText={{
+            en: "See Our Moving & Packing Services in Action Across Riyadh",
+            ar: "شاهد فريقنا أثناء تنفيذ خدمات تغليف ونقل الأثاث بالرياض",
+          }}
+          subtitleText={{
+            en: "From villa sofas and IKEA wardrobes to fragile kitchenware, every moving package includes professional multi-layer wrapping.",
+            ar: "من تغليف الكنب وغرف النوم إلى تأمين الزجاج والأجهزة، كل باقة نقل لدينا تشمل تغليفاً احترافياً متكاملاً.",
+          }}
+        />
+
         <div className="bg-[#002B49] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
           <div className="max-w-3xl space-y-4 relative z-10">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold bg-[#F5A623] text-[#002B49]">
