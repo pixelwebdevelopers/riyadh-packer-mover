@@ -109,6 +109,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
               src="/images/logo.png"
               alt="Riyadh Packers Movers"
               fill
+              sizes="180px"
               className="object-contain object-left"
             />
           </Link>

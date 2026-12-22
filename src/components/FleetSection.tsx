@@ -57,6 +57,7 @@ export const FleetSection: React.FC = () => {
                     src={fleetImages[idx] || "/images/fleet-dyna-large.jpg"}
                     alt={v.name}
                     fill
+                    sizes="(max-width: 767px) 100vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#002B49]/80 via-transparent to-transparent" />

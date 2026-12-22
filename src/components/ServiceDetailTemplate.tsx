@@ -156,6 +156,7 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
                   alt={service.heroTitle[lang]}
                   fill
                   priority
+                  sizes="(max-width: 1023px) 100vw, 42vw"
                   className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#002B49]/80 via-transparent to-transparent" />

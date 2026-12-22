@@ -67,6 +67,7 @@ export const Services: React.FC = () => {
                   src={serviceImages[item.id] || "/images/service-residential.jpg"}
                   alt={item.title}
                   fill
+                  sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
                   className="object-cover group-hover:scale-108 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#002B49]/70 via-transparent to-transparent opacity-85" />
@@ -110,6 +111,11 @@ export const Services: React.FC = () => {
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={
+                      lang === "ar"
+                        ? `طلب ${item.title} عبر واتساب`
+                        : `Book ${item.title} on WhatsApp`
+                    }
                     className="inline-flex items-center gap-2 text-xs font-black text-[#25D366] hover:text-[#1EBE5D] transition-colors"
                   >
                     <WhatsAppIcon className="w-4 h-4 text-[#25D366]" />

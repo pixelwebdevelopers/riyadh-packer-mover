@@ -27,6 +27,7 @@ export const RiyadhDistricts: React.FC<RiyadhDistrictsProps> = ({
           src="/images/riyadh-skyline.jpg"
           alt="Riyadh Saudi Arabia City Skyline"
           fill
+          sizes="100vw"
           className="object-cover object-center opacity-10"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#002B49] via-[#002B49]/95 to-[#002B49]" />

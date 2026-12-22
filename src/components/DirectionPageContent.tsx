@@ -91,6 +91,7 @@ export const DirectionPageContent: React.FC<{ config: DirectionPageConfig }> = (
                   alt={config.h1[lang]}
                   fill
                   priority
+                  sizes="(max-width: 1023px) 100vw, 42vw"
                   className="object-cover"
                 />
               </div>

@@ -24,6 +24,7 @@ export const TrustSection: React.FC = () => {
                   src="/images/crew-team.jpg"
                   alt="Professional Moving Crew in Riyadh"
                   fill
+                  sizes="(max-width: 1023px) 100vw, 42vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#002B49]/85 via-transparent to-transparent" />
@@ -36,9 +37,9 @@ export const TrustSection: React.FC = () => {
                     <Award className="w-7 h-7 text-[#F5A623]" />
                   </div>
                   <div>
-                    <h4 className="font-black text-sm text-white">
+                    <p className="font-black text-sm text-white">
                       {lang === "ar" ? "خبرة تفوق 15 عاماً في الرياض" : "15+ Years Relocation Experience"}
-                    </h4>
+                    </p>
                     <p className="text-xs text-slate-300 mt-0.5">
                       {lang === "ar" ? "عمالة نظامية ومدربة على أعلى المستويات" : "Fully Certified & Trained Moving Specialists"}
                     </p>

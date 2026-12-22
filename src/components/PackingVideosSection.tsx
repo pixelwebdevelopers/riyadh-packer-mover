@@ -7,6 +7,7 @@ import { useLanguage } from "@/context/LanguageContext";
 interface PackingVideoItem {
   id: string;
   src: string;
+  poster: string;
   title: { en: string; ar: string };
   caption: { en: string; ar: string };
   badge: { en: string; ar: string };
@@ -15,7 +16,8 @@ interface PackingVideoItem {
 const PACKING_VIDEOS: PackingVideoItem[] = [
   {
     id: "packing-1",
-    src: "/videos/video-1.mp4#t=0.5",
+    src: "/videos/video-1.mp4",
+    poster: "/videos/poster-1.webp",
     title: {
       en: "Multi-Layer Furniture Wrapping",
       ar: "تغليف الأثاث بطبقات الحماية المتعددة",
@@ -28,7 +30,8 @@ const PACKING_VIDEOS: PackingVideoItem[] = [
   },
   {
     id: "packing-2",
-    src: "/videos/video-2.mp4#t=0.5",
+    src: "/videos/video-2.mp4",
+    poster: "/videos/poster-2.webp",
     title: {
       en: "Careful Household Item Packing",
       ar: "تغليف وحفظ مقتنيات المنزل باحترافية",
@@ -41,7 +44,8 @@ const PACKING_VIDEOS: PackingVideoItem[] = [
   },
   {
     id: "packing-3",
-    src: "/videos/video-3.mp4#t=0.5",
+    src: "/videos/video-3.mp4",
+    poster: "/videos/poster-3.webp",
     title: {
       en: "Ready-to-Move Box & Room Prep",
       ar: "تجهيز الكراتين والغرف ليوم النقل",
@@ -195,14 +199,17 @@ export const PackingVideosSection: React.FC<PackingVideosSectionProps> = ({
                     videoRefs.current[item.id] = el;
                   }}
                   src={item.src}
+                  poster={item.poster}
                   muted
                   playsInline
                   loop
-                  preload="metadata"
+                  preload="none"
                   onEnded={() => setPlayingId(null)}
                   className="w-full h-full object-cover"
                   aria-label={item.title[lang]}
-                />
+                >
+                  <track kind="captions" src="/videos/captions.vtt" srcLang="en" label="Captions" />
+                </video>
 
                 {/* Top Badge */}
                 <div className="absolute top-3 start-3 z-10 pointer-events-none">

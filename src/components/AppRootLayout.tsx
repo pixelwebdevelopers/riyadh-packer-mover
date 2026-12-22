@@ -1,8 +1,23 @@
 import React from "react";
+import { Cairo, Tajawal } from "next/font/google";
 import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { StructuredData } from "@/components/StructuredData";
 import { SiteShell } from "@/components/SiteShell";
+
+const cairo = Cairo({
+  subsets: ["arabic", "latin"],
+  weight: ["500", "600", "700", "800", "900"],
+  variable: "--font-cairo",
+  display: "swap",
+});
+
+const tajawal = Tajawal({
+  subsets: ["arabic", "latin"],
+  weight: ["400", "500", "700", "800"],
+  variable: "--font-tajawal",
+  display: "swap",
+});
 
 interface AppRootLayoutProps {
   lang: "en" | "ar";
@@ -12,7 +27,7 @@ interface AppRootLayoutProps {
 
 export function AppRootLayout({ lang, dir, children }: AppRootLayoutProps) {
   return (
-    <html lang={lang} dir={dir}>
+    <html lang={lang} dir={dir} className={`${cairo.variable} ${tajawal.variable}`}>
       <head>
         {/* Google tag (gtag.js) */}
         <script
@@ -26,12 +41,6 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-8CMRSQCJVP');`,
           }}
-        />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
         />
         <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt" />
         <link rel="alternate" type="text/plain" title="LLMs Full Knowledge Base" href="/llms-full.txt" />

@@ -20,6 +20,7 @@ export const Hero: React.FC = () => {
           alt="Movers and Packers in Riyadh - Loading Enclosed Moving Truck"
           fill
           priority
+          sizes="(min-width: 1024px) 100vw, 1px"
           className="object-cover object-[82%_center]"
         />
       </div>
@@ -179,6 +180,7 @@ export const Hero: React.FC = () => {
             alt="Movers in Riyadh Loading Moving Truck"
             fill
             priority
+            sizes="(max-width: 1023px) 100vw, 1px"
             className="object-cover object-[78%_center]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />

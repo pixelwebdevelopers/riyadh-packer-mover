@@ -197,10 +197,12 @@ export const ContactSection: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-slate-800 mb-1.5">
+                <label htmlFor="contact-service" className="block text-xs font-bold text-slate-800 mb-1.5">
                   {t.contact.form.service}
                 </label>
                 <select
+                  id="contact-service"
+                  aria-label={t.contact.form.service}
                   value={service}
                   onChange={(e) => setService(e.target.value)}
                   className="w-full px-4 py-3.5 rounded-xl border border-slate-200 focus:outline-none focus:border-[#F5A623] text-sm bg-slate-50"

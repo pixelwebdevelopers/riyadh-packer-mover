@@ -110,6 +110,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   alt="Riyadh Packers Movers"
                   fill
                   priority
+                  sizes="(max-width: 639px) 185px, 260px"
                   className="object-contain object-left"
                 />
               </div>

@@ -31,6 +31,7 @@ export const Footer: React.FC = () => {
                   src="/images/logo.png"
                   alt="Riyadh Packers Movers"
                   fill
+                  sizes="260px"
                   className="object-contain object-left"
                 />
               </div>
