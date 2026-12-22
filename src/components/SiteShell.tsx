@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { MobileDrawer } from "@/components/MobileDrawer";
 import { Footer } from "@/components/Footer";
 import { MobileBottomBar } from "@/components/MobileBottomBar";
+import { WebMcpTools } from "@/components/WebMcpTools";
 import { trackContactInteraction } from "@/lib/contactTracker";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
@@ -45,6 +46,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen flex flex-col bg-surface-page" id="top">
+      <WebMcpTools />
       {/* Site Header */}
       <Header onOpenMobileMenu={() => setMobileMenuOpen(true)} />
 
