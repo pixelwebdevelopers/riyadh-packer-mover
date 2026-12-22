@@ -222,15 +222,26 @@ export const HomeStructuredData: React.FC = () => {
   const homeGraph = {
     "@context": "https://schema.org",
     "@graph": [
-      // 3. Primary Service with Visible Customer Reviews & AggregateRating
+      // 3. Primary Moving Service Package (Product type required by Google Review Snippets <parent_node>)
       {
-        "@type": "Service",
-        "@id": `${SITE_CONFIG.baseUrl}/#primary-service`,
-        "name": "نقل عفش بالرياض - Riyadh Packers Movers",
-        "serviceType": "Residential & Commercial Furniture Moving",
-        "provider": { "@id": `${SITE_CONFIG.baseUrl}/#movingcompany` },
-        "areaServed": { "@type": "City", "name": "Riyadh" },
+        "@type": "Product",
+        "@id": `${SITE_CONFIG.baseUrl}/#moving-package`,
+        "name": "نقل عفش بالرياض — باقة النقل والتغليف المتكاملة",
+        "description": "خدمة نقل عفش وأثاث متكاملة في الرياض تشمل دينا مقفلة ومبطنة، نجارين فك وتركيب غرف النوم وايكيا، وتغليف فقاعي وكرتوني.",
         "image": `${SITE_CONFIG.baseUrl}/images/hero-movers.jpg`,
+        "brand": {
+          "@type": "Brand",
+          "name": "Riyadh Packers Movers"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "url": SITE_CONFIG.baseUrl,
+          "priceCurrency": "SAR",
+          "lowPrice": "300",
+          "highPrice": "2800",
+          "offerCount": "5",
+          "availability": "https://schema.org/InStock"
+        },
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
