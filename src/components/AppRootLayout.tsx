@@ -1,20 +1,30 @@
 import React from "react";
-import { Cairo, Tajawal } from "next/font/google";
+import localFont from "next/font/local";
 import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { StructuredData } from "@/components/StructuredData";
 import { SiteShell } from "@/components/SiteShell";
 
-const cairo = Cairo({
-  subsets: ["arabic", "latin"],
-  weight: ["500", "600", "700", "800", "900"],
+const cairo = localFont({
+  src: [
+    { path: "../fonts/cairo-variable-arabic.woff2", weight: "500 900", style: "normal" },
+    { path: "../fonts/cairo-variable-latin.woff2", weight: "500 900", style: "normal" },
+  ],
   variable: "--font-cairo",
   display: "swap",
 });
 
-const tajawal = Tajawal({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "700", "800"],
+const tajawal = localFont({
+  src: [
+    { path: "../fonts/tajawal-400-arabic.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/tajawal-400-latin.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/tajawal-500-arabic.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/tajawal-500-latin.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/tajawal-700-arabic.woff2", weight: "700", style: "normal" },
+    { path: "../fonts/tajawal-700-latin.woff2", weight: "700", style: "normal" },
+    { path: "../fonts/tajawal-800-arabic.woff2", weight: "800", style: "normal" },
+    { path: "../fonts/tajawal-800-latin.woff2", weight: "800", style: "normal" },
+  ],
   variable: "--font-tajawal",
   display: "swap",
 });
