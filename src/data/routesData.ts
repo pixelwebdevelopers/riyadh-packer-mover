@@ -830,4 +830,850 @@ export const ROUTES_DATA: Record<string, RouteDetail> = {
       },
     ],
   },
+  "riyadh-to-makkah": {
+    slug: "riyadh-to-makkah",
+    name: { en: "Riyadh to Makkah Movers", ar: "نقل عفش من الرياض إلى مكة المكرمة" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Makkah Al-Mukarramah", ar: "مكة المكرمة" },
+    distance: "870 km",
+    transitTime: "9 - 12 Hours (Direct Express / Next-Day Handover)",
+    priceRange: "1,350 - 2,700 SAR",
+    metaTitle: {
+      en: "Riyadh to Makkah Movers | Closed Dyna Furniture Relocation & Return Trips",
+      ar: "نقل عفش من الرياض الى مكة المكرمة | دينا مقفلة وتغليف وفك وتركيب بالضمان",
+    },
+    metaDescription: {
+      en: "Direct furniture moving from Riyadh to Makkah (Al Aziziyah, Al Shawqiyah, Al Awali, Bathaa Quraish) and Makkah to Riyadh. Closed Dyna trucks, carpentry & 5-layer packing. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى مكة المكرمة ومن مكة الى الرياض. شاحنات دينا مقفلة ومبطنة، نجارين فك وتركيب غرف نوم ومطابخ، تغليف حراري 5 طبقات وضمان سلامة. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Dedicated door-to-door highway relocation from Riyadh to Makkah via Highway 40 with enclosed thermal Dyna trucks, master carpenters, and discounted Makkah-to-Riyadh return runs.",
+      ar: "رحلات نقل عفش مباشرة من الرياض إلى مكة المكرمة عبر طريق الحجاز السريع (طريق 40) بسيارات دينا مقفلة ومعزولة حرارياً مع نجارين محترفين وخصم خاص على رحلات العودة من مكة إلى الرياض.",
+    },
+    overview: {
+      en: [
+        "Relocating household or hotel apartment furniture across the 870 km corridor from Riyadh to Makkah requires careful scheduling around Haram boundary access windows, steep residential streets, and desert highway heat.",
+        "We deploy enclosed 4.5m and 6m Dyna box trucks with full 5-layer bubble wrap, felt blankets, and ratchet tie-downs, delivering directly into Al Aziziyah, Al Shawqiyah, Al Awali, Al Naseem, Bathaa Quraish, Al Kakiyah, and Al Sharaie.",
+        "We also run scheduled return trips from Makkah back to Riyadh (نقل عفش من مكة إلى الرياض) with up to 25% backhaul savings for families, employees, and furnished residences.",
+      ],
+      ar: [
+        "يتطلب نقل العفش من الرياض إلى مكة المكرمة لمسافة 870 كم تخطيطاً دقيقاً يراعي حرارة طريق الحجاز السريع، وطبيعة الشوارع والمرتفعات في أحياء مكة المكرمة، وأوقات السماح المروري بالقرب من المنطقة المركزية.",
+        "نخصص سيارات دينا مقفلة ومبطنة 4.5م و6م مع تغليف خماسي الطبقات بالفقاعات والاسترتش واللباد، لنقل الشقق والفلل والشقق الفندقية مباشرة إلى أحياء العزيزية، الشوقية، العوالي، النسيم، بطحاء قريش، الكعكية، والشرائع.",
+        "كما نوفر رحلات عودة يومية ومجدولة: نقل عفش من مكة إلى الرياض بخصم يصل إلى 25% مع فك وتركيب غرف النوم والمطابخ والمكيفات في الرياض.",
+      ],
+    },
+    fleetUsed: {
+      en: "Insulated 4.5m & 6m Closed Dyna Box Trucks with non-slip ramps & ratchet cargo straps",
+      ar: "دينات مقفلة 4.5م و6م جامبو معزولة حرارياً ومجهزة بأحزمة تثبيت داخلية وألواح حماية",
+    },
+    reverseRoute: {
+      name: { en: "Makkah to Riyadh Moving", ar: "نقل عفش من مكة المكرمة إلى الرياض" },
+      headline: { en: "Daily Backhaul Fleet from Makkah to Riyadh", ar: "رحلات عودة منتظمة من مكة المكرمة إلى الرياض" },
+      description: {
+        en: "Moving from Makkah back to Riyadh? Book our returning closed Dyna trucks to save up to 25% while getting full dismantling, 5-layer packing, and same-day room setup in Riyadh.",
+        ar: "تنتقل من مكة المكرمة إلى الرياض؟ استفد من شاحناتنا العائدة يومياً واحصل على خصم يصل إلى 25% مع نفس طاقم الفك والتركيب والتغليف الشامل.",
+      },
+      departureSchedule: { en: "Daily Departures (Morning & Overnight Express)", ar: "رحلات يومية (انطلاق صباحي وليلي سريع)" },
+      discountNotice: { en: "Up to 25% backhaul discount on pre-booked return moves", ar: "خصم حتى 25% على رحلات العودة المحجوزة مسبقاً" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 40 (Riyadh – Taif – Al Sail Al Kabir – Makkah Expressway)", ar: "طريق 40 السريع (الرياض – ظلم – السيل الكبير – مكة المكرمة)" },
+      checkpoints: { en: "Al-Qiddiya, Halban, Zalim, Al Sail Al Kabir Control, Makkah Eastern Gate", ar: "نقطة القدية، حلبان، ظلم، مركز السيل الكبير، وبوابة مكة الشرقية" },
+      climateProtection: {
+        en: "Heavy thermal roof insulation and dust-tight door seals protect wood, leather, and electronics across Najd and Makkah valleys.",
+        ar: "عزل حراري مزدوج للسقف وأبواب محكمة ضد الغبار والحرارة لحماية الأخشاب والكنب والأجهزة طوال الطريق.",
+      },
+      weighStationCompliance: {
+        en: "100% compliant with Transport General Authority (TGA) weigh stations and Bayan electronic manifests.",
+        ar: "التزام تام بموازين الهيئة العامة للنقل وإصدار وثيقة النقل الإلكترونية عبر منصة بيان.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Dedicated Closed Dyna Trucks", ar: "دينا مقفلة مخصصة لأثاثك فقط" },
+        desc: {
+          en: "Private truck exclusively for your household with zero cargo mixing and full door-to-door seal.",
+          ar: "شاحنة خاصة ومقفلة بالكامل لمنقولاتك دون خلط مع شحنات أخرى مع توصيل مباشر من الباب للباب.",
+        },
+      },
+      {
+        title: { en: "Master Carpentry & Kitchen Setup", ar: "فك بالرياض وإعادة تركيب بمكة" },
+        desc: {
+          en: "Trained joiners dismantle IKEA, Italian bedrooms, and kitchens in Riyadh and re-level everything in Makkah.",
+          ar: "نجارون محترفون لفك غرف النوم والمطابخ والستائر بالرياض وإعادة تركيبها وضبطها في مكة المكرمة.",
+        },
+      },
+      {
+        title: { en: "All Makkah Districts Covered", ar: "تغطية شاملة لأحياء مكة المكرمة" },
+        desc: {
+          en: "Smooth delivery across Al Aziziyah, Al Awali, Al Shawqiyah, Al Sharaie, Al Naseem, and Al Kakiyah.",
+          ar: "وصول مباشر إلى العزيزية، العوالي، الشوقية، الشرائع، النسيم، بطحاء قريش، والكعكية.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "WhatsApp Video Quote", ar: "تسعيرة فورية عبر واتساب" },
+        desc: { en: "Send a quick video of your Riyadh home for a fixed SAR quote.", ar: "أرسل مقطعاً سريعاً للأثاث عبر واتساب للحصول على سعر ثابت." },
+      },
+      {
+        step: "02",
+        title: { en: "5-Layer Packing & Dismantling", ar: "الفك والتغليف بـ 5 طبقات" },
+        desc: { en: "Carpenters dismantle beds/wardrobes; packers apply bubble wrap & stretch.", ar: "فك الغرف والمكيفات وتغليف القطع بالفقاعات والاسترتش والكراتين." },
+      },
+      {
+        step: "03",
+        title: { en: "Express Highway 40 Transit", ar: "النقل المباشر عبر طريق 40" },
+        desc: { en: "Secured ratchet-strapped transit directly to Makkah via Al Sail.", ar: "شحن مباشر ومؤمن بالأحزمة عبر طريق السيل الكبير إلى مكة." },
+      },
+      {
+        step: "04",
+        title: { en: "Makkah Unloading & Assembly", ar: "التفريغ والتركيب في مكة" },
+        desc: { en: "Room-by-room placement and complete furniture reassembly.", ar: "توزيع الكراتين بالغرف وإعادة تركيب الأثاث والمكيفات بالكامل." },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Makkah cost?", ar: "كم سعر نقل العفش من الرياض إلى مكة المكرمة؟" },
+        a: {
+          en: "Rates start around 1,350–1,750 SAR for a 2-bedroom apartment and 1,900–2,700 SAR for large 3–4 bedroom flats or villas including packing and carpentry.",
+          ar: "تبدأ الأسعار من 1,350 إلى 1,750 ريال لشقة غرفتين، ومن 1,900 إلى 2,700 ريال للشقق الكبيرة والفلل شاملة التغليف والفك والتركيب.",
+        },
+      },
+      {
+        q: { en: "How long does furniture transit from Riyadh to Makkah take?", ar: "كم تستغرق مدة نقل العفش من الرياض إلى مكة؟" },
+        a: {
+          en: "Highway transit takes 9–12 hours, with overnight runs arriving in Makkah the very next morning for same-day unloading and assembly.",
+          ar: "تستغرق الرحلة 9 إلى 12 ساعة، وغالباً تنطلق الشاحنة ليلاً لتصل مكة صباح اليوم التالي للتركيب الفوري.",
+        },
+      },
+      {
+        q: { en: "Are return trips from Makkah to Riyadh available?", ar: "هل تتوفر رحلات نقل عفش من مكة إلى الرياض؟" },
+        a: {
+          en: "Yes, we run daily return trucks from Makkah to Riyadh at up to 25% discounted backhaul rates.",
+          ar: "نعم، تتوفر رحلات عودة يومية من مكة المكرمة إلى الرياض بخصومات تصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "Do you handle dismantling and Split AC transfer for Riyadh to Makkah moves?", ar: "هل تشمل خدمة شحن عفش من الرياض الى مكة فك وتركيب الغرف والمكيفات؟" },
+        a: {
+          en: "Yes, our carpenters dismantle bedrooms and kitchens in Riyadh and reassemble them in Makkah, and our HVAC technicians lock Freon in Split ACs safely.",
+          ar: "نعم، يتولى النجارون فك غرف النوم والمطابخ بالرياض وتركيبها في مكة، مع فك وتركيب مكيفات السبليت وحبس الفريون.",
+        },
+      },
+      {
+        q: { en: "Can your Dyna trucks enter narrow streets near Al Aziziyah and Al Haram?", ar: "هل تصل دينا نقل العفش إلى الأحياء القريبة من الحرم والعزيزية؟" },
+        a: {
+          en: "Yes, we deploy compact 4.5m closed Dynas and schedule deliveries outside restricted prayer/peak hours for smooth unloading in Al Aziziyah, Al Shawqiyah, and Al Awali.",
+          ar: "نعم، نخصص دينات 4.5م مقفلة ونجدول الدخول خارج أوقات المنع والزحام للوصول السلس إلى العزيزية والشوقية والعوالي.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-madinah": {
+    slug: "riyadh-to-madinah",
+    name: { en: "Riyadh to Madinah Movers", ar: "نقل عفش من الرياض إلى المدينة المنورة" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Madinah Al-Munawwarah", ar: "المدينة المنورة" },
+    distance: "850 km",
+    transitTime: "9 - 11 Hours (Express Highway 65/60)",
+    priceRange: "1,300 - 2,600 SAR",
+    metaTitle: {
+      en: "Riyadh to Madinah Movers | Safe Door-to-Door Relocation & Backhaul",
+      ar: "نقل عفش من الرياض الى المدينة المنورة | دينا مقفلة فك وتركيب وتغليف شامل",
+    },
+    metaDescription: {
+      en: "Reliable furniture moving from Riyadh to Madinah (Quba, Al Aziziyah, Sultana, Al Khalidiyah, Al Aqiq) & Madinah to Riyadh. Closed Dyna trucks & carpentry. Call 0530328860.",
+      ar: "أفضل شركة نقل عفش من الرياض الى المدينة المنورة ومن المدينة الى الرياض. شاحنات دينا مقفلة، نجارين فك وتركيب، وتغليف فقاعي 5 طبقات مع ضمان سلامة الأثاث. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Fast, insured furniture transport from Riyadh to Madinah via the Qassim–Madinah Expressway (Highways 65 & 60) with dedicated closed Dynas and daily return runs.",
+      ar: "نقل عفش سريع ومؤمن من الرياض إلى المدينة المنورة عبر طريق القصيم – المدينة السريع بشاحنات دينا مقفلة ومجهزة للسفر مع رحلات عودة يومية بأسعار مخفضة.",
+    },
+    overview: {
+      en: [
+        "Covering 850 km along the smooth Qassim–Madinah Expressway, our Riyadh to Madinah moving service delivers apartments, family villas, and corporate offices safely in 9 to 11 hours.",
+        "Our crew dismantles bedrooms and kitchens in Riyadh, applies 5-layer thermal bubble wrap and double-wall cartons, and reassembles everything in Madinah districts including Quba, Al Aziziyah, Sultana, Al Khalidiyah, Al Aqiq, and Shoran.",
+        "Returning from Madinah to Riyadh (نقل عفش من المدينة المنورة إلى الرياض)? Take advantage of our scheduled backhaul trucks for up to 25% savings.",
+      ],
+      ar: [
+        "نغطي مسافة 850 كم من الرياض إلى المدينة المنورة عبر طريق القصيم – المدينة السريع (طريق 65 و60) خلال 9 إلى 11 ساعة بشاحنات دينا مقفلة ومبطنة بالكامل.",
+        "يتولى فريقنا فك غرف النوم والمطابخ والمكيفات في الرياض وتغليفها بـ 5 طبقات حماية، ثم إعادة تركيبها بالكامل في كافة أحياء المدينة المنورة مثل قباء، العزيزية، سلطانة، الخالدية، العقيق، شوران، والدفاع.",
+        "كما نوفر خدمة نقل عفش من المدينة المنورة إلى الرياض عبر أسطول العودة اليومي بخصومات تصل إلى 25%.",
+      ],
+    },
+    fleetUsed: {
+      en: "6m Jumbo & 4.5m Closed Dyna Trucks with thermal insulation and shock-absorbing pads",
+      ar: "شاحنات دينا جامبو 6م و4.5م مقفلة معزولة حرارياً ومزودة ببطانات صدمات وأحزمة تثبيت",
+    },
+    reverseRoute: {
+      name: { en: "Madinah to Riyadh Moving", ar: "نقل عفش من المدينة المنورة إلى الرياض" },
+      headline: { en: "Daily Express Return Trips from Madinah to Riyadh", ar: "رحلات عودة يومية من المدينة المنورة إلى الرياض" },
+      description: {
+        en: "Relocating from Madinah to Riyadh? Reserve our returning enclosed Dyna fleet for fixed-price door-to-door service with up to 25% backhaul discount.",
+        ar: "تنتقل من المدينة المنورة إلى الرياض؟ احجز شاحنات العودة اليومية لدينا واستفد من خصم حتى 25% مع فك وتركيب وتغليف كامل.",
+      },
+      departureSchedule: { en: "Daily Express Departures (Morning & Evening)", ar: "رحلات يومية منتظمة (صباحية ومسائية)" },
+      discountNotice: { en: "Up to 25% backhaul discount on pre-booked return moves", ar: "خصم حتى 25% على رحلات العودة المحجوزة مسبقاً" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highways 65 & 60 (Riyadh – Qassim – Al Henakiyah – Madinah Expressway)", ar: "طريق 65 و60 السريع (الرياض – القصيم – الحناكية – المدينة المنورة)" },
+      checkpoints: { en: "Al Majma'ah, Buraidah Ring, Al Henakiyah Control, Madinah Eastern Gate", ar: "مركز المجمعة، دائرى بريدة، نقطة الحناكية، وبوابة المدينة المنورة الشرقية" },
+      climateProtection: {
+        en: "UV and heat-resistant stretch wrap plus felt blankets shield wood finishes across the central desert highway.",
+        ar: "تغليف حراري مقاوم للشمس والغبار ولباد عازل يحمي الأخشاب والأقمشة عبر الطريق الصحراوي.",
+      },
+      weighStationCompliance: {
+        en: "Compliant with TGA highway weight scales and Bayan electronic transport manifests.",
+        ar: "التزام كامل بموازين وزارة النقل وإصدار وثيقة بيان الإلكترونية.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Direct Qassim–Madinah Route", ar: "مسار سريع مباشر عبر القصيم" },
+        desc: {
+          en: "Smooth dual-carriageway highway route minimizing vibration and delivering next-morning in Madinah.",
+          ar: "مسار مزدوج وسريع يقلل الاهتزازات ويضمن وصول الأثاث صباح اليوم التالي إلى المدينة المنورة.",
+        },
+      },
+      {
+        title: { en: "Complete Carpentry & AC Care", ar: "نجارون وفنيو تكييف مرافقون" },
+        desc: {
+          en: "Full bedroom, IKEA, kitchen, and Split AC dismantling in Riyadh with reassembly in Madinah.",
+          ar: "فك وتركيب غرف النوم والمطابخ وايكيا ومكيفات السبليت مع فحص التبريد في المدينة.",
+        },
+      },
+      {
+        title: { en: "5-Layer Fragile Protection", ar: "تغليف خماسي للزجاج والأجهزة" },
+        desc: {
+          en: "Double-wall cartons, bubble wrap, and foam corner guards for TVs, mirrors, and kitchenware.",
+          ar: "كراتين مزدوجة الجدار ورولات فقاعات وحماية للزوايا للشاشات والمرايا والأواني.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Instant Quote & Booking", ar: "معاينة وحجز فوري" },
+        desc: { en: "Share room count or video on WhatsApp for a fixed SAR quote.", ar: "أرسل تفاصيل الغرف عبر واتساب لتثبيت السعر وموعد التحميل." },
+      },
+      {
+        step: "02",
+        title: { en: "Dismantling & Wrapping", ar: "الفك والتغليف المتكامل" },
+        desc: { en: "Trained carpenters and packers prepare all furniture in Riyadh.", ar: "فك الأثاث وتغليفه بـ 5 طبقات قبل الرص داخل الدينا." },
+      },
+      {
+        step: "03",
+        title: { en: "Highway 60 Transit", ar: "الشحن السريع للمدينة" },
+        desc: { en: "Non-stop enclosed transport via Qassim–Madinah Expressway.", ar: "نقل مباشر ومؤمن عبر طريق القصيم – المدينة السريع." },
+      },
+      {
+        step: "04",
+        title: { en: "Setup in Madinah", ar: "التركيب والترتيب بالمدينة" },
+        desc: { en: "Unloading, bedroom leveling, and room placement at destination.", ar: "تفريغ وتركيب كافة الغرف والأثاث في منزلك بالمدينة المنورة." },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "What is the price for moving furniture from Riyadh to Madinah?", ar: "كم تكلفة نقل العفش من الرياض إلى المدينة المنورة؟" },
+        a: {
+          en: "Prices start at 1,300–1,700 SAR for 2-bedroom apartments and 1,850–2,600 SAR for 3–4 bedroom homes or villas including packing and assembly.",
+          ar: "تبدأ الأسعار من 1,300 إلى 1,700 ريال لشقة غرفتين، ومن 1,850 إلى 2,600 ريال للشقق الكبيرة والفلل شاملة التغليف والفك والتركيب.",
+        },
+      },
+      {
+        q: { en: "Can I ship a partial load or single room to Madinah?", ar: "هل يمكن نقل غرفة واحدة أو شحنة جزئية من الرياض للمدينة؟" },
+        a: {
+          en: "Yes, we offer both dedicated private Dyna trucks and budget consolidated trips along our daily Riyadh–Madinah schedule.",
+          ar: "نعم، نوفر شاحنات خاصة مستقلة أو نقلاً مشتركاً اقتصادياً ضمن رحلاتنا اليومية للمدينة المنورة.",
+        },
+      },
+      {
+        q: { en: "Do you cover all Madinah neighborhoods?", ar: "هل تغطون جميع أحياء المدينة المنورة؟" },
+        a: {
+          en: "Yes, including Quba, Sultana, Al Aziziyah, Al Khalidiyah, Al Aqiq, Shoran, and King Fahd District.",
+          ar: "نعم، نغطي قباء، سلطانة، العزيزية، الخالدية، العقيق، شوران، وحي الملك فهد وكافة الضواحي.",
+        },
+      },
+      {
+        q: { en: "How long does furniture transit from Riyadh to Madinah take?", ar: "كم تستغرق مدة نقل عفش من الرياض الى المدينة المنورة؟" },
+        a: {
+          en: "Highway transit along the Qassim–Madinah Expressway takes 9 to 11 hours, arriving the next morning for unloading and room assembly.",
+          ar: "تستغرق الرحلة عبر طريق القصيم – المدينة السريع 9 إلى 11 ساعة مع التسليم والتركيب في اليوم التالي.",
+        },
+      },
+      {
+        q: { en: "Are return trips from Madinah to Riyadh discounted?", ar: "هل تتوفر دينا نقل عفش من المدينة المنورة إلى الرياض بخصم؟" },
+        a: {
+          en: "Yes, our daily return trucks from Madinah to Riyadh offer up to 25% backhaul savings with full packing and carpentry.",
+          ar: "نعم، تتوفر رحلات عودة يومية من المدينة إلى الرياض بخصومات تصل إلى 25% شاملة التغليف والتركيب.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-taif": {
+    slug: "riyadh-to-taif",
+    name: { en: "Riyadh to Taif Movers", ar: "نقل عفش من الرياض إلى الطائف" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Taif & Al Hada", ar: "الطائف والهدا والحوية" },
+    distance: "790 km",
+    transitTime: "8 - 10 Hours (Direct Highway 40)",
+    priceRange: "1,250 - 2,500 SAR",
+    metaTitle: {
+      en: "Riyadh to Taif Movers | Mountain-Safe Closed Dyna & Carpentry",
+      ar: "نقل عفش من الرياض الى الطائف | دينا مقفلة فك وتركيب وتغليف مع الضمان",
+    },
+    metaDescription: {
+      en: "Professional furniture moving from Riyadh to Taif (Al Hada, Al Shafa, Al Hawiyah, Shehar) and Taif to Riyadh. Closed Dyna trucks & master carpenters. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى الطائف والحوية والهدا والشفا ومن الطائف الى الرياض. شاحنات دينا مقفلة مجهزة للطرق الجبلية، فك وتركيب وتغليف شامل. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Safe intercity furniture transport from Riyadh to Taif, Al Hawiyah, Al Hada, and Al Shafa via Highway 40 with heavy cargo lashing for mountain gradients and daily return trips.",
+      ar: "نقل عفش آمن ومباشر من الرياض إلى الطائف والحوية والهدا والشفا عبر طريق 40 السريع مع تثبيت مضاعف للأثاث على الطرق الجبلية ورحلات عودة يومية.",
+    },
+    overview: {
+      en: [
+        "Moving from Riyadh to Taif covers 790 km across the Najd plateau into the Sarawat highlands (Al Hada, Al Shafa, Al Hawiyah, Shehar, and Al Faisaliyah).",
+        "Because Taif includes sloped terrain and cooler mountain weather, our closed Dyna trucks use extra-tight ratchet strapping, anti-slip floor matting, and moisture-resistant shrink wrap.",
+        "We also operate frequent Taif-to-Riyadh return trucks (نقل عفش من الطائف إلى الرياض) at up to 25% discounted rates.",
+      ],
+      ar: [
+        "يمتد مسار نقل العفش من الرياض إلى الطائف لمسافة 790 كم عبر طريق الرياض – الطائف السريع وصولاً إلى أحياء الطائف المرتفعة مثل شهار، الحوية، الهدا، الشفا، الفيصلية، وحي السداد.",
+        "نحرص في رحلات الطائف على التثبيت المضاعف داخل صندوق الدينا المقفلة باستخدام أحزمة الشد والبطانات المانعة للانزلاق لتفادي أي حركة للأثاث في المنحدرات الجبلية.",
+        "كما نوفر رحلات عودة منتظمة: نقل عفش من الطائف إلى الرياض بأسعار مخفضة تصل إلى 25% مع فك وتركيب وتغليف كامل.",
+      ],
+    },
+    fleetUsed: {
+      en: "Heavy-Torque 4.5m & 6m Closed Dyna Trucks with mountain-grade cargo lashing",
+      ar: "شاحنات دينا مقفلة 4.5م و6م مجهزة للطرق السريعة والمرتفعات مع أحزمة تثبيت ثقيلة",
+    },
+    reverseRoute: {
+      name: { en: "Taif to Riyadh Moving", ar: "نقل عفش من الطائف إلى الرياض" },
+      headline: { en: "Scheduled Return Trips from Taif to Riyadh", ar: "رحلات عودة منتظمة من الطائف والحوية إلى الرياض" },
+      description: {
+        en: "Relocating from Taif or Al Hawiyah to Riyadh? Book our returning closed Dyna trucks for a discounted rate with full carpentry and 5-layer packing.",
+        ar: "تنتقل من الطائف أو الحوية إلى الرياض؟ احجز شاحنات العودة لدينا واستفد من خصم يصل إلى 25% مع نفس طاقم النجارة والتغليف.",
+      },
+      departureSchedule: { en: "Daily Departures (Morning & Evening)", ar: "رحلات يومية (صباحاً ومساءً)" },
+      discountNotice: { en: "Up to 25% backhaul discount on pre-booked return moves", ar: "خصم حتى 25% على رحلات العودة المحجوزة مسبقاً" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 40 (Riyadh – Al Qiddiya – Zalim – Taif Expressway)", ar: "طريق 40 السريع (طريق الرياض – ظلم – الطائف السريع)" },
+      checkpoints: { en: "Al Qiddiya, Halban, Zalim, Al Sail / Taif Ring Road", ar: "نقطة القدية، حلبان، ظلم، ومركز مدخل الطائف / السيل" },
+      climateProtection: {
+        en: "Thermal bubble wrap for desert heat transitioning to waterproof stretch film for Taif highland rain and fog.",
+        ar: "تغليف حراري ضد حرارة الصحراء مع طبقة استرتش عازلة للرطوبة والأمطار في مرتفعات الطائف.",
+      },
+      weighStationCompliance: {
+        en: "Compliant with TGA axle weight scales and Bayan electronic transport manifests.",
+        ar: "التزام كامل بموازين هيئة النقل وإصدار وثيقة النقل الإلكترونية عبر بيان.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Slope-Safe Cargo Strapping", ar: "تثبيت مضاعف للمرتفعات" },
+        desc: {
+          en: "Every wardrobe, fridge, and sofa is locked to side anchor rails to stay stationary on mountain climbs.",
+          ar: "تثبيت كافة القطع والأجهزة بأحزمة ربط جانبية لضمان ثباتها التام في منحدرات ومنعطفات الطائف.",
+        },
+      },
+      {
+        title: { en: "Full Dismantling & Reassembly", ar: "فك وتركيب شامل للغرف والمطابخ" },
+        desc: {
+          en: "Master carpenters dismantle IKEA and classic bedrooms in Riyadh and reassemble in Taif.",
+          ar: "نجارون محترفون لفك وتركيب غرف النوم وايكيا والمطابخ والستائر في الرياض والطائف.",
+        },
+      },
+      {
+        title: { en: "Taif, Al Hawiyah & Al Hada", ar: "تغطية الطائف والحوية والهدا والشفا" },
+        desc: {
+          en: "Covers central Taif neighborhoods plus summer villas in Al Hada and Al Shafa.",
+          ar: "توصيل مباشر إلى جميع أحياء الطائف، الحوية، وفلل واستراحات الهدا والشفا.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Fixed Quote via WhatsApp", ar: "تسعيرة ثابتة عبر واتساب" },
+        desc: { en: "Send furniture photos/video and Taif district for a clear price.", ar: "أرسل صور الأثاث واسم الحي في الطائف لتحديد السعر الثابت." },
+      },
+      {
+        step: "02",
+        title: { en: "Wrapping & Loading in Riyadh", ar: "التغليف والتحميل بالرياض" },
+        desc: { en: "5-layer bubble & blanket wrapping with labeled hardware bags.", ar: "تغليف خماسي الطبقات وترقيم المسامير والكراتين." },
+      },
+      {
+        step: "03",
+        title: { en: "Direct Highway 40 Drive", ar: "الرحلة المباشرة عبر طريق 40" },
+        desc: { en: "8–10 hour direct enclosed transit straight to Taif.", ar: "نقل مباشر ومغلق خلال 8 إلى 10 ساعات إلى الطائف." },
+      },
+      {
+        step: "04",
+        title: { en: "Taif Setup & Handover", ar: "التركيب والتسليم في الطائف" },
+        desc: { en: "Reassembly of beds, wardrobes, and appliances in your Taif home.", ar: "تركيب الغرف والمكيفات وترتيب الأثاث بالكامل." },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Taif cost?", ar: "كم سعر نقل العفش من الرياض إلى الطائف؟" },
+        a: {
+          en: "Prices start from 1,250–1,650 SAR for 2-bedroom apartments and 1,800–2,500 SAR for larger flats and villas.",
+          ar: "تبدأ الأسعار من 1,250 إلى 1,650 ريال لشقة غرفتين، ومن 1,800 إلى 2,500 ريال للشقق الكبيرة والفلل.",
+        },
+      },
+      {
+        q: { en: "Do you deliver to Al Hada and Al Shafa villas?", ar: "هل توصلون العفش إلى الهدا والشفا والحوية؟" },
+        a: {
+          en: "Yes, we deliver directly to all Taif districts including Al Hawiyah, Al Hada, Al Shafa, and Shehar.",
+          ar: "نعم، نغطي الطائف المدينة بالإضافة إلى الحوية والهدا والشفا وشهار.",
+        },
+      },
+      {
+        q: { en: "Are return trips from Taif to Riyadh available?", ar: "هل تتوفر رحلات نقل عفش من الطائف إلى الرياض؟" },
+        a: {
+          en: "Yes, our trucks run Taif-to-Riyadh return trips regularly with up to 25% backhaul discount.",
+          ar: "نعم، تتوفر رحلات عودة منتظمة من الطائف إلى الرياض بخصومات تصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "How is furniture protected on Taif mountain roads?", ar: "كيف تحمون العفش أثناء الصعود في طرق الطائف والهدا؟" },
+        a: {
+          en: "Every wardrobe, sofa, and appliance is locked with heavy ratchet straps to side cargo rails inside our felt-lined Dyna box trucks.",
+          ar: "نثبت كافة القطع والأجهزة بأحزمة شد ثقيلة على قضبان جانبية داخل الدينا المبطنة لمنع أي حركة بالمنعطفات.",
+        },
+      },
+      {
+        q: { en: "Is bedroom and kitchen reassembly in Taif included?", ar: "هل يشمل السعر فك وتركيب غرف النوم والمطابخ في الطائف؟" },
+        a: {
+          en: "Yes, our carpentry team dismantles IKEA and classic suites in Riyadh and reassembles them cleanly at your Taif residence.",
+          ar: "نعم، يقوم النجارون بفك غرف النوم والمطابخ بالرياض وإعادة تركيبها بالكامل في منزلك بالطائف.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-tabuk": {
+    slug: "riyadh-to-tabuk",
+    name: { en: "Riyadh to Tabuk Movers", ar: "نقل عفش من الرياض إلى تبوك" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Tabuk & Northern Region", ar: "تبوك والمنطقة الشمالية" },
+    distance: "1,300 km",
+    transitTime: "14 - 18 Hours (Express Long-Haul)",
+    priceRange: "1,800 - 3,400 SAR",
+    metaTitle: {
+      en: "Riyadh to Tabuk Movers | Long-Haul Closed Dyna & NEOM Corridor",
+      ar: "نقل عفش من الرياض الى تبوك | دينا مقفلة فك وتركيب وتغليف للمسافات الطويلة",
+    },
+    metaDescription: {
+      en: "Long-distance furniture moving from Riyadh to Tabuk (Al Murooj, Al Worood, Al Masif, NEOM corridor) & Tabuk to Riyadh. Closed Jumbo Dyna, 5-layer packing. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى تبوك ومن تبوك الى الرياض. شاحنات دينا جامبو مقفلة ومبطنة لقطع مسافة 1300 كم بأمان، مع نجارين وتغليف 5 طبقات وضمان شامل. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Long-haul enclosed furniture relocation across the 1,300 km Riyadh–Qassim–Hail–Tabuk corridor with double-insulated Jumbo Dynas and scheduled Tabuk-to-Riyadh backhauls.",
+      ar: "شحن ونقل عفش احترافي لمسافة 1,300 كم من الرياض إلى تبوك عبر محور القصيم – حائل – تبوك بشاحنات جامبو مقفلة ومعزولة مع رحلات عودة مجدولة من تبوك إلى الرياض.",
+    },
+    overview: {
+      en: [
+        "At 1,300 km, moving from Riyadh to Tabuk (and surrounding NEOM/Duba hubs) is one of the longest domestic routes in Saudi Arabia, demanding industrial-grade 5-layer wrapping and seasoned long-haul drivers.",
+        "Our closed 6m Jumbo Dyna trucks protect household furniture, military/corporate transfers, and villa contents all the way into Al Murooj, Al Worood, Al Masif, Al Rajhi, and Al Qadisiyah in Tabuk.",
+        "Moving from Tabuk back to Riyadh (نقل عفش من تبوك إلى الرياض)? Book our weekly return fleet for significant backhaul savings.",
+      ],
+      ar: [
+        "يمثل نقل العفش من الرياض إلى تبوك (1,300 كم) أحد أطول المسارات داخل المملكة، لذا نعتمد فيه على شاحنات دينا جامبو 6م مقفلة ومبطنة بالكامل مع تغليف خماسي الطبقات لحماية الأثاث طوال الرحلة.",
+        "نخدم العائلات والموظفين والمنقولين في تبوك بكافة أحيائها مثل المروج، الورود، المصيف، الراجحي، القادسية، والسليمانية، مع إمكانية التوصيل لمحور ضباء ونيوم.",
+        "كما نوفر رحلات عودة أسبوعية: نقل عفش من تبوك إلى الرياض بخصومات تصل إلى 25% على الشاحنات الراجعة.",
+      ],
+    },
+    fleetUsed: {
+      en: "6m Jumbo Closed Box Dynas with dual-driver rotation and full thermal/dust sealing",
+      ar: "دينات جامبو 6 متر مقفلة ومعزولة بالكامل مع سائقين محترفين لخطوط السفر الطويلة",
+    },
+    reverseRoute: {
+      name: { en: "Tabuk to Riyadh Moving", ar: "نقل عفش من تبوك إلى الرياض" },
+      headline: { en: "Scheduled Return Trips from Tabuk to Riyadh", ar: "رحلات عودة منتظمة من تبوك إلى الرياض" },
+      description: {
+        en: "Transferring from Tabuk to Riyadh? Our returning Jumbo Dynas provide the same white-glove packing and carpentry at discounted return-trip rates.",
+        ar: "تنتقل من تبوك إلى الرياض؟ استفد من رحلات العودة المنتظمة لشاحناتنا واحصل على خصم يصل إلى 25% مع فك وتركيب كامل.",
+      },
+      departureSchedule: { en: "Scheduled Weekly & Bi-Weekly Return Runs", ar: "رحلات أسبوعية منتظمة (ذهاباً وإياباً)" },
+      discountNotice: { en: "Up to 25% backhaul discount on pre-booked return slots", ar: "خصم حتى 25% على رحلات العودة المحجوزة مسبقاً" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highways 65 & 15 (Riyadh – Qassim – Hail – Al-Ula/Tayma – Tabuk)", ar: "طريق 65 و15 السريع (الرياض – القصيم – حائل – تيماء – تبوك)" },
+      checkpoints: { en: "Al Majma'ah, Qassim Ring, Hail Control, Tayma, Tabuk Southern Gate", ar: "نقطة المجمعة، دائري القصيم، مركز حائل، تيماء، وبوابة تبوك الجنوبية" },
+      climateProtection: {
+        en: "5-layer thermal bubble wrap and felt blankets shield against extreme desert day/night temperature swings.",
+        ar: "تغليف خماسي الطبقات وبطانات لباد تحمي الأثاث من تقلبات الحرارة والبرودة الصحراوية على امتداد 1,300 كم.",
+      },
+      weighStationCompliance: {
+        en: "100% TGA weight-station compliant with electronic Bayan transport manifests.",
+        ar: "التزام كامل بمحطات الأوزان وإصدار وثيقة النقل الإلكترونية عبر منصة بيان.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Long-Haul 5-Layer Wrapping", ar: "تغليف خماسي لخط السفر الطويل" },
+        desc: {
+          en: "Extra-thick bubble wrap, foam corner guards, and double-wall cartons built for 1,300 km transit.",
+          ar: "حماية مضاعفة بالفقاعات والكراتين المقواة والزوايا الفوم المصممة لمسافة 1,300 كم.",
+        },
+      },
+      {
+        title: { en: "Private Dedicated Truck", ar: "شاحنة خاصة ومغلقة بالكامل" },
+        desc: {
+          en: "Zero reloading at intermediate hubs — loaded in Riyadh, opened only at your Tabuk doorstep.",
+          ar: "لا يتم تفريغ الأثاث في مستودعات وسيطة؛ تُغلق الدينا في الرياض وتُفتح أمام منزلك في تبوك.",
+        },
+      },
+      {
+        title: { en: "Full Tabuk Reassembly", ar: "فك بالرياض وتركيب كامل في تبوك" },
+        desc: {
+          en: "Bedrooms, IKEA wardrobes, curtains, and appliances reassembled cleanly upon arrival.",
+          ar: "إعادة تركيب غرف النوم والدواليب والمطابخ والستائر فور الوصول إلى تبوك.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Inventory & Fixed Quote", ar: "معاينة وتثبيت السعر" },
+        desc: { en: "WhatsApp video survey determines exact Jumbo Dyna capacity & rate.", ar: "معاينة سريعة عبر واتساب لتحديد مقاس الدينا والسعر النهائي." },
+      },
+      {
+        step: "02",
+        title: { en: "Heavy Packing in Riyadh", ar: "التغليف والتجهيز بالرياض" },
+        desc: { en: "Carpentry dismantling and 5-layer wrapping for every item.", ar: "فك الغرف والمكيفات وتغليف كافة القطع والكراتين." },
+      },
+      {
+        step: "03",
+        title: { en: "Tracked 1,300 km Transit", ar: "النقل المؤمن عبر حائل وتيماء" },
+        desc: { en: "Steady long-haul express drive with Bayan manifest.", ar: "رحلة سريعة ومؤمنة عبر طريق القصيم – حائل – تبوك." },
+      },
+      {
+        step: "04",
+        title: { en: "Tabuk Delivery & Setup", ar: "التسليم والتركيب في تبوك" },
+        desc: { en: "Complete unloading and bedroom reassembly at your Tabuk home.", ar: "تفريغ وترتيب وتركيب الأثاث بالكامل في مسكنك بتبوك." },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does it cost to move from Riyadh to Tabuk?", ar: "كم سعر نقل العفش من الرياض إلى تبوك؟" },
+        a: {
+          en: "Dedicated 6m Jumbo Dyna moves from Riyadh to Tabuk typically range from 1,800 to 3,400 SAR depending on home size and packing scope.",
+          ar: "تتراوح الأسعار من 1,800 إلى 3,400 ريال حسب حجم الشقة أو الفيلا وكمية الأثاث والتغليف المطلوب.",
+        },
+      },
+      {
+        q: { en: "How many hours does delivery to Tabuk take?", ar: "كم مدة وصول الأثاث من الرياض إلى تبوك؟" },
+        a: {
+          en: "Transit takes 14 to 18 hours, with next-day arrival and unloading in Tabuk.",
+          ar: "تستغرق الرحلة 14 إلى 18 ساعة ليتم التسليم والتركيب في اليوم التالي مباشرة.",
+        },
+      },
+      {
+        q: { en: "Do you offer consolidated/shared loads to Tabuk?", ar: "هل يوجد نقل عفش مشترك أو جزئي إلى تبوك؟" },
+        a: {
+          en: "Yes, for smaller apartment loads or single rooms we offer scheduled shared trips to reduce your cost.",
+          ar: "نعم، تتوفر رحلات مشتركة اقتصادية للشحنات الصغيرة أو الغرف المنفردة المتجهة إلى تبوك.",
+        },
+      },
+      {
+        q: { en: "Do you deliver to NEOM, Duba, and surrounding Tabuk hubs?", ar: "هل تشمل الخدمة النقل من الرياض إلى ضباء ومحور نيوم وتبوك؟" },
+        a: {
+          en: "Yes, we arrange direct enclosed Dyna transport for residential and employee relocations across Tabuk, Duba, and authorized NEOM housing.",
+          ar: "نعم، ننفذ رحلات مباشرة بدينات مقفلة إلى مدينة تبوك وضباء ومجمعات السكن المعتمدة في محور نيوم.",
+        },
+      },
+      {
+        q: { en: "Are return trips from Tabuk to Riyadh available?", ar: "هل تتوفر رحلات عودة من تبوك إلى الرياض؟" },
+        a: {
+          en: "Yes, weekly Tabuk-to-Riyadh return Dynas offer up to 25% backhaul savings with 5-layer packing and carpentry.",
+          ar: "نعم، تتوفر رحلات عودة أسبوعية من تبوك إلى الرياض بخصم حتى 25% مع التغليف والتركيب.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-jubail": {
+    slug: "riyadh-to-jubail",
+    name: { en: "Riyadh to Jubail Movers", ar: "نقل عفش من الرياض إلى الجبيل" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Al Jubail & Royal Commission", ar: "الجبيل والجبيل الصناعية" },
+    distance: "440 km",
+    transitTime: "4.5 - 6 Hours (Same-Day Delivery)",
+    priceRange: "950 - 2,000 SAR",
+    metaTitle: {
+      en: "Riyadh to Jubail Movers | Same-Day Royal Commission & Industrial City",
+      ar: "نقل عفش من الرياض الى الجبيل | وصول نفس اليوم للجبيل الصناعية والفناتير",
+    },
+    metaDescription: {
+      en: "Same-day furniture moving from Riyadh to Al Jubail & Jubail Industrial City (Al Fanateer, Al Deffi, Al Huwaylat, Royal Commission) & Jubail to Riyadh. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى الجبيل والجبيل الصناعية (الفناتير، الدفي، الحويلات، الجلمودة) ومن الجبيل الى الرياض في نفس اليوم. دينا مقفلة وفك وتركيب وتغليف. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Same-day express relocation from Riyadh to Al Jubail and Royal Commission neighborhoods (Al Fanateer, Al Deffi, Al Huwaylat, Jalmudah) with pre-cleared security permits.",
+      ar: "نقل عفش في نفس اليوم من الرياض إلى الجبيل والجبيل الصناعية (الفناتير، الدفي، الحويلات، جلمودة) بشاحنات دينا مقفلة مع تجهيز تصاريح الهيئة الملكية ورحلات عودة يومية.",
+    },
+    overview: {
+      en: [
+        "At 440 km via the Riyadh–Dammam–Jubail Expressway, our Riyadh to Jubail service completes most apartment and Royal Commission villa moves on the very same day.",
+        "We regularly serve engineers and families moving into Jubail Industrial City (Al Fanateer, Al Deffi, Al Huwaylat, Jalmudah, and Mardumah) as well as Al Jubail Balad, handling gate clearances and humidity-resistant shrink wrapping.",
+        "Moving from Jubail back to Riyadh (نقل عفش من الجبيل إلى الرياض)? Book our daily Eastern Province return fleet for up to 25% savings.",
+      ],
+      ar: [
+        "على مسافة 440 كم فقط عبر طريق الرياض – الدمام – الجبيل السريع، ننجز أغلب عمليات نقل عفش الشقق وفلل الهيئة الملكية بالجبيل الصناعية في نفس اليوم.",
+        "نخدم الموظفين والمهندسين والعائلات في كافة أحياء الجبيل الصناعية (الفناتير، الدفي، الحويلات، جلمودة، مردومة) والجبيل البلد مع تجهيز بيانات التصاريح وتغليف الأثاث ضد الرطوبة الساحلية.",
+        "كما نوفر رحلات يومية بالاتجاه المعاكس: نقل عفش من الجبيل إلى الرياض بخصم حتى 25% على شاحنات العودة.",
+      ],
+    },
+    fleetUsed: {
+      en: "Moisture-Sealed 4.5m & 6m Closed Dyna Trucks with coastal shrink-wrap kits",
+      ar: "شاحنات دينا مقفلة 4.5م و6م معزولة ضد الرطوبة والغبار ومزودة بأحزمة تثبيت",
+    },
+    reverseRoute: {
+      name: { en: "Jubail to Riyadh Moving", ar: "نقل عفش من الجبيل إلى الرياض" },
+      headline: { en: "Daily Same-Day Return Trips from Jubail to Riyadh", ar: "رحلات عودة يومية من الجبيل والجبيل الصناعية إلى الرياض" },
+      description: {
+        en: "Relocating from Jubail Industrial City to Riyadh? Take advantage of our daily return Dynas for discounted same-day moving with full carpentry.",
+        ar: "تنتقل من الجبيل إلى الرياض؟ احجز شاحنات العودة اليومية لدينا واستفد من خصم حتى 25% مع فك وتركيب وتغليف كامل.",
+      },
+      departureSchedule: { en: "Daily Morning & Afternoon Departures", ar: "رحلات يومية (صباحاً وعصراً)" },
+      discountNotice: { en: "Up to 25% backhaul discount on pre-booked return trips", ar: "خصم حتى 25% على رحلات العودة المحجوزة مسبقاً" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highways 40 & 95 (Riyadh – Dammam – Jubail Expressway)", ar: "طريق 40 و95 السريع (الرياض – الدمام – الجبيل السريع)" },
+      checkpoints: { en: "Saad Control, Khurais, Dammam Bypass, Jubail Industrial Gate", ar: "مركز سعد، خريص، طريق الدمام الالتفافي، وبوابة الجبيل الصناعية" },
+      climateProtection: {
+        en: "Waterproof 60-micron stretch film shields wooden furniture and electronics from Arabian Gulf coastal humidity.",
+        ar: "تغليف استرتش 60 ميكرون مقاوم للرطوبة البحرية لحماية الأخشاب والأجهزة في المنطقة الشرقية.",
+      },
+      weighStationCompliance: {
+        en: "100% TGA weight-station compliant with electronic Bayan manifests.",
+        ar: "التزام كامل بموازين هيئة النقل وإصدار وثيقة بيان الإلكترونية.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Same-Day 5-Hour Transit", ar: "وصول وتركيب في نفس اليوم" },
+        desc: {
+          en: "Morning pickup in Riyadh arrives in Al Jubail by early afternoon for same-day setup.",
+          ar: "تحميل صباحي في الرياض ووصول مبكر إلى الجبيل لإتمام التركيب في نفس اليوم.",
+        },
+      },
+      {
+        title: { en: "Royal Commission Ready", ar: "تغطية أحياء الهيئة الملكية" },
+        desc: {
+          en: "Smooth delivery across Al Fanateer, Al Deffi, Al Huwaylat, and Jalmudah with ID/plate prep.",
+          ar: "تجهيز بيانات السائقين واللوحات لتسهيل الدخول إلى الفناتير والدفي والحويلات وجلمودة.",
+        },
+      },
+      {
+        title: { en: "Coastal Humidity Sealing", ar: "حماية من رطوبة الجبيل الساحلية" },
+        desc: {
+          en: "Sealed stretch and bubble layers keep sofas, mattresses, and wood dry during coastal handover.",
+          ar: "تغليف محكم يحمي المراتب والكنب والأخشاب من الرطوبة العالية بالجبيل.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Quick Quote & Permit Info", ar: "التسعير وتجهيز التصريح" },
+        desc: { en: "Confirm fixed SAR price and receive crew IDs if needed for compound gates.", ar: "تثبيت السعر وإرسال بيانات الطاقم في حال وجود بوابات أمنية." },
+      },
+      {
+        step: "02",
+        title: { en: "Morning Packing in Riyadh", ar: "الفك والتغليف صباحاً بالرياض" },
+        desc: { en: "Carpenters dismantle bedrooms and packers wrap all furniture.", ar: "فك غرف النوم والمكيفات وتغليف كامل الأثاث." },
+      },
+      {
+        step: "03",
+        title: { en: "Express Highway 40/95 Drive", ar: "النقل السريع إلى الجبيل" },
+        desc: { en: "Direct 4.5–6 hour enclosed transport to Al Jubail.", ar: "رحلة مباشرة خلال 4.5 إلى 6 ساعات إلى الجبيل." },
+      },
+      {
+        step: "04",
+        title: { en: "Same-Day Jubail Setup", ar: "التركيب في نفس اليوم بالجبيل" },
+        desc: { en: "Unload, reassemble bedrooms, and place boxes in your Jubail home.", ar: "توزيع الكراتين وإعادة تركيب الغرف والمطابخ بالجبيل." },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Jubail cost?", ar: "كم سعر نقل العفش من الرياض إلى الجبيل؟" },
+        a: {
+          en: "Prices start at 950–1,350 SAR for 1–2 bedroom apartments and 1,400–2,000 SAR for 3-bedroom homes or Royal Commission villas.",
+          ar: "تبدأ الأسعار من 950 إلى 1,350 ريال للشقق الصغيرة، ومن 1,400 إلى 2,000 ريال للشقق الكبيرة وفلل الهيئة الملكية.",
+        },
+      },
+      {
+        q: { en: "Can Riyadh to Jubail moving be finished in one day?", ar: "هل يتم نقل العفش من الرياض إلى الجبيل في نفس اليوم؟" },
+        a: {
+          en: "Yes. Because the drive is only 4.5–5.5 hours, morning pickups in Riyadh are unloaded and reassembled in Jubail the same evening.",
+          ar: "نعم، المسافة تستغرق نحو 5 ساعات فقط، مما يتيح التحميل صباحاً بالرياض والتركيب مساءً في الجبيل.",
+        },
+      },
+      {
+        q: { en: "Do you move from Jubail Industrial City back to Riyadh?", ar: "هل تنقلون العفش من الجبيل الصناعية إلى الرياض؟" },
+        a: {
+          en: "Yes, we run daily return Dynas from Jubail to Riyadh with up to 25% backhaul savings.",
+          ar: "نعم، تتوفر رحلات عودة يومية من الجبيل والجبيل الصناعية إلى الرياض بخصم يصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "Do you handle Royal Commission compound gate passes in Jubail?", ar: "هل تجهزون تصاريح دخول أحياء الهيئة الملكية بالجبيل الصناعية؟" },
+        a: {
+          en: "Yes, we send driver IDs and truck plate numbers ahead of arrival for smooth access to Al Fanateer, Al Deffi, Al Huwaylat, and Jalmudah.",
+          ar: "نعم، نرسل بيانات السائق ولوحة الدينا مسبقاً لتسهيل الدخول إلى الفناتير والدفي والحويلات وجلمودة.",
+        },
+      },
+      {
+        q: { en: "How is wooden furniture protected from Jubail coastal humidity?", ar: "كيف يُحمى الأثاث من الرطوبة الساحلية في الجبيل؟" },
+        a: {
+          en: "We seal sofas, mattresses, and wood panels with 60-micron waterproof stretch film and bubble wrap before departure.",
+          ar: "نغلف الكنب والمراتب والأخشاب بطبقة استرتش 60 ميكرون عازلة للرطوبة والغبار قبل الانطلاق.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-hail": {
+    slug: "riyadh-to-hail",
+    name: { en: "Riyadh to Hail Movers", ar: "نقل عفش من الرياض إلى حائل" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Hail Region", ar: "حائل والمحافظات المجاورة" },
+    distance: "640 km",
+    transitTime: "6.5 - 8 Hours (Same-Day / Next-Morning)",
+    priceRange: "1,100 - 2,200 SAR",
+    metaTitle: {
+      en: "Riyadh to Hail Movers | Express Enclosed Dyna & Return Trips",
+      ar: "نقل عفش من الرياض الى حائل | دينا مقفلة فك وتركيب وتغليف بالضمان",
+    },
+    metaDescription: {
+      en: "Fast, insured furniture moving from Riyadh to Hail (Al Nuqrah, Al Wusayta, Sababah, Al Jamiyeen, Barzan) and Hail to Riyadh. Closed Dyna trucks & carpentry. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى حائل ومن حائل الى الرياض. شاحنات دينا مقفلة، نجارين فك وتركيب غرف نوم ومطابخ، وتغليف فقاعي 5 طبقات. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Direct express highway relocation from Riyadh to Hail via the Qassim–Hail Expressway (Highway 65) with closed Dyna trucks, carpentry crew, and discounted Hail-to-Riyadh return runs.",
+      ar: "نقل عفش سريع ومباشر من الرياض إلى حائل عبر طريق القصيم – حائل السريع (طريق 65) بشاحنات دينا مقفلة ومجهزة مع نجاري فك وتركيب ورحلات عودة منتظمة من حائل إلى الرياض.",
+    },
+    overview: {
+      en: [
+        "Covering 640 km along the modern Riyadh–Qassim–Hail Expressway, our moving service connects Riyadh to all Hail neighborhoods including Al Nuqrah, Al Wusayta, Sababah, Al Jamiyeen, Barzan, and Al Khuzama.",
+        "Whether relocating an apartment, family villa, or university/government staff household, we handle dismantling, 5-layer wrapping, direct enclosed transport, and complete reassembly.",
+        "We also run frequent Hail-to-Riyadh return trucks (نقل عفش من حائل إلى الرياض) with up to 25% backhaul savings.",
+      ],
+      ar: [
+        "نغطي مسافة 640 كم من الرياض إلى حائل عبر طريق الرياض – القصيم – حائل السريع خلال 6.5 إلى 8 ساعات فقط، مع خدمة التوصيل المباشر لأحياء النقرة، الوسيطاء، صبابة، الجامعيين، برزان، والخزامى.",
+        "يتكفل طاقمنا بفك غرف النوم والمطابخ والمجالس وتغليفها بـ 5 طبقات لحمايتها من الغبار والاهتزازات، وإعادة تركيبها بالكامل في منزلك الجديد بحائل.",
+        "كما نوفر رحلات عودة منتظمة: نقل عفش من حائل إلى الرياض بأسعار اقتصادية مخفضة تصل إلى 25%.",
+      ],
+    },
+    fleetUsed: {
+      en: "4.5m & 6m Closed Box Dyna Trucks with padded walls and ratchet tie-downs",
+      ar: "سيارات دينا مقفلة 4.5م و6م مبطنة من الداخل ومزودة بأحزمة شد لتثبيت الأثاث",
+    },
+    reverseRoute: {
+      name: { en: "Hail to Riyadh Moving", ar: "نقل عفش من حائل إلى الرياض" },
+      headline: { en: "Scheduled Return Trips from Hail to Riyadh", ar: "رحلات عودة منتظمة من حائل إلى الرياض" },
+      description: {
+        en: "Moving from Hail to Riyadh? Book our returning closed Dyna trucks to save up to 25% with full dismantling, 5-layer wrapping, and reassembly in Riyadh.",
+        ar: "تنتقل من حائل إلى الرياض؟ استفد من شاحنات العودة لدينا واحصل على خصم يصل إلى 25% مع فك وتركيب وتغليف كامل.",
+      },
+      departureSchedule: { en: "Regular Weekly & Bi-Weekly Departures", ar: "رحلات منتظمة أسبوعياً (صباحاً ومساءً)" },
+      discountNotice: { en: "Up to 25% backhaul discount on pre-booked return moves", ar: "خصم حتى 25% على رحلات العودة المحجوزة مسبقاً" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 65 (Riyadh – Qassim – Hail Expressway)", ar: "طريق 65 السريع (طريق الرياض – القصيم – حائل السريع)" },
+      checkpoints: { en: "Al Majma'ah, Buraidah Junction, Al Shinan, Hail Southern Gate", ar: "نقطة المجمعة، تقاطع بريدة، الشنان، وبوابة حائل الجنوبية" },
+      climateProtection: {
+        en: "Multi-layer bubble and stretch wrapping seals furniture from northern Najd dust storms and winter chill.",
+        ar: "تغليف محكم بالفقاعات والاسترتش لحماية الأثاث من الغبار وتقلبات الأجواء في شمال نجد.",
+      },
+      weighStationCompliance: {
+        en: "100% TGA weight-station compliant with electronic Bayan manifests.",
+        ar: "التزام كامل بموازين هيئة النقل وإصدار وثيقة بيان الإلكترونية.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Fast 7-Hour Highway Transit", ar: "وصول سريع خلال 7 ساعات" },
+        desc: {
+          en: "Direct dual-carriageway expressway from Riyadh through Qassim straight into Hail.",
+          ar: "مسار مزدوج سريع ومباشر من الرياض مروراً بالقصيم حتى حائل في نفس اليوم.",
+        },
+      },
+      {
+        title: { en: "Carpentry & AC Specialists", ar: "نجارون وفنيو تكييف متخصصون" },
+        desc: {
+          en: "Full dismantling and reassembly of bedrooms, kitchens, and Split ACs included.",
+          ar: "فك وتركيب غرف النوم والمطابخ والستائر ومكيفات السبليت مع حبس الفريون.",
+        },
+      },
+      {
+        title: { en: "All Hail Neighborhoods", ar: "تغطية شاملة لأحياء حائل" },
+        desc: {
+          en: "Door-to-door delivery across Al Nuqrah, Sababah, Al Wusayta, Barzan, and Al Khuzama.",
+          ar: "توصيل مباشر إلى النقرة، صبابة، الوسيطاء، برزان، الجامعيين، والخزامى.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "WhatsApp Estimate", ar: "تسعيرة فورية عبر واتساب" },
+        desc: { en: "Send furniture details for a fixed SAR rate to Hail.", ar: "أرسل تفاصيل الأثاث عبر واتساب للحصول على سعر ثابت لحائل." },
+      },
+      {
+        step: "02",
+        title: { en: "Packing & Loading in Riyadh", ar: "الفك والتغليف بالرياض" },
+        desc: { en: "5-layer bubble wrap and careful loading inside closed Dynas.", ar: "فك الغرف وتغليفها بـ 5 طبقات وتحميلها داخل الدينا المقفلة." },
+      },
+      {
+        step: "03",
+        title: { en: "Direct Highway 65 Run", ar: "النقل عبر طريق القصيم – حائل" },
+        desc: { en: "6.5–8 hour smooth highway journey straight to Hail.", ar: "رحلة سريعة ومؤمنة عبر طريق القصيم – حائل السريع." },
+      },
+      {
+        step: "04",
+        title: { en: "Hail Unloading & Assembly", ar: "التفريغ والتركيب في حائل" },
+        desc: { en: "Complete bedroom, kitchen, and appliance setup in Hail.", ar: "تركيب الغرف والمطابخ وترتيب الكراتين في منزلك بحائل." },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Hail cost?", ar: "كم تكلفة نقل العفش من الرياض إلى حائل؟" },
+        a: {
+          en: "Rates start at 1,100–1,450 SAR for 1–2 bedroom apartments and 1,550–2,200 SAR for 3–4 bedroom homes or villas.",
+          ar: "تبدأ الأسعار من 1,100 إلى 1,450 ريال للشقق الصغيرة، ومن 1,550 إلى 2,200 ريال للشقق الكبيرة والفلل.",
+        },
+      },
+      {
+        q: { en: "How long does the Riyadh to Hail truck trip take?", ar: "كم تستغرق مدة الرحلة من الرياض إلى حائل؟" },
+        a: {
+          en: "Highway driving time is 6.5 to 8 hours, allowing next-morning or same-day delivery depending on departure time.",
+          ar: "تستغرق الرحلة من 6.5 إلى 8 ساعات، مع إمكانية التسليم في نفس اليوم أو صباح اليوم التالي.",
+        },
+      },
+      {
+        q: { en: "Do you offer Hail-to-Riyadh return moving?", ar: "هل تتوفر خدمة نقل عفش من حائل إلى الرياض؟" },
+        a: {
+          en: "Yes, our returning Dyna trucks operate between Hail and Riyadh at up to 25% discounted backhaul rates.",
+          ar: "نعم، نوفر رحلات عودة منتظمة من حائل إلى الرياض بخصم يصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "Is furniture carpentry and Split AC service included for Hail moves?", ar: "هل يشمل نقل عفش من الرياض الى حائل فك وتركيب الغرف والمكيفات؟" },
+        a: {
+          en: "Yes, our team dismantles bedrooms, IKEA wardrobes, and Split ACs in Riyadh and reassembles everything at your Hail home.",
+          ar: "نعم، يتولى فريقنا فك وتركيب غرف النوم وايكيا والمطابخ ومكيفات السبليت في الرياض وحائل.",
+        },
+      },
+      {
+        q: { en: "Can I book a small load or single room from Riyadh to Hail?", ar: "هل يمكن شحن غرفة واحدة أو أثاث جزئي إلى حائل؟" },
+        a: {
+          en: "Yes, we offer both dedicated private Dyna trucks and budget shared/consolidated trips along Highway 65 to Hail.",
+          ar: "نعم، نوفر دينا مستقلة أو نقلاً مشتركاً اقتصادياً للشحنات الجزئية المتجهة إلى حائل عبر طريق 65.",
+        },
+      },
+    ],
+  },
 };

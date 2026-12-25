@@ -344,7 +344,7 @@ export const ServicesPageContent: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-slate-200">
                 {[
-                  { slug: "residential-moving", name: { en: "Villa & Apartment Moving", ar: "نقل عفش فلل وشقق" }, for: { en: "Studios, apartments & detached villas", ar: "الاستوديوهات والشقق والفلل" }, dur: { en: "3–7 hrs", ar: "3–7 ساعات" }, rate: "300 – 2,800+ SAR" },
+                  { slug: "residential-moving", name: { en: "Apartment Moving", ar: "نقل عفش شقق بالرياض" }, for: { en: "Studios, apartments & flats", ar: "الاستوديوهات والشقق والأدوار" }, dur: { en: "3–6 hrs", ar: "3–6 ساعات" }, rate: "300 – 950 SAR" },
                   { slug: "furniture-assembly", name: { en: "Furniture & IKEA Carpentry", ar: "فك وتركيب الغرف وايكيا" }, for: { en: "Bedrooms, dressing rooms & kitchens", ar: "غرف النوم، الدريسنج والمطابخ" }, dur: { en: "1.5–4.5 hrs", ar: "1.5–4.5 ساعات" }, rate: "150 – 450 SAR" },
                   { slug: "packing-services", name: { en: "5-Layer Protective Packing", ar: "التغليف الكرتوني والفقاعي" }, for: { en: "Glassware, marble, TVs & sofas", ar: "الأواني، الرخام، الشاشات والكنب" }, dur: { en: "1.5–4 hrs", ar: "1.5–4 ساعات" }, rate: "150 – 750 SAR" },
                   { slug: "commercial-office-relocation", name: { en: "Office & Corporate Moving", ar: "نقل مكاتب وشركات" }, for: { en: "IT servers, desks & archives", ar: "السيرفرات والمكاتب والأرشيف" }, dur: { en: "3–8 hrs", ar: "3–8 ساعات" }, rate: "750 – 4,500+ SAR" },

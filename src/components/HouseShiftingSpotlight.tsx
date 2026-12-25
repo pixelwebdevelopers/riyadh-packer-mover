@@ -101,6 +101,18 @@ export const HouseShiftingSpotlight: React.FC = () => {
                   <span>{isAr ? "جدول الأسعار الكامل" : "Full 2027 Pricing Guide"}</span>
                   <ArrowIcon className="w-4 h-4" />
                 </Link>
+                <Link
+                  href={localePath("/villa-moving-riyadh")}
+                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-[#F5A623] border border-white/20 font-bold text-xs sm:text-sm transition-all"
+                >
+                  <span>{isAr ? "نقل عفش فلل بالرياض" : "Villa Moving Riyadh"}</span>
+                </Link>
+                <Link
+                  href={localePath("/compound-moving-riyadh")}
+                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-emerald-300 border border-white/20 font-bold text-xs sm:text-sm transition-all"
+                >
+                  <span>{isAr ? "نقل عفش للكمباوندات" : "Compound & Expat Moving"}</span>
+                </Link>
               </div>
             </div>
 

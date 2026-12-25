@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ShieldCheck, FileText, Clock, CreditCard, Phone } from "lucide-react";
+import { ShieldCheck, FileText, Clock, CreditCard, Phone, Truck, Scale } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
@@ -54,6 +54,28 @@ export const TermsPageContent: React.FC = () => {
       body: {
         en: "Payment is due upon satisfactory completion of unloading and reassembly via Cash, Mada, Credit Card, Bank Transfer, or STC Pay. Personal jewelry, cash, passports, and confidential documents should remain in the customer's personal custody during relocation.",
         ar: "يتم سداد قيمة الخدمة بعد إتمام النقل والتركيب والمعاينة عبر الدفع النقدي، مدى، البطاقة الائتمانية، التحويل البنكي، أو STC Pay. يُنصح باحتفاظ العميل بالمجوهرات والنقود والأوراق الرسمية في عهدته الشخصية.",
+      },
+    },
+    {
+      icon: Truck,
+      title: {
+        en: "5. Intercity Bayan Manifest & Storage Rules",
+        ar: "5. وثيقة النقل (بيان) وشروط التخزين",
+      },
+      body: {
+        en: "All intercity household shipments from Riyadh operate under Transport General Authority (TGA) rules with Bayan electronic manifests. Hazardous, flammable, or prohibited items under Saudi law are not accepted for transport or storage.",
+        ar: "تخضع جميع رحلات النقل بين المدن لأنظمة الهيئة العامة للنقل وإصدار وثيقة بيان الإلكترونية. ولا يُسمح بنقل أو تخزين أي مواد خطرة أو قابلة للاشتعال أو محظورة نظاماً.",
+      },
+    },
+    {
+      icon: Scale,
+      title: {
+        en: "6. Governing Law & Policy Links",
+        ar: "6. النظام المعمول به والسياسات المرتبطة",
+      },
+      body: {
+        en: "These terms are governed by the laws of the Kingdom of Saudi Arabia. Please also review our Privacy Policy, Refund & Cancellation Policy, and Cookie Policy for complete details on data protection and booking refunds.",
+        ar: "تخضع هذه الشروط لأنظمة المملكة العربية السعودية. كما يُرجى مراجعة سياسة الخصوصية، سياسة الاسترداد والإلغاء، وسياسة ملفات تعريف الارتباط للاطلاع على تفاصيل حماية البيانات واسترداد العربون.",
       },
     },
   ];
@@ -110,10 +132,18 @@ export const TermsPageContent: React.FC = () => {
           </div>
 
           <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div className="text-sm text-slate-600">
-              {lang === "ar"
-                ? "للاستفسار عن أي بند أو طلب تسعيرة مكتوبة:"
-                : "Questions about our terms or need a written quote?"}
+            <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-slate-600">
+              <Link href={localePath("/privacy")} className="text-[#002B49] hover:underline">
+                {lang === "ar" ? "سياسة الخصوصية" : "Privacy Policy"}
+              </Link>
+              <span className="text-slate-300">|</span>
+              <Link href={localePath("/refund-policy")} className="text-[#002B49] hover:underline">
+                {lang === "ar" ? "سياسة الاسترداد" : "Refund Policy"}
+              </Link>
+              <span className="text-slate-300">|</span>
+              <Link href={localePath("/cookie-policy")} className="text-[#002B49] hover:underline">
+                {lang === "ar" ? "سياسة الكوكيز" : "Cookie Policy"}
+              </Link>
             </div>
             <div className="flex flex-wrap items-center gap-3">
               <a

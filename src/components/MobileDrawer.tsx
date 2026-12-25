@@ -17,6 +17,7 @@ import {
   Info,
   Mail,
   ShieldCheck,
+  Clock,
   Package,
   Wrench,
   Building2,
@@ -53,7 +54,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
     {
       href: "/services/residential-moving",
       icon: Home,
-      title: { en: "Villa & Apartment Moving", ar: "نقل عفش الشقق والفلل" },
+      title: { en: "Apartment Moving", ar: "نقل عفش الشقق بالرياض" },
     },
     {
       href: "/services/furniture-assembly",
@@ -64,6 +65,21 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
       href: "/house-shifting-riyadh",
       icon: Home,
       title: { en: "House Shifting in Riyadh", ar: "نقل عفش منازل بالرياض" },
+    },
+    {
+      href: "/villa-moving-riyadh",
+      icon: Home,
+      title: { en: "Villa Moving in Riyadh", ar: "نقل عفش فلل وقصور بالرياض" },
+    },
+    {
+      href: "/compound-moving-riyadh",
+      icon: ShieldCheck,
+      title: { en: "Compound & Expat Relocation", ar: "نقل عفش الكمباوندات والأجانب" },
+    },
+    {
+      href: "/moving-checklist-riyadh",
+      icon: Clock,
+      title: { en: "Truck-Ban Hours & Checklist", ar: "أوقات منع الشاحنات وقائمة الفحص" },
     },
     {
       href: "/services/packing-services",

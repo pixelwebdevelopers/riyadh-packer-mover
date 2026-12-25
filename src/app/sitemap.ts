@@ -11,6 +11,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const corePaths = [
     { path: "", changeFrequency: "daily" as const, priority: 1.0 },
     { path: "/house-shifting-riyadh", changeFrequency: "weekly" as const, priority: 0.98 },
+    { path: "/villa-moving-riyadh", changeFrequency: "weekly" as const, priority: 0.98 },
+    { path: "/compound-moving-riyadh", changeFrequency: "weekly" as const, priority: 0.96 },
+    { path: "/moving-checklist-riyadh", changeFrequency: "weekly" as const, priority: 0.92 },
     { path: "/storage-riyadh", changeFrequency: "weekly" as const, priority: 0.92 },
     { path: "/prices", changeFrequency: "daily" as const, priority: 0.98 },
     { path: "/services", changeFrequency: "weekly" as const, priority: 0.95 },
@@ -31,6 +34,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/about", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/contact", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/terms", changeFrequency: "monthly" as const, priority: 0.5 },
+    { path: "/privacy", changeFrequency: "monthly" as const, priority: 0.5 },
+    { path: "/refund-policy", changeFrequency: "monthly" as const, priority: 0.5 },
+    { path: "/cookie-policy", changeFrequency: "monthly" as const, priority: 0.4 },
   ];
 
   // District detail paths (only published districts with verified bilingual content)

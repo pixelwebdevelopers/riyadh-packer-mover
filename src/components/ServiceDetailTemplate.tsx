@@ -219,7 +219,31 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
                   <Link href="/routes/riyadh-to-qassim" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
                     نقل عفش من الرياض الى القصيم
                   </Link>{" "}
-                  أو طلب نقل إلى مكة المكرمة والمدينة المنورة بأسعار تنافسية.
+                  أو{" "}
+                  <Link href="/routes/riyadh-to-makkah" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    نقل عفش من الرياض الى مكة
+                  </Link>{" "}
+                  أو{" "}
+                  <Link href="/routes/riyadh-to-madinah" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    نقل عفش من الرياض الى المدينة المنورة
+                  </Link>{" "}
+                  أو{" "}
+                  <Link href="/routes/riyadh-to-taif" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    الطائف
+                  </Link>{" "}
+                  و{" "}
+                  <Link href="/routes/riyadh-to-jubail" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    الجبيل
+                  </Link>{" "}
+                  و{" "}
+                  <Link href="/routes/riyadh-to-tabuk" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    تبوك
+                  </Link>{" "}
+                  و{" "}
+                  <Link href="/routes/riyadh-to-hail" className="font-black text-[#002B49] underline hover:text-[#F5A623]">
+                    حائل
+                  </Link>{" "}
+                  بأسعار تنافسية.
                 </p>
               </section>
             )}
@@ -518,7 +542,7 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
                 {[
                   {
                     slug: "residential-moving",
-                    title: { en: "Villa & Apartment Moving", ar: "نقل عفش الشقق والفلل" },
+                    title: { en: "Apartment Moving", ar: "نقل عفش شقق بالرياض" },
                   },
                   {
                     slug: "furniture-assembly",

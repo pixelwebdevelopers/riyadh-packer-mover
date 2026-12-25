@@ -17,6 +17,7 @@ import {
   Building2,
   Wind,
   Navigation,
+  ShieldCheck,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
@@ -163,6 +164,57 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   </Link>
 
                   <Link
+                    href={localePath("/villa-moving-riyadh")}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-amber-50 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
+                      <Home className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "نقل عفش فلل وقصور بالرياض" : "Villa Moving in Riyadh"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "شاحنات جامبو وحماية الرخام والمجالس" : "Luxury Villa & Compound Relocation"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href={localePath("/compound-moving-riyadh")}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
+                      <ShieldCheck className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "نقل عفش الكمباوندات والأجانب" : "Compound & Expat Relocation"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "تصاريح دخول ومشرف ثنائي اللغة" : "DQ, KAFD & Gate-Pass Ready"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href={localePath("/moving-checklist-riyadh")}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-slate-100 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
+                      <Clock className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "أوقات منع الشاحنات وقائمة الفحص" : "Truck-Ban Hours & Checklist"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "دليل 2027 وتصاريح الدخول" : "2027 Schedule & Permit Guide"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
                     href={localePath("/services/residential-moving")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
@@ -171,10 +223,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                     </div>
                     <div>
                       <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
-                        {lang === "ar" ? "نقل عفش الشقق والفلل" : "Villa & Apartment Moving"}
+                        {lang === "ar" ? "نقل عفش الشقق بالرياض" : "Apartment Moving in Riyadh"}
                       </p>
                       <p className="text-[11px] text-slate-500 font-medium">
-                        {lang === "ar" ? "نقل المنازل مع الفك والتركيب" : "Household Relocation"}
+                        {lang === "ar" ? "نقل الشقق والمنازل مع الفك والتركيب" : "Apartment Relocation & Carpentry"}
                       </p>
                     </div>
                   </Link>

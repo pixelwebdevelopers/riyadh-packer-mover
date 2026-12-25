@@ -108,6 +108,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link href={localePath("/moving-checklist-riyadh")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
+                  {lang === "ar" ? "أوقات المنع ونصائح النقل" : "Moving Checklist & Truck Ban"}
+                </Link>
+              </li>
+              <li>
                 <Link href={localePath("/about")} className="text-slate-300 hover:text-[#F5A623] transition-colors font-medium">
                   {lang === "ar" ? "من نحن" : "About Us"}
                 </Link>
@@ -135,6 +140,16 @@ export const Footer: React.FC = () => {
               <li>
                 <Link href={localePath("/house-shifting-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
                   {lang === "ar" ? "نقل عفش منازل بالرياض" : "House Shifting in Riyadh"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/villa-moving-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
+                  {lang === "ar" ? "نقل عفش فلل بالرياض" : "Villa Moving in Riyadh"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/compound-moving-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
+                  {lang === "ar" ? "نقل عفش للكمباوندات والأجانب" : "Compound & Expat Relocation"}
                 </Link>
               </li>
               {lang === "ar" && (
@@ -168,7 +183,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href={localePath("/services/residential-moving")} className="hover:text-[#F5A623] transition-colors font-medium block">
-                  {lang === "ar" ? "نقل عفش فلل وشقق بالرياض" : "Villa & Apartment Relocation"}
+                  {lang === "ar" ? "نقل عفش شقق بالرياض" : "Apartment Moving in Riyadh"}
                 </Link>
               </li>
               <li>
@@ -255,11 +270,28 @@ export const Footer: React.FC = () => {
 
         </div>
 
-        {/* Bottom Bar: Copyright & Developer Credit */}
+        {/* Bottom Bar: Copyright, Legal Links & Developer Credit */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-5 text-sm text-slate-300">
-          <p className="text-center md:text-start font-medium">
-            {t.footer.allRightsReserved}
-          </p>
+          <div className="text-center md:text-start space-y-2">
+            <p className="font-medium">{t.footer.allRightsReserved}</p>
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 text-xs text-slate-400">
+              <Link href={localePath("/terms")} className="hover:text-[#F5A623] transition-colors">
+                {lang === "ar" ? "الشروط والأحكام" : "Terms & Conditions"}
+              </Link>
+              <span>•</span>
+              <Link href={localePath("/privacy")} className="hover:text-[#F5A623] transition-colors">
+                {lang === "ar" ? "سياسة الخصوصية" : "Privacy Policy"}
+              </Link>
+              <span>•</span>
+              <Link href={localePath("/refund-policy")} className="hover:text-[#F5A623] transition-colors">
+                {lang === "ar" ? "سياسة الاسترداد" : "Refund Policy"}
+              </Link>
+              <span>•</span>
+              <Link href={localePath("/cookie-policy")} className="hover:text-[#F5A623] transition-colors">
+                {lang === "ar" ? "سياسة الكوكيز" : "Cookie Policy"}
+              </Link>
+            </div>
+          </div>
 
           {/* Developer Credit - Prominent Style */}
           <div className="flex items-center gap-2 text-sm text-slate-300 text-center font-medium bg-slate-900/60 px-4 py-2 rounded-xl border border-slate-800">

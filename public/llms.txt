@@ -7,6 +7,9 @@
 - [دينا نقل عفش بالرياض](https://riyadhmoverpacker.com/dyna-naql-afsh-riyadh): خدمة دينا نقل عفش بالرياض مغطاة 4.5م و6م جامبو وونيت نقل عفش بالرياض للمشاوير السريعة.
 - [شركة نقل اثاث بالرياض](https://riyadhmoverpacker.com/naql-athath-riyadh): نقل اثاث الفلل والشقق والمكاتب وغرف النوم والمطابخ بالرياض.
 - [نقل عفش منازل بالرياض](https://riyadhmoverpacker.com/house-shifting-riyadh): الدليل الشامل وأسعار 2027 لنقل عفش المنازل والشقق والفلل والكمباوندات بالرياض.
+- [نقل عفش فلل بالرياض](https://riyadhmoverpacker.com/villa-moving-riyadh): خدمة نقل عفش الفلل والقصور بالرياض بدينات جامبو 6م وحماية الرخام والمجالس ونقل المكيفات.
+- [نقل عفش للكمباوندات والأجانب بالرياض](https://riyadhmoverpacker.com/compound-moving-riyadh): نقل أثاث المجمعات السكنية والحي الدبلوماسي وكافد مع تجهيز تصاريح الدخول ومشرف عربي/إنجليزي.
+- [دليل أوقات منع الشاحنات ونصائح النقل بالرياض](https://riyadhmoverpacker.com/moving-checklist-riyadh): أوقات منع الشاحنات 2027، قائمة فحص 14 يوماً قبل النقل، ومتطلبات تصاريح الكمباوندات.
 - [تخزين اثاث بالرياض](https://riyadhmoverpacker.com/storage-riyadh): مستودعات تخزين اثاث بالرياض مؤمنة ومراقبة مع النقل والتغليف الشهري.
 - [جدول الأسعار 2027](https://riyadhmoverpacker.com/prices): أسعار شفافة تبدأ من 300 ريال للاستوديو، 450–650 ريال لغرفتين، 650–950 ريال لـ 3 غرف، و1,500+ ريال للفلل.
 - [نقل عفش شمال الرياض](https://riyadhmoverpacker.com/areas/north-riyadh): تغطية الملقا وحطين والياسمين والنرجس والصحافة خلال 20–25 دقيقة.
@@ -20,14 +23,18 @@
 ## English Portal (`/en`)
 - [Home (English)](https://riyadhmoverpacker.com/en): Main English portal for 24/7 movers and packers in Riyadh.
 - [House Shifting in Riyadh (2027 Guide)](https://riyadhmoverpacker.com/en/house-shifting-riyadh): Dedicated guide for apartment, villa, and gated compound house shifting in Riyadh.
+- [Villa Moving in Riyadh (2027 Turnkey Guide)](https://riyadhmoverpacker.com/en/villa-moving-riyadh): Specialized luxury villa, duplex, and gated compound relocation with 6m Jumbo Dynas, marble stair runners, and Split AC transfer.
+- [Compound & Expat Relocation in Riyadh](https://riyadhmoverpacker.com/en/compound-moving-riyadh): Gate-pass ready movers for Diplomatic Quarter (DQ), KAFD, and North Riyadh compounds with English-speaking supervisors.
+- [Riyadh Moving Checklist & 2027 Truck-Ban Guide](https://riyadhmoverpacker.com/en/moving-checklist-riyadh): Updated Riyadh truck restriction hours, 4-phase moving checklist, and compound gate permit rules.
 - [Pricing Guide (2027 Official SAR Rates)](https://riyadhmoverpacker.com/en/prices): Transparent moving rates starting from 300 SAR.
 - [Services Catalog](https://riyadhmoverpacker.com/en/services): Residential, commercial, carpentry, packing, AC, and intercity moving services.
 - [Moving Truck Fleet](https://riyadhmoverpacker.com/en/fleet): Specifications for 6m Jumbo Closed Dyna, 4.5m Closed Dyna, and 2-ton Express Wanait pickups.
 - [Riyadh Districts Coverage Hub (97 Districts)](https://riyadhmoverpacker.com/en/areas): Complete directory of 97 Riyadh districts across Central, North, East, West, and South Riyadh.
-- [Intercity Saudi Routes Hub](https://riyadhmoverpacker.com/en/routes): Express furniture transport between Riyadh and Jeddah, Dammam, Qassim, Abha, and Al Kharj.
+- [Intercity Saudi Routes Hub](https://riyadhmoverpacker.com/en/routes): Express furniture transport between Riyadh and Jeddah, Makkah, Madinah, Taif, Dammam, Jubail, Qassim, Hail, Tabuk, Abha, and Al Kharj.
 - [Self Storage in Riyadh](https://riyadhmoverpacker.com/en/storage-riyadh): Climate-protected furniture storage warehouses.
 
 ## Optional
 - [Full LLM Knowledge Base (llms-full.txt)](https://riyadhmoverpacker.com/llms-full.txt): Complete bilingual pricing tables, fleet specs, all district links, and FAQs.
 - [XML Sitemap](https://riyadhmoverpacker.com/sitemap.xml): Complete index of all Arabic (root) and English (`/en`) URLs.
 - [MCP Server Card](https://riyadhmoverpacker.com/.well-known/mcp/server-card.json): Model Context Protocol server metadata and tool discovery endpoint.
+- [Terms & Conditions](https://riyadhmoverpacker.com/terms) | [Privacy Policy](https://riyadhmoverpacker.com/privacy) | [Refund Policy](https://riyadhmoverpacker.com/refund-policy) | [Cookie Policy](https://riyadhmoverpacker.com/cookie-policy)
