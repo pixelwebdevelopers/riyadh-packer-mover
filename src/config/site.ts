@@ -21,6 +21,7 @@ export const SITE_CONFIG = {
   phoneRaw: "966530328860",
   phoneFormatted: "+966 53 032 8860",
   whatsappFormatted: "0530328860",
+  crunchbaseUrl: "https://www.crunchbase.com/organization/riyadh-mover-packer",
   location: {
     city: "Riyadh",
     country: "Saudi Arabia",

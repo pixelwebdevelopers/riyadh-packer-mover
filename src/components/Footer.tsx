@@ -293,17 +293,47 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Developer Credit - Prominent Style */}
-          <div className="flex items-center gap-2 text-sm text-slate-300 text-center font-medium bg-slate-900/60 px-4 py-2 rounded-xl border border-slate-800">
-            <span>{lang === "ar" ? "تصميم وتطوير بواسطة:" : "Developed by"}</span>
+          {/* Crunchbase Profile & Developer Credit */}
+          <div className="flex flex-wrap items-center justify-center gap-3">
             <a
-              href="https://pixelwebdevelopers.com"
+              href="https://www.crunchbase.com/organization/riyadh-mover-packer"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#F5A623] hover:text-[#ffbe4d] font-black text-sm transition-colors underline-offset-4 hover:underline"
+              aria-label={lang === "ar" ? "ملف الشركة على Crunchbase" : "Crunchbase Organization Profile"}
+              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900/70 hover:bg-[#0288D1]/20 border border-slate-700/80 hover:border-[#0288D1] text-slate-200 hover:text-white transition-all text-xs font-bold"
             >
-              Pixel Web Developers
+              <svg
+                viewBox="0 0 24 24"
+                className="w-4 h-4 flex-shrink-0"
+                aria-hidden="true"
+              >
+                <rect width="24" height="24" rx="5" fill="#0288D1" />
+                <text
+                  x="12"
+                  y="16.2"
+                  textAnchor="middle"
+                  fill="#FFFFFF"
+                  fontSize="11.5"
+                  fontWeight="900"
+                  fontFamily="Arial, sans-serif"
+                >
+                  cb
+                </text>
+              </svg>
+              <span>Crunchbase</span>
             </a>
+
+            <div className="flex items-center gap-2 text-sm text-slate-300 text-center font-medium bg-slate-900/60 px-4 py-2 rounded-xl border border-slate-800">
+              <span>{lang === "ar" ? "تصميم وتطوير بواسطة:" : "Developed by"}</span>
+              <a
+                href="https://pixelwebdevelopers.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#F5A623] hover:text-[#ffbe4d] font-black text-sm transition-colors underline-offset-4 hover:underline"
+              >
+                Pixel Web Developers
+              </a>
+            </div>
           </div>
 
           <button

@@ -72,6 +72,7 @@ export const StructuredData: React.FC = () => {
         "hasMap": "https://maps.google.com/?q=Riyadh+Saudi+Arabia",
         // Knowledge Graph Entity Disambiguation (Princeton/Georgia Tech GEO benchmark)
         "sameAs": [
+          SITE_CONFIG.crunchbaseUrl,
           "https://www.wikidata.org/wiki/Q3692", // Riyadh entity
           "https://en.wikipedia.org/wiki/Riyadh",
           "https://www.wikidata.org/wiki/Q1148810", // Moving company entity
