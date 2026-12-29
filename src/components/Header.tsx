@@ -12,12 +12,18 @@ import {
   Menu,
   ChevronDown,
   Home,
-  Wrench,
+  Crown,
+  UtensilsCrossed,
+  Zap,
+  ClipboardCheck,
+  Building,
+  Hammer,
   Package,
-  Building2,
+  Briefcase,
   Wind,
   Navigation,
   ShieldCheck,
+  Calculator,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
@@ -144,8 +150,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               </Link>
 
               {/* Mega Dropdown Menu */}
-              <div className="absolute top-full start-0 w-80 bg-white rounded-2xl shadow-2xl border border-slate-200/90 p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                <div className="space-y-1">
+              <div className="absolute top-full start-0 w-[620px] bg-white rounded-2xl shadow-2xl border border-slate-200/90 p-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                <div className="grid grid-cols-2 gap-1.5">
                   <Link
                     href={localePath("/house-shifting-riyadh")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
@@ -168,7 +174,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-amber-50 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
-                      <Home className="w-4 h-4" />
+                      <Crown className="w-4 h-4" />
                     </div>
                     <div>
                       <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
@@ -198,11 +204,61 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                   </Link>
 
                   <Link
+                    href={localePath("/ikea-kitchen-assembly-riyadh")}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-amber-50 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
+                      <UtensilsCrossed className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "فك وتركيب مطابخ ايكيا" : "IKEA & Kitchen Assembly"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "قص الرخام وتركيب PAX بالليزر" : "METOD, PAX & Marble Cut"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href={localePath("/same-day-movers-riyadh")}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-red-50 text-red-700 flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
+                      <Zap className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "نقل عفش فوري 24 ساعة" : "24/7 Urgent & Same-Day"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "وصول خلال 20–35 دقيقة" : "30-Min Standby Dispatch"}
+                      </p>
+                    </div>
+                  </Link>
+                  <Link
+                    href={localePath("/moving-cost-calculator-riyadh")}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
+                      <Calculator className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
+                        {lang === "ar" ? "حاسبة تكلفة النقل 2027" : "Moving Cost Calculator"}
+                      </p>
+                      <p className="text-[11px] text-slate-500 font-medium">
+                        {lang === "ar" ? "احسب السعر بالريال فوراً" : "Instant SAR Price Estimate"}
+                      </p>
+                    </div>
+                  </Link>
+
+                  <Link
                     href={localePath("/moving-checklist-riyadh")}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-slate-100 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
-                      <Clock className="w-4 h-4" />
+                      <ClipboardCheck className="w-4 h-4" />
                     </div>
                     <div>
                       <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
@@ -219,7 +275,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-blue-50 text-[#002B49] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#002B49] group-hover/item:text-[#F5A623] transition-colors">
-                      <Home className="w-4 h-4" />
+                      <Building className="w-4 h-4" />
                     </div>
                     <div>
                       <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
@@ -236,7 +292,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-amber-50 text-[#F5A623] flex items-center justify-center flex-shrink-0 group-hover/item:bg-[#F5A623] group-hover/item:text-[#002B49] transition-colors">
-                      <Wrench className="w-4 h-4" />
+                      <Hammer className="w-4 h-4" />
                     </div>
                     <div>
                       <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">
@@ -270,7 +326,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group/item"
                   >
                     <div className="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center flex-shrink-0 group-hover/item:bg-purple-600 group-hover/item:text-white transition-colors">
-                      <Building2 className="w-4 h-4" />
+                      <Briefcase className="w-4 h-4" />
                     </div>
                     <div>
                       <p className="text-xs font-black text-slate-900 group-hover/item:text-[#002B49]">

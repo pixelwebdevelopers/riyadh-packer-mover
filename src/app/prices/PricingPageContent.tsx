@@ -26,7 +26,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { PRICING_TABLE, ADDON_PRICING, PRICE_FACTORS } from "@/data/pricingData";
 
 export const PricingPageContent: React.FC = () => {
-  const { lang, dir } = useLanguage();
+  const { lang, dir, localePath } = useLanguage();
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const phoneRaw = "966530328860";
   const phoneFormatted = "0530328860";
@@ -72,6 +72,26 @@ export const PricingPageContent: React.FC = () => {
       a: {
         en: "Yes! Simply snap photos or a quick video of your rooms and send them to our WhatsApp desk (+966 53 032 8860). We will evaluate the volume and send you an exact, guaranteed quote within 5 minutes.",
         ar: "نعم بالتأكيد! يمكنك تصوير الغرف والمفروشات بفيديو قصير أو صور وإرسالها إلى رقم الواتساب المباشر (0530328860)، وسيقوم مسؤول الحجوزات بتحديد السعر الدقيق خلال 5 دقائق.",
+      },
+    },
+    {
+      q: {
+        en: "How can I book cheap or affordable movers in Riyadh without risking damage?",
+        ar: "كيف أحصل على نقل عفش رخيص بالرياض مع الحفاظ على سلامة الأثاث؟",
+      },
+      a: {
+        en: "To get the lowest moving rate in Riyadh (from 250–350 SAR for studios/single items), pack small boxes and clothes yourself, book mid-week (Sunday–Wednesday) outside end-of-month rush, and choose a compact 2-ton Wanait or 4.5m closed Dyna.",
+        ar: "للحصول على أرخص سعر نقل عفش بالرياض (يبدأ من 250–350 ريال للاستوديو والقطع المفردة)، قم بتعبئة الملابس والأغراض الشخصية بنفسك، واحجز في منتصف الأسبوع (الأحد–الأربعاء) بعيداً عن ضغط نهاية الشهر.",
+      },
+    },
+    {
+      q: {
+        en: "Do you offer discounted intercity moving rates from Riyadh?",
+        ar: "هل توفرون عروض نقل عفش رخيص من الرياض إلى المدن الأخرى؟",
+      },
+      a: {
+        en: "Yes. Scheduling your move on our daily consolidated runs or return-trip backhaul Dynas between Riyadh and Jeddah, Makkah, Dammam, or Qassim saves up to 25%.",
+        ar: "نعم، نقدم خصومات تصل إلى 25% عبر رحلات العودة اليومية والشحن المشترك الاقتصادي بين الرياض وجدة ومكة والدمام والقصيم.",
       },
     },
   ];
@@ -434,6 +454,110 @@ export const PricingPageContent: React.FC = () => {
               </p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* 4B. Affordable & Budget Moving Packages + 6 Ways to Save (SEO: Cheap/Affordable Movers Riyadh) */}
+      <section className="py-10 px-4 sm:px-6 max-w-6xl mx-auto space-y-10">
+        <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6">
+          <div className="max-w-3xl space-y-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-black">
+              <span>{lang === "ar" ? "باقات اقتصادية مرنة • نقل عفش رخيص بالرياض" : "Budget-Friendly Tiers • Affordable Movers Riyadh"}</span>
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+              {lang === "ar"
+                ? "مقارنة باقات التوفير: كيف تختار أرخص باقة نقل عفش مناسبة لميزانيتك؟"
+                : "Economy vs. Standard vs. Turnkey: Choose the Best-Value Package"}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              {lang === "ar"
+                ? "نوفر خيارات مرنة لمن يبحث عن أرخص شركة نقل عفش بالرياض دون التنازل عن أمان الشاحنة المقفلة أو احترافية الطاقم:"
+                : "Compare our three transparent pricing tiers—whether you need a budget single-room pickup or full white-glove villa relocation:"}
+            </p>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+            <table className="w-full text-start border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#002B49] text-white">
+                  <th className="py-3.5 px-4 text-start font-black">{lang === "ar" ? "الباقة" : "Package Tier"}</th>
+                  <th className="py-3.5 px-4 text-start font-black">{lang === "ar" ? "السعر المبدئي" : "Starting Rate"}</th>
+                  <th className="py-3.5 px-4 text-start font-black">{lang === "ar" ? "ما تشمله" : "Included Scope"}</th>
+                  <th className="py-3.5 px-4 text-start font-black">{lang === "ar" ? "الأنسب لـ" : "Best For"}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200">
+                {(lang === "ar"
+                  ? [
+                      { tier: "الباقة الاقتصادية (توفير)", rate: "250 – 400 ريال", scope: "ونيت مقفل أو دينا 4.5م + سائق وعاملين تحميل", best: "الاستوديوهات، العزاب، أو الكراتين المجهزة مسبقاً" },
+                      { tier: "الباقة القياسية (الأكثر طلباً)", rate: "450 – 950 ريال", scope: "دينا مقفلة + 3–5 عمال + نجار فك وتركيب + تغليف أساسي", best: "شقق غرفتين إلى 3 غرف وعائلات الرياض" },
+                      { tier: "باقة الفلل والكمباوندات الشاملة", rate: "1,500 – 2,800+ ريال", scope: "2–4 دينات جامبو 6م + نجارين مطابخ وايكيا + تغليف 5 طبقات + مكيفات", best: "الفلل والقصور والكمباوندات المغلقة" },
+                    ]
+                  : [
+                      { tier: "Economy Budget Tier", rate: "250 – 400 SAR", scope: "Enclosed Wanait or 4.5m Dyna + driver & 2 loaders", best: "Studios, single items, or self-packed boxes" },
+                      { tier: "Standard Apartment Tier", rate: "450 – 950 SAR", scope: "Closed Dyna + 3–5 crew + carpenter + essential bubble wrap", best: "2–3 bedroom Riyadh apartments" },
+                      { tier: "Turnkey Villa & Compound Tier", rate: "1,500 – 2,800+ SAR", scope: "2–4 Jumbo 6m Dynas + joiners + 5-layer wrap + Split AC tech", best: "Villas, duplexes & gated compounds" },
+                    ]
+                ).map((row, idx) => (
+                  <tr key={idx} className={idx % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                    <td className="py-3.5 px-4 font-bold text-[#002B49]">{row.tier}</td>
+                    <td className="py-3.5 px-4 font-black text-emerald-700">{row.rate}</td>
+                    <td className="py-3.5 px-4 text-slate-700">{row.scope}</td>
+                    <td className="py-3.5 px-4 text-slate-600">{row.best}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* 6 Ways to Lower Your Moving Cost */}
+        <div className="bg-amber-50/70 border border-amber-200 rounded-3xl p-6 sm:p-10 space-y-6">
+          <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
+            {lang === "ar"
+              ? "6 نصائح لتخفيض تكلفة نقل العفش بالرياض بنسبة 15% – 25%"
+              : "6 Proven Ways to Cut Your Riyadh Moving Cost by 15%–25%"}
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+            {(lang === "ar"
+              ? [
+                  { t: "احجز منتصف الأسبوع (الأحد–الأربعاء)", d: "تنخفض تكاليف التشغيل مقارنة بضغط نهاية الأسبوع ونهاية الشهر الهجري والميلادي." },
+                  { t: "عبّئ الملابس والأغراض الشخصية بنفسك", d: "تجهيز حقائب الملابس والأدوات الصغيرة يقلل وقت العمالة وساعات التحميل." },
+                  { t: "استفد من رحلات العودة بين المدن", d: "الحجز على دينات العودة من جدة أو الدمام أو مكة يوفر حتى 25%." },
+                  { t: "أرسل فيديو عبر واتساب للمعاينة", d: "يساعدنا على إرسال مقاس الدينا الدقيق (ونيت أم 4.5م أم 6م) دون دفع فرق شاحنة أكبر." },
+                  { t: "ادمج النجارة وفك المكيفات بطلب واحد", d: "حجز النجار وفني التكييف ضمن باقة النقل أوفر بـ 30% من استقدام فنيين منفصلين." },
+                  { t: "انقل خارج أوقات المنع المروري", d: "التحرك بين 8:30 ص – 3:30 م أو بعد 9:00 م يختصر ساعات الانتظار بالزحام." },
+                ]
+              : [
+                  { t: "Book Mid-Week (Sunday–Wednesday)", d: "Avoid weekend and end-of-month demand spikes for more flexible rates." },
+                  { t: "Self-Pack Clothes & Linens", d: "Packing personal bags ahead of arrival cuts crew hours and carton volume." },
+                  { t: "Use Intercity Return-Trip Slots", d: "Returning Dynas from Jeddah, Makkah, or Dammam save up to 25%." },
+                  { t: "Send a 60-Second WhatsApp Video", d: "Ensures we dispatch the exact truck size (Wanait vs 4.5m vs 6m) with zero waste." },
+                  { t: "Bundle Carpentry & Split AC Transfer", d: "Combining IKEA joiners and AC techs in one booking saves ~30% vs separate visits." },
+                  { t: "Schedule Inside Open Traffic Windows", d: "Moving between 8:30 AM–3:30 PM or after 9:00 PM avoids Riyadh truck-ban delays." },
+                ]
+            ).map((tip, idx) => (
+              <div key={idx} className="bg-white rounded-2xl p-4 border border-amber-200/80 space-y-1">
+                <h3 className="font-black text-[#002B49]">{tip.t}</h3>
+                <p className="text-slate-600 leading-relaxed">{tip.d}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap gap-3 pt-2">
+            <Link href={localePath("/villa-moving-riyadh")} className="px-4 py-2.5 rounded-xl bg-[#002B49] text-white text-xs font-black">
+              {lang === "ar" ? "أسعار نقل عفش الفلل" : "Villa Moving Rates"}
+            </Link>
+            <Link href={localePath("/ikea-kitchen-assembly-riyadh")} className="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-[#002B49] text-xs font-black">
+              {lang === "ar" ? "أسعار تركيب مطابخ ايكيا" : "IKEA & Kitchen Rates"}
+            </Link>
+            <Link href={localePath("/compound-moving-riyadh")} className="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-[#002B49] text-xs font-black">
+              {lang === "ar" ? "أسعار نقل الكمباوندات" : "Compound Moving Rates"}
+            </Link>
+            <Link href={localePath("/moving-checklist-riyadh")} className="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-[#002B49] text-xs font-black">
+              {lang === "ar" ? "أوقات منع الشاحنات بالرياض" : "Riyadh Truck-Ban Hours"}
+            </Link>
+          </div>
         </div>
       </section>
 

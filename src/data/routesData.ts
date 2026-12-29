@@ -1676,4 +1676,804 @@ export const ROUTES_DATA: Record<string, RouteDetail> = {
       },
     ],
   },
+  "riyadh-to-khobar": {
+    slug: "riyadh-to-khobar",
+    name: { en: "Riyadh to Khobar & Dhahran Movers", ar: "نقل عفش من الرياض إلى الخبر والظهران" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Al Khobar, Dhahran & Aramco Compounds", ar: "الخبر، الظهران، والراكه والعزيزية" },
+    distance: "405 km",
+    transitTime: "4 - 5 Hours (Same-Day Morning & Evening Delivery)",
+    priceRange: "850 - 1,800 SAR",
+    metaTitle: {
+      en: "Riyadh to Khobar & Dhahran Movers | Same-Day Aramco & Compound Relocation",
+      ar: "نقل عفش من الرياض الى الخبر والظهران | دينا مقفلة يومياً مع الفك والتركيب",
+    },
+    metaDescription: {
+      en: "Same-day furniture moving from Riyadh to Al Khobar, Dhahran, Al Rakah, and Aziziyah. Closed Dyna trucks, Aramco/compound gate-pass ready, 3-layer moisture-proof packing. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى الخبر والظهران يومياً مع توصيل في نفس اليوم. دينا مقفلة مجهزة ضد رطوبة الخليج، فك وتركيب غرف ايكيا والمطابخ والمكيفات. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Express same-day relocation along Highway 40 from Riyadh to Al Khobar, Dhahran, Al Rakah, Al Aqrabiyah, and Aziziyah residential compounds.",
+      ar: "رحلات نقل عفش يومية وسريعة في نفس اليوم من الرياض إلى الخبر والظهران والراكة والعزيزية وكافة المجمعات السكنية عبر طريق الدمام السريع.",
+    },
+    overview: {
+      en: [
+        "Relocating between Riyadh and Al Khobar or Dhahran is one of the Kingdom's busiest corporate and family corridors, driven by Aramco transfers, KFUPM faculty moves, and coastal villa relocations in Al Rakah, Al Bandariyah, Corniche, and Al Aziziyah.",
+        "Because the trip takes only 4 to 5 hours via Highway 40, we run daily morning departures from Riyadh with same-afternoon unloading and full carpentry reassembly in Khobar and Dhahran—eliminating overnight delays.",
+        "We also operate daily Khobar-to-Riyadh return runs (نقل عفش من الخبر إلى الرياض) with up to 25% backhaul savings and full compound gate-pass coordination.",
+      ],
+      ar: [
+        "يُعد خط الرياض – الخبر والظهران من أكثر المسارات حيوية في المملكة لانتقال موظفي أرامكو والشركات الكبرى والعائلات إلى أحياء الراكة، العقربية، البندرية، الكورنيش، العزيزية، والظهران.",
+        "بفضل قصر المسافة (405 كم – 4 إلى 5 ساعات عبر طريق 40 السريع)، ننفذ النقل والتسليم في نفس اليوم؛ حيث يبدأ الفك والتغليف صباحاً في الرياض ويكتمل التركيب في الخبر أو الظهران قبل المساء.",
+        "كما نوفر رحلات عودة يومية من الخبر والظهران إلى الرياض بخصم يصل إلى 25% على رحلات العودة المحجوزة مسبقاً مع الالتزام الكامل بتصاريح الكمباوندات والمجمعات السكنية.",
+      ],
+    },
+    fleetUsed: {
+      en: "4.5m & 6m High-Roof Enclosed Jumbo Dyna Trucks with moisture-barrier floor liners",
+      ar: "شاحنات دينا جامبو 4.5 و6 متر مقفلة بالكامل ومعزولة ضد رطوبة الخليج العربي",
+    },
+    reverseRoute: {
+      name: { en: "Khobar & Dhahran to Riyadh Moving", ar: "نقل عفش من الخبر والظهران إلى الرياض" },
+      headline: { en: "Daily Return Trucks from Al Khobar & Dhahran to Riyadh", ar: "رحلات عودة يومية من الخبر والظهران إلى الرياض" },
+      description: {
+        en: "Moving from Al Khobar, Dhahran, or Al Aziziyah back to Riyadh? Book our scheduled daily return Dyna slots for up to 25% off standard intercity rates.",
+        ar: "هل تنتقل من الخبر أو الظهران أو الراكة إلى الرياض؟ احجز إحدى رحلات العودة اليومية لدينا واستفد من خصم يصل إلى 25% مع نفس مستوى التغليف والنجارة.",
+      },
+      departureSchedule: { en: "Daily Morning & Afternoon Departures", ar: "رحلات يومية صباحية ومسائية" },
+      discountNotice: { en: "Up to 25% backhaul discount on scheduled Khobar-Riyadh return slots", ar: "خصم يصل إلى 25% على رحلات العودة من الخبر إلى الرياض" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 40 (Riyadh – Dammam – Dhahran – Al Khobar Expressway)", ar: "طريق 40 السريع (الرياض – أم الجماجم/العضيلية – الظهران – الخبر)" },
+      checkpoints: { en: "Al Janadriyah Gate, Sa'ad Station, Khurais Weighbridge, Abqaiq Junction, Dhahran Entry", ar: "بوابة الجنادرية، محطة سعد، مفرق خريص، مفرق بقيق، ومدخل الظهران والخبر" },
+      climateProtection: {
+        en: "Dual desert-heat insulation across the Dahna sands combined with airtight moisture-barrier shrink wrap for Khobar's coastal humidity.",
+        ar: "عزل مزدوج يحمي الأثاث من حرارة صحراء الدهناء ثم من الرطوبة الساحلية العالية على كورنيش الخبر والعزيزية.",
+      },
+      weighStationCompliance: {
+        en: "Full TGA Bayan waybill issuance, axle-load compliance, and Saudi Aramco / compound gate-pass documentation.",
+        ar: "وثيقة نقل إلكترونية (بيان) معتمدة من الهيئة العامة للنقل مع تجهيز بيانات السائقين لتصاريح دخول المجمعات السكنية.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Same-Day Riyadh-to-Khobar Delivery", ar: "تسليم وتركيب في نفس اليوم" },
+        desc: {
+          en: "Load in Riyadh at 7:00 AM and sleep in your fully assembled bedrooms in Al Khobar or Dhahran the very same evening.",
+          ar: "تحميل صباحي بالرياض وتسليم وإعادة تركيب كاملة لغرف النوم والمطابخ في الخبر أو الظهران مساء نفس اليوم.",
+        },
+      },
+      {
+        title: { en: "Compound & Aramco Gate-Pass Ready", ar: "تجهيز تصاريح الكمباوندات والظهران" },
+        desc: {
+          en: "We provide iqama, license, and truck plate details 24 hours ahead for smooth access to Dhahran and Khobar gated compounds.",
+          ar: "نزودك ببيانات الشاحنة والفنيين مسبقاً لتسهيل استخراج تصاريح الدخول إلى المجمعات السكنية المغلقة بالظهران والراكة.",
+        },
+      },
+      {
+        title: { en: "Humidity-Sealed Coastal Wrapping", ar: "تغليف عازل للرطوبة الساحلية" },
+        desc: {
+          en: "Stretch-film and silica moisture protection keeps wood veneers, electronics, and mattresses dry along the Gulf coast.",
+          ar: "تغليف شرنك محكم الإغلاق يحمي الأخشاب والإلكترونيات والمراتب من رطوبة الساحل الشرقي.",
+        },
+      },
+      {
+        title: { en: "IKEA & Split AC Specialists", ar: "فنيو ايكيا ومكيفات سبليت" },
+        desc: {
+          en: "Complete dismantling and re-anchoring of IKEA PAX wardrobes, kitchens, and Freon-safe Split AC units.",
+          ar: "فك وتركيب دواليب ايكيا والمطابخ ومكيفات السبليت مع حبس الفريون وإعادة التشغيل باحترافية.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Instant Quote & Compound Scheduling", ar: "تسعير فوري وتنسيق التصاريح" },
+        desc: {
+          en: "Share your Riyadh and Khobar districts via WhatsApp to receive a fixed SAR quote and gate-pass truck details.",
+          ar: "أرسل تفاصيل الأثاث والحي بالرياض والخبر عبر واتساب لتحصل على سعر ثابت وبيانات الشاحنة للتصريح.",
+        },
+      },
+      {
+        step: "02",
+        title: { en: "Morning Packing & Disassembly in Riyadh", ar: "فك وتغليف صباحي في الرياض" },
+        desc: {
+          en: "Our carpenters dismantle beds, wardrobes, and ACs while packers wrap fragile items in 3-layer bubble & carton boxes.",
+          ar: "فك الغرف والمكيفات صباحاً وتغليف الزجاج والشاشات بـ 3 طبقات حماية.",
+        },
+      },
+      {
+        step: "03",
+        title: { en: "4.5-Hour Direct Highway 40 Transit", ar: "انطلاق مباشر عبر طريق 40 السريع" },
+        desc: {
+          en: "Non-stop transit in a dedicated closed Dyna with GPS updates and cargo ratchet strapping.",
+          ar: "رحلة مباشرة لمدة 4–5 ساعات بدينا مقفلة ومثبتة بأحزمة أمان داخلية.",
+        },
+      },
+      {
+        step: "04",
+        title: { en: "Same-Evening Unloading & Assembly", ar: "تفريغ وتركيب كامل بالخبر والظهران" },
+        desc: {
+          en: "Everything is placed in its designated room, reassembled, leveled, and checked before final sign-off.",
+          ar: "ترتيب الغرف وإعادة تركيب الأثاث والمكيفات في الخبر والظهران والتسليم الجاهز للسكن.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving furniture from Riyadh to Al Khobar cost?", ar: "كم تكلفة نقل العفش من الرياض إلى الخبر والظهران؟" },
+        a: {
+          en: "Riyadh to Khobar moving starts at 850–1,150 SAR for studios and 1–2 bedroom apartments, and 1,250–1,800 SAR for 3-bedroom homes or villas.",
+          ar: "تبدأ الأسعار من 850 إلى 1,150 ريال للشقق الصغيرة والمتوسطة، ومن 1,250 إلى 1,800 ريال للشقق الكبيرة والفلل حسب حجم الأثاث.",
+        },
+      },
+      {
+        q: { en: "Can you complete a Riyadh to Khobar move in one day?", ar: "هل يمكن نقل العفش من الرياض إلى الخبر وتركيبه في نفس اليوم؟" },
+        a: {
+          en: "Yes. With a 7:00 AM start in Riyadh and a 4–5 hour drive on Highway 40, we regularly complete unloading and assembly in Khobar or Dhahran by evening.",
+          ar: "نعم، عند البدء صباحاً بالرياض نصل الخبر خلال 4–5 ساعات ويتم التفريغ والتركيب بالكامل في مساء نفس اليوم.",
+        },
+      },
+      {
+        q: { en: "Do you handle gated compounds in Dhahran and Al Rakah?", ar: "هل تخدمون المجمعات السكنية والكمباوندات في الظهران والراكة؟" },
+        a: {
+          en: "Yes, we supply all driver and vehicle documents in advance to comply with Aramco, Dhahran, and Khobar compound gate-pass rules.",
+          ar: "نعم، نوفر كافة مستندات السائق والشاحنة مسبقاً لإصدار تصاريح دخول كمباوندات الظهران والراكة والعزيزية بسهولة.",
+        },
+      },
+      {
+        q: { en: "Do you also move from Al Khobar back to Riyadh?", ar: "هل تتوفر دينا نقل عفش من الخبر إلى الرياض؟" },
+        a: {
+          en: "Yes, we run daily return trips from Khobar and Dhahran to Riyadh with up to 25% backhaul discounts.",
+          ar: "نعم، لدينا رحلات عودة يومية من الخبر والظهران إلى الرياض بخصم يصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "Is my furniture protected against Gulf coastal humidity?", ar: "كيف تحمون الأثاث من الرطوبة والحرارة أثناء السفر للخبر؟" },
+        a: {
+          en: "We use closed aluminum-body Dyna trucks plus multi-layer bubble wrap and moisture-resistant stretch film to seal wood and fabric.",
+          ar: "نستخدم شاحنات دينا مقفلة معزولة مع تغليف فقاعات وشرنك عازل للرطوبة والحرارة طوال الرحلة.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-hofuf": {
+    slug: "riyadh-to-hofuf",
+    name: { en: "Riyadh to Hofuf & Al-Ahsa Movers", ar: "نقل عفش من الرياض إلى الأحساء والهفوف" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Al Hofuf, Al Mubarraz & Al-Ahsa", ar: "الهفوف، المبرز، واحة الأحساء" },
+    distance: "320 km",
+    transitTime: "3.5 - 4.5 Hours (Same-Day Turnkey Delivery)",
+    priceRange: "750 - 1,600 SAR",
+    metaTitle: {
+      en: "Riyadh to Hofuf & Al-Ahsa Movers | Same-Day Furniture Shifting & Packing",
+      ar: "نقل عفش من الرياض الى الاحساء والهفوف | دينا مقفلة سريعة مع الفك والتركيب",
+    },
+    metaDescription: {
+      en: "Fast same-day furniture moving from Riyadh to Al Hofuf, Al Mubarraz, and Al-Ahsa Oasis. Closed Dyna trucks, full carpentry, Split AC transfer, and return trips from 750 SAR. Call 0530328860.",
+      ar: "أفضل شركة نقل عفش من الرياض الى الاحساء والهفوف والمبرز بأسعار تبدأ من 750 ريال. دينا مقفلة، توصيل نفس اليوم عبر طريق خريص، فك وتركيب شامل وضمان 100%. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Direct 3.5-hour express relocation from Riyadh to Al Hofuf, Al Mubarraz, King Faisal University housing, and Al-Ahsa villages via Khurais Road.",
+      ar: "نقل عفش سريع ومباشر في نفس اليوم من الرياض إلى الهفوف والمبرز وكافة مدن وقرى الأحساء عبر طريق خريص – الأحساء خلال 3.5 إلى 4.5 ساعات.",
+    },
+    overview: {
+      en: [
+        "At just 320 km east of the capital via the Riyadh–Khurais–Al-Ahsa Highway, Al Hofuf and Al Mubarraz enjoy one of the fastest intercity moving turnarounds from Riyadh.",
+        "Whether you are relocating family homes near King Faisal University, Aramco Udhailiyah/Abqaiq residential areas, Al Sulaimaniyah, or Al Khalidiyah in Al Hofuf, our crew packs in Riyadh in the morning and completes full unloading and furniture reassembly in Al-Ahsa the same day.",
+        "We also run frequent return trips from Al-Ahsa and Al Hofuf to Riyadh (نقل عفش من الأحساء والهفوف إلى الرياض) with up to 25% backhaul savings.",
+      ],
+      ar: [
+        "تُعد المسافة القصيرة بين الرياض والأحساء (320 كم عبر طريق خريص السريع) ميزة كبيرة تتيح إتمام نقل العفش من الرياض إلى الهفوف والمبرز في نفس اليوم دون أي تأخير.",
+        "نخدم كافة أحياء الهفوف والمبرز (السلمانية، الخالدية، محاسن، البندرية، الراشدية، القرى الشرقية، وسكن جامعة الملك فيصل)، بالإضافة إلى سكن موظفي أرامكو بالعضيلية وبقيق.",
+        "نوفر كذلك رحلات عودة يومية وشبه يومية من الأحساء والهفوف إلى الرياض بخصومات تصل إلى 25% على الدينا الراجعة مع نفس طاقم النجارة والتغليف.",
+      ],
+    },
+    fleetUsed: {
+      en: "4.5m & 6m Enclosed Dyna Trucks equipped for Khurais–Al-Ahsa desert highway transit",
+      ar: "شاحنات دينا مقفلة 4.5 و6 متر مجهزة بالكامل لخط الرياض – خريص – الأحساء",
+    },
+    reverseRoute: {
+      name: { en: "Hofuf & Al-Ahsa to Riyadh Moving", ar: "نقل عفش من الأحساء والهفوف إلى الرياض" },
+      headline: { en: "Frequent Return Trips from Al Hofuf & Al Mubarraz to Riyadh", ar: "رحلات عودة منتظمة من الهفوف والمبرز إلى الرياض" },
+      description: {
+        en: "Relocating from Al-Ahsa, Al Hofuf, or Al Mubarraz to Riyadh? Reserve our returning enclosed Dyna trucks at up to 25% discounted rates.",
+        ar: "هل تنقل عفشك من الأحساء أو الهفوف أو المبرز إلى الرياض؟ استفد من رحلات العودة المنتظمة لدينا بخصم يصل إلى 25% مع فك وتغليف وتركيب كامل.",
+      },
+      departureSchedule: { en: "Daily & Next-Day Morning Slots", ar: "رحلات يومية منتظمة صباحاً ومساءً" },
+      discountNotice: { en: "Up to 25% backhaul discount on Hofuf-to-Riyadh return runs", ar: "خصم يصل إلى 25% على رحلات العودة من الأحساء إلى الرياض" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 522 / Khurais – Al-Ahsa – Hofuf Expressway", ar: "طريق خريص – الأحساء السريع (طريق 522 / 40)" },
+      checkpoints: { en: "East Riyadh Exit, Khurais Oasis Junction, Udhailiyah Turnoff, Al Hofuf Western Gate", ar: "مخرج شرق الرياض، محطة خريص، مفرق العضيلية، ومدخل الهفوف الغربي" },
+      climateProtection: {
+        en: "Dust-sealed rubber door gaskets and UV-insulated cargo walls protect furniture from blowing sand across the Khurais desert stretch.",
+        ar: "أبواب دينا محكمة العزل ضد الغبار والرمال الصحراوية على امتداد طريق خريص – الأحساء.",
+      },
+      weighStationCompliance: {
+        en: "Full TGA Bayan electronic waybill and highway axle-weight compliance.",
+        ar: "وثيقة نقل إلكترونية عبر منصة بيان والتزام تام بأوزان الهيئة العامة للنقل.",
+      },
+    },
+    features: [
+      {
+        title: { en: "3.5-Hour Fast Same-Day Turnaround", ar: "وصول وتركيب خلال نفس اليوم" },
+        desc: {
+          en: "Shortest major Eastern corridor: load in Riyadh and finish reassembly in Hofuf or Al Mubarraz before nightfall.",
+          ar: "أقصر مسار سريع للمنطقة الشرقية؛ تحميل من الرياض وإتمام التركيب في الهفوف أو المبرز قبل المساء.",
+        },
+      },
+      {
+        title: { en: "Dust-Proof Desert Highway Sealing", ar: "حماية كاملة من غبار طريق خريص" },
+        desc: {
+          en: "Sealed cargo doors plus stretch-wrapped upholstery keep sofas, mattresses, and carpets spotless.",
+          ar: "صناديق مقفلة وتغليف شرنك يحمي الكنب والمجالس والمراتب من أتربة الطريق الصحراوي.",
+        },
+      },
+      {
+        title: { en: "Full Carpentry & Kitchen Setup", ar: "فك وتركيب غرف النوم والمطابخ" },
+        desc: {
+          en: "Master carpenters handle bedrooms, IKEA PAX, dining tables, and wall-mounted TVs and curtains.",
+          ar: "نجارون محترفون لفك وتركيب غرف النوم وايكيا والمطابخ والشاشات والستائر.",
+        },
+      },
+      {
+        title: { en: "Al-Ahsa Villages & Abqaiq Coverage", ar: "تغطية شاملة للهفوف والمبرز والقرى" },
+        desc: {
+          en: "Door-to-door delivery across Al Hofuf, Al Mubarraz, Al Oyoun, Al Jafr, and Abqaiq residential compounds.",
+          ar: "توصيل مباشر للهفوف والمبرز والعيون والجفر والعضيلية وبقيق دون رسوم إضافية.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Quick WhatsApp Assessment", ar: "معاينة وتسعير سريع عبر واتساب" },
+        desc: {
+          en: "Send room count or photos to lock in your fixed Riyadh-to-Hofuf moving price.",
+          ar: "أرسل قائمة الغرف أو صوراً سريعة عبر واتساب للحصول على سعر ثابت ومضمون.",
+        },
+      },
+      {
+        step: "02",
+        title: { en: "Disassembly & 3-Layer Packing", ar: "فك الأثاث والتغليف الثلاثي" },
+        desc: {
+          en: "Furniture is dismantled, labeled, wrapped in bubble wrap/blankets, and loaded securely.",
+          ar: "فك الغرف وترقيم القطع وتغليفها بالفقاعات والبطانيات والكراتين المقواة.",
+        },
+      },
+      {
+        step: "03",
+        title: { en: "Direct Khurais Highway Transit", ar: "رحلة مباشرة عبر طريق خريص" },
+        desc: {
+          en: "3.5 to 4.5-hour direct run straight to your Al Hofuf or Al Mubarraz address.",
+          ar: "رحلة مباشرة تستغرق 3.5 إلى 4.5 ساعات إلى باب منزلك في الأحساء.",
+        },
+      },
+      {
+        step: "04",
+        title: { en: "Room Placement & Reassembly", ar: "التركيب والترتيب في المنزل الجديد" },
+        desc: {
+          en: "Complete reassembly of beds, wardrobes, kitchens, and ACs ready for immediate living.",
+          ar: "تركيب الغرف والمطابخ والمكيفات وتسليم المنزل جاهزاً للسكن.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Al Hofuf / Al-Ahsa cost?", ar: "كم سعر نقل العفش من الرياض إلى الأحساء والهفوف؟" },
+        a: {
+          en: "Prices start from 750–1,050 SAR for small apartments and 1,150–1,600 SAR for 3-bedroom homes or villas.",
+          ar: "تبدأ الأسعار من 750 إلى 1,050 ريال للشقق الصغيرة، ومن 1,150 إلى 1,600 ريال للشقق الكبيرة والفلل.",
+        },
+      },
+      {
+        q: { en: "How long does it take to move from Riyadh to Hofuf?", ar: "كم ساعة تستغرق دينا نقل العفش من الرياض إلى الهفوف؟" },
+        a: {
+          en: "Driving time via Khurais Road is 3.5 to 4.5 hours, enabling same-day pickup and delivery.",
+          ar: "تستغرق الرحلة 3.5 إلى 4.5 ساعات عبر طريق خريص، مما يتيح النقل والتركيب في نفس اليوم.",
+        },
+      },
+      {
+        q: { en: "Do you cover Al Mubarraz and King Faisal University areas?", ar: "هل تغطون المبرز وسكن جامعة الملك فيصل بالهفوف؟" },
+        a: {
+          en: "Yes, we deliver door-to-door to all neighborhoods in Al Hofuf, Al Mubarraz, Al-Ahsa villages, and Abqaiq.",
+          ar: "نعم، نغطي الهفوف والمبرز وسكن جامعة الملك فيصل وكافة قرى الأحساء وبقيق.",
+        },
+      },
+      {
+        q: { en: "Can I book a return move from Al-Ahsa to Riyadh?", ar: "هل يوجد نقل عفش من الأحساء والهفوف إلى الرياض؟" },
+        a: {
+          en: "Yes, our returning Dyna trucks run regularly from Al-Ahsa to Riyadh with up to 25% off.",
+          ar: "نعم، نوفر رحلات عودة منتظمة من الهفوف والمبرز إلى الرياض بخصم يصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "Is packing material included in the Riyadh to Hofuf quote?", ar: "هل يشمل السعر الكراتين والتغليف والفك والتركيب؟" },
+        a: {
+          en: "Our turnkey package includes disassembly, bubble/stretch wrapping, cartons, transport, and full reassembly.",
+          ar: "نعم، الباقة الشاملة تتضمن الفك والتغليف بالفقاعات والشرنك والكراتين والنقل وإعادة التركيب.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-yanbu": {
+    slug: "riyadh-to-yanbu",
+    name: { en: "Riyadh to Yanbu Movers", ar: "نقل عفش من الرياض إلى ينبع الصناعية وينبع البحر" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Yanbu Al Sinaiyah & Yanbu Al Bahr", ar: "ينبع الصناعية (الهيئة الملكية) وينبع البحر" },
+    distance: "960 km",
+    transitTime: "10 - 13 Hours (Overnight / Next-Day Door-to-Door)",
+    priceRange: "1,450 - 2,850 SAR",
+    metaTitle: {
+      en: "Riyadh to Yanbu Movers | Royal Commission Industrial & Red Sea Relocation",
+      ar: "نقل عفش من الرياض الى ينبع | دينا مقفلة لينبع الصناعية والهيئة الملكية",
+    },
+    metaDescription: {
+      en: "Dedicated furniture moving from Riyadh to Yanbu Al Sinaiyah (Royal Commission) and Yanbu Al Bahr. Closed Dyna trucks, SABIC/Aramco housing ready, full packing & assembly. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى ينبع الصناعية (الهيئة الملكية) وينبع البحر. دينا مقفلة مجهزة، تغليف حراري ورطوبي، فك وتركيب غرف ايكيا والمطابخ، ورحلات عودة بخصم 25%. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Direct long-haul relocation from Riyadh to Yanbu Al Sinaiyah (Royal Commission residential districts) and Yanbu Al Bahr via Qassim–Madinah Expressway.",
+      ar: "رحلات نقل أثاث مباشرة ومؤمنة من الرياض إلى أحياء الهيئة الملكية بينبع الصناعية وينبع البحر عبر طريق القصيم – المدينة السريع مع تغليف مقاوم للرطوبة البحرية.",
+    },
+    overview: {
+      en: [
+        "Moving from Riyadh to Yanbu—whether for Royal Commission, SABIC, YASREF, SAMREF, or Red Sea port engineering postings—requires reliable 960 km long-haul logistics and strict delivery punctuality.",
+        "Our enclosed Dyna trucks travel northwest via Highway 65 (Al Qassim) and Highway 60 (Madinah) straight into Yanbu Al Sinaiyah (Al Nakheel, Al Rawdah, Al Subh, Al Areeq, Al Jabriyah) and Yanbu Al Bahr.",
+        "We also run scheduled return trips from Yanbu to Riyadh (نقل عفش من ينبع إلى الرياض) offering up to 25% backhaul savings for corporate and family moves.",
+      ],
+      ar: [
+        "يخدم خط الرياض – ينبع المئات من مهندسي وموظفي الهيئة الملكية وسابك وأرامكو وياسرف وميناء ينبع، حيث تتطلب مسافة 960 كم تجهيزاً خاصاً وتغليفاً محكماً لحماية الأثاث طوال خط السفر.",
+        "تنطلق شاحناتنا المقفلة عبر طريق القصيم – المدينة السريع ثم طريق ينبع مباشرة إلى أحياء ينبع الصناعية (النخيل، الروضة، الصبح، الجابرية، العريق) وينبع البحر، مع فك وتركيب كامل عند الوصول.",
+        "كما نوفر رحلات عودة مجدولة: نقل عفش من ينبع إلى الرياض بخصومات تصل إلى 25% على رحلات العودة المحجوزة مسبقاً.",
+      ],
+    },
+    fleetUsed: {
+      en: "High-Roof 4.5m & 6m Insulated Jumbo Dyna Trucks with heavy cargo tie-down tracks",
+      ar: "شاحنات دينا جامبو 4.5 و6 متر مقفلة ومعزولة مع قضبان تثبيت وأحزمة أمان",
+    },
+    reverseRoute: {
+      name: { en: "Yanbu to Riyadh Moving", ar: "نقل عفش من ينبع إلى الرياض" },
+      headline: { en: "Scheduled Return Trips from Yanbu to Riyadh", ar: "رحلات عودة منتظمة من ينبع الصناعية والبحر إلى الرياض" },
+      description: {
+        en: "Moving from Yanbu Al Sinaiyah or Yanbu Al Bahr back to Riyadh? Book our empty returning Dyna trucks at up to 25% below standard rates.",
+        ar: "هل تنتقل من ينبع الصناعية أو ينبع البحر إلى الرياض؟ استفد من رحلات العودة المتكررة بخصم يصل إلى 25% مع فك وتغليف وتركيب شامل.",
+      },
+      departureSchedule: { en: "3 Weekly Scheduled Departures", ar: "3 رحلات مجدولة أسبوعياً" },
+      discountNotice: { en: "Up to 25% backhaul discount on Yanbu-Riyadh return slots", ar: "خصم يصل إلى 25% على رحلات العودة من ينبع إلى الرياض" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 65 (Riyadh–Qassim) → Highway 60 (Qassim–Madinah) → Highway 328 (Madinah–Yanbu)", ar: "طريق 65 (الرياض – القصيم) ثم طريق 60 (القصيم – المدينة) ثم طريق ينبع السريع" },
+      checkpoints: { en: "Al Majma'ah, Buraidah Weigh Station, Al Henakiyah, Madinah Ring Gate, Yanbu Industrial Entry", ar: "نقطة المجمعة، ميزان بريدة، الحناكية، مدخل المدينة المنورة، وبوابة ينبع الصناعية" },
+      climateProtection: {
+        en: "Thermal cargo insulation across the Najd desert transitioning to moisture-sealed stretch wrap for Red Sea coastal humidity in Yanbu.",
+        ar: "عزل حراري ضد حرارة نجد والمدينة المنورة، مع تغليف شرنك مقاوم لرطوبة البحر الأحمر في ينبع.",
+      },
+      weighStationCompliance: {
+        en: "100% TGA Bayan waybill compliance and Royal Commission residential entry coordination.",
+        ar: "وثيقة نقل إلكترونية عبر منصة بيان وتنسيق مسبق لدخول أحياء الهيئة الملكية بينبع الصناعية.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Royal Commission & SABIC Housing Ready", ar: "خبرة في أحياء الهيئة الملكية وسابك" },
+        desc: {
+          en: "Familiar with Yanbu Al Sinaiyah residential compound layouts, elevator rules, and scheduled delivery windows.",
+          ar: "خبرة كاملة في مداخل وأنظمة سكن الهيئة الملكية بينبع الصناعية ومجمعات سابك وأرامكو.",
+        },
+      },
+      {
+        title: { en: "960 km Vibration-Free Cargo Strapping", ar: "تثبيت احترافي لمسافة 960 كم" },
+        desc: {
+          en: "Heavy ratchet straps, corner guards, and quilted blankets prevent shifting across the Qassim–Madinah–Yanbu expressway.",
+          ar: "أحزمة شد قوية وبطانيات مبطنة وزوايا كرتونية تمنع احتكاك الأثاث طوال الرحلة.",
+        },
+      },
+      {
+        title: { en: "Moisture-Barrier Red Sea Wrapping", ar: "تغليف مقاوم لرطوبة البحر الأحمر" },
+        desc: {
+          en: "Protects solid wood, MDF/IKEA furniture, and appliances from coastal humidity upon arrival in Yanbu.",
+          ar: "يحمي الأخشاب وأثاث ايكيا والأجهزة الكهربائية من الرطوبة الساحلية في ينبع.",
+        },
+      },
+      {
+        title: { en: "Complete Assembly & AC Transfer", ar: "فك وتركيب شامل ومكيفات" },
+        desc: {
+          en: "Our crew dismantles bedrooms, kitchens, and Split ACs in Riyadh and reassembles everything in Yanbu.",
+          ar: "فك غرف النوم والمطابخ ومكيفات السبليت بالرياض وإعادة تركيبها وتشغيلها في ينبع.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Route & Inventory Quote", ar: "حصر الأثاث وتسعير الرحلة" },
+        desc: {
+          en: "Confirm your Yanbu district (Industrial vs. Al Bahr) and inventory for an all-inclusive SAR quote.",
+          ar: "حدد موقعك في ينبع الصناعية أو ينبع البحر وحجم الأثاث لتحديد السعر النهائي.",
+        },
+      },
+      {
+        step: "02",
+        title: { en: "3-Layer Packing & Disassembly", ar: "الفك والتغليف الثلاثي بالرياض" },
+        desc: {
+          en: "Carpenters dismantle large items while packers wrap fragile glassware and electronics for 960 km transit.",
+          ar: "فك الغرف وتغليف الزجاج والشاشات بـ 3 طبقات حماية لتحمل خط السفر الطويل.",
+        },
+      },
+      {
+        step: "03",
+        title: { en: "Express Overnight Highway Transit", ar: "انطلاق مباشر عبر القصيم والمدينة" },
+        desc: {
+          en: "10 to 13-hour direct transit in a closed Jumbo Dyna with Bayan waybill tracking.",
+          ar: "رحلة مباشرة لمدة 10–13 ساعة بدينا مقفلة ومؤمنة بوصول صباح اليوم التالي.",
+        },
+      },
+      {
+        step: "04",
+        title: { en: "Unloading & Full Setup in Yanbu", ar: "التفريغ والتركيب الكامل في ينبع" },
+        desc: {
+          en: "Full placement, bedroom/kitchen reassembly, and cleanup at your new Yanbu residence.",
+          ar: "ترتيب الأثاث وإعادة تركيب الغرف والمطابخ وتسليم المنزل جاهزاً.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Yanbu cost?", ar: "كم تكلفة نقل العفش من الرياض إلى ينبع؟" },
+        a: {
+          en: "Dedicated Dyna moves from Riyadh to Yanbu range from 1,450–1,950 SAR for apartments and 2,100–2,850 SAR for larger 3–4 bedroom homes or villas.",
+          ar: "تتراوح الأسعار بين 1,450 و1,950 ريال للشقق، ومن 2,100 إلى 2,850 ريال للشقق الكبيرة والفلل حسب حجم الأثاث.",
+        },
+      },
+      {
+        q: { en: "Do you deliver to Yanbu Al Sinaiyah (Royal Commission) compounds?", ar: "هل توصلون إلى أحياء الهيئة الملكية بينبع الصناعية؟" },
+        a: {
+          en: "Yes, we deliver directly to all Royal Commission neighborhoods (Al Nakheel, Al Rawdah, Al Subh, Al Areeq) as well as Yanbu Al Bahr.",
+          ar: "نعم، نغطي جميع أحياء الهيئة الملكية بينبع الصناعية (النخيل، الروضة، الصبح، العريق) بالإضافة إلى ينبع البحر.",
+        },
+      },
+      {
+        q: { en: "How long does the Riyadh to Yanbu transit take?", ar: "كم تستغرق مدة نقل العفش من الرياض إلى ينبع؟" },
+        a: {
+          en: "Highway transit takes 10 to 13 hours via Qassim and Madinah, with next-morning unloading and assembly in Yanbu.",
+          ar: "تستغرق الرحلة من 10 إلى 13 ساعة عبر طريق القصيم – المدينة، مع التفريغ والتركيب صباح اليوم التالي.",
+        },
+      },
+      {
+        q: { en: "Can I book a return move from Yanbu to Riyadh?", ar: "هل تتوفر دينا نقل عفش من ينبع إلى الرياض؟" },
+        a: {
+          en: "Yes, we operate regular return trips from Yanbu to Riyadh with up to 25% backhaul discounts.",
+          ar: "نعم، نوفر رحلات عودة منتظمة من ينبع إلى الرياض بخصم يصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "Do you offer shared/consolidated loads to Yanbu for small rooms?", ar: "هل يمكن شحن غرفة واحدة أو أغراض جزئية من الرياض إلى ينبع؟" },
+        a: {
+          en: "Yes, we offer budget consolidated/shared space on our weekly Riyadh–Madinah–Yanbu trucks for single rooms or boxes.",
+          ar: "نعم، نوفر شحناً جزئياً ومشتركاً بأسعار اقتصادية للغرف المفردة والكراتين المتجهة إلى ينبع.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-jazan": {
+    slug: "riyadh-to-jazan",
+    name: { en: "Riyadh to Jazan Movers", ar: "نقل عفش من الرياض إلى جازان وصبيا وأبو عريش" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Jazan, Sabya, Abu Arish & Jazan Economic City", ar: "جازان، صبيا، أبو عريش، ومدينة جازان الاقتصادية" },
+    distance: "1,150 km",
+    transitTime: "13 - 16 Hours (Long-Haul Southern Express)",
+    priceRange: "1,750 - 3,300 SAR",
+    metaTitle: {
+      en: "Riyadh to Jazan Movers | Long-Haul Southern Express & Return Trips",
+      ar: "نقل عفش من الرياض الى جازان | دينا مقفلة إلى جازان وصبيا وأبو عريش",
+    },
+    metaDescription: {
+      en: "Reliable furniture moving from Riyadh to Jazan, Sabya, Abu Arish, and Jazan Economic City. Closed insulated Dyna trucks, 3-layer coastal humidity wrapping, full assembly. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى جازان وصبيا وأبو عريش ومدينة جازان الاقتصادية. دينا مقفلة مجهزة لعقبات الجنوب ورطوبة الساحل، فك وتركيب شامل وضمان 100%. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Specialized 1,150 km southern corridor logistics from Riyadh to Jazan, Sabya, Abu Arish, Samtah, and Jazan Economic City with reinforced mountain & coastal protection.",
+      ar: "نقل عفش متخصص وآمن لمسافة 1,150 كم من الرياض إلى جازان وصبيا وأبو عريش وصامطة ومدينة جازان الاقتصادية مع عزل ضد حرارة الطريق ورطوبة الساحل.",
+    },
+    overview: {
+      en: [
+        "Transporting household furniture 1,150 km south from Riyadh to Jazan requires experienced mountain-pass drivers, high-torque enclosed Dyna trucks, and moisture-barrier packaging suited for both the Asir escarpment and Jazan's tropical Red Sea humidity.",
+        "We deliver door-to-door across Jazan city, Sabya, Abu Arish, Samtah, Al Darb, and Jazan Economic City (Baish), handling full disassembly in Riyadh and complete reassembly at your southern destination.",
+        "Our scheduled Jazan-to-Riyadh return fleet (نقل عفش من جازان إلى الرياض) also provides up to 25% off for residents relocating back to the capital.",
+      ],
+      ar: [
+        "يتطلب نقل العفش من الرياض إلى جازان (1,150 كم) شاحنات دينا قوية ومقفلة وسائقين ذوي خبرة عالية في مسارات الجنوب والمنحدرات الجبلية وصولاً إلى الساحل الجنوبي.",
+        "نقدم خدمات توصيل مباشرة من الباب إلى الباب لكافة أحياء جازان، صبيا، أبو عريش، صامطة، الدرب، ومدينة جازان الاقتصادية ببيش، مع فك وتركيب غرف النوم والمطابخ والمكيفات.",
+        "كما نسيّر رحلات عودة منتظمة: نقل عفش من جازان إلى الرياض بخصومات تصل إلى 25% على رحلات العودة المحجوزة مسبقاً.",
+      ],
+    },
+    fleetUsed: {
+      en: "Heavy-Duty 6m High-Roof Closed Jumbo Dynas with dual-lock cargo strapping",
+      ar: "شاحنات دينا جامبو 6 متر مقفلة ومجهزة لقوة السحب الجبلي وتثبيت الحمولة المزدوج",
+    },
+    reverseRoute: {
+      name: { en: "Jazan to Riyadh Moving", ar: "نقل عفش من جازان إلى الرياض" },
+      headline: { en: "Scheduled Return Trips from Jazan & Sabya to Riyadh", ar: "رحلات عودة منتظمة من جازان وصبيا إلى الرياض" },
+      description: {
+        en: "Moving from Jazan, Sabya, or Abu Arish to Riyadh? Book our scheduled returning Dyna trucks at up to 25% discounted backhaul rates.",
+        ar: "هل تنتقل من جازان أو صبيا أو أبو عريش إلى الرياض؟ استفد من رحلات العودة المنتظمة لدينا بخصم يصل إلى 25% مع الفك والتركيب.",
+      },
+      departureSchedule: { en: "Weekly & Bi-Weekly Southern Return Departures", ar: "رحلات عودة أسبوعية منتظمة من الجنوب" },
+      discountNotice: { en: "Up to 25% backhaul discount on Jazan-Riyadh return slots", ar: "خصم يصل إلى 25% على رحلات العودة من جازان إلى الرياض" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 10 / Southern Corridor (Riyadh – Wadi Al-Dawasir – Abha – Ad-Darb – Jazan)", ar: "طريق الجنوب السريع (الرياض – وادي الدواسر – أبها/الدرب – جازان)" },
+      checkpoints: { en: "Al Kharj, Al Aflaj, Wadi Al-Dawasir, Khamis Mushait, Ad-Darb Descent, Jazan Gate", ar: "نقطة الخرج، الأفلاج، وادي الدواسر، خميس مشيط، عقبة الدرب، ومدخل جازان" },
+      climateProtection: {
+        en: "Extreme-heat insulation across Wadi Al-Dawasir desert followed by high-humidity stretch-film sealing for Jazan's coastal climate.",
+        ar: "عزل حراري فائق لعبور صحراء وادي الدواسر، ثم تغليف شرنك مانع للرطوبة العالية بساحل جازان.",
+      },
+      weighStationCompliance: {
+        en: "Full TGA Bayan documentation and safe-axle braking inspections prior to the Ad-Darb descent.",
+        ar: "وثيقة نقل إلكترونية (بيان) وفحص فني كامل للمكابح والأوزان قبل نزول عقبة الدرب.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Mountain & Coastal Climate Protection", ar: "حماية مزدوجة للجبال والرطوبة الساحلية" },
+        desc: {
+          en: "3-layer bubble wrap, blankets, and airtight stretch film protect wood and electronics across 1,150 km.",
+          ar: "تغليف 3 طبقات وشرنك عازل يحمي الأثاث من حرارة الصحراء ورطوبة جازان الساحلية.",
+        },
+      },
+      {
+        title: { en: "Jazan, Sabya, Abu Arish & Baish Coverage", ar: "تغطية جازان وصبيا وأبو عريش وبيش" },
+        desc: {
+          en: "Direct delivery to every city and economic zone in Jazan Province without third-party transfers.",
+          ar: "توصيل مباشر دون تبديل شاحنات إلى جازان وصبيا وأبو عريش وصامطة ومدينة جازان الاقتصادية.",
+        },
+      },
+      {
+        title: { en: "Full Carpentry & AC Reassembly", ar: "فك وتركيب شامل للغرف والمكيفات" },
+        desc: {
+          en: "Bedrooms, wardrobes, kitchens, and Split ACs are dismantled in Riyadh and reassembled on arrival.",
+          ar: "فك وتركيب غرف النوم والمطابخ ومكيفات السبليت باحترافية تامة عند الوصول.",
+        },
+      },
+      {
+        title: { en: "Dedicated or Consolidated Southern Loads", ar: "دينا خاصة أو شحن جزئي اقتصادي" },
+        desc: {
+          en: "Choose a private closed Dyna for full villas or budget consolidated space for single rooms.",
+          ar: "خيار دينا مستقلة للفلل والشقق الكبيرة أو نقل مشترك اقتصادي للغرف والشحنات الصغيرة.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Southern Corridor Quote", ar: "تسعير مسار الرياض – جازان" },
+        desc: {
+          en: "Share your Jazan destination and home size via WhatsApp for a transparent, fixed SAR quote.",
+          ar: "أرسل مدينتك بمنطقة جازان وحجم الأثاث عبر واتساب للحصول على سعر ثابت وواضح.",
+        },
+      },
+      {
+        step: "02",
+        title: { en: "Reinforced Packing & Strapping", ar: "تغليف مضاعف وتثبيت محكم" },
+        desc: {
+          en: "Heavy-duty wrapping and careful loading with ratchet straps to handle long-haul southern roads.",
+          ar: "تغليف ثقيل ورص هندسي داخل الدينا مع أحزمة تثبيت مانعة للحركة.",
+        },
+      },
+      {
+        step: "03",
+        title: { en: "13–16 Hour Insured Transit", ar: "رحلة مؤمنة عبر طريق الجنوب" },
+        desc: {
+          en: "Experienced two-driver southern transit via Wadi Al-Dawasir and Ad-Darb straight to Jazan.",
+          ar: "رحلة مباشرة تستغرق 13–16 ساعة بسائقين متمرسين في طرق الجنوب.",
+        },
+      },
+      {
+        step: "04",
+        title: { en: "Doorstep Unloading & Assembly", ar: "التفريغ والتركيب في جازان" },
+        desc: {
+          en: "Unloading, furniture assembly, and room setup at your new Jazan residence.",
+          ar: "تفريغ وترتيب الأثاث وإعادة تركيب كافة الغرف والمكيفات.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Jazan cost?", ar: "كم تكلفة نقل العفش من الرياض إلى جازان؟" },
+        a: {
+          en: "Rates range from 1,750–2,300 SAR for 1–2 bedroom apartments and 2,400–3,300 SAR for 3–4 bedroom homes or villas.",
+          ar: "تتراوح الأسعار من 1,750 إلى 2,300 ريال للشقق الصغيرة والمتوسطة، ومن 2,400 إلى 3,300 ريال للشقق الكبيرة والفلل.",
+        },
+      },
+      {
+        q: { en: "How long does the Riyadh to Jazan moving truck take?", ar: "كم تستغرق مدة نقل العفش من الرياض إلى جازان؟" },
+        a: {
+          en: "Transit across the 1,150 km southern corridor takes 13 to 16 hours, with next-day delivery.",
+          ar: "تستغرق الرحلة من 13 إلى 16 ساعة عبر طريق الجنوب مع التسليم في اليوم التالي.",
+        },
+      },
+      {
+        q: { en: "Do you deliver to Sabya, Abu Arish, and Jazan Economic City?", ar: "هل تغطون صبيا وأبو عريش وبيش ومدينة جازان الاقتصادية؟" },
+        a: {
+          en: "Yes, we deliver door-to-door across Jazan, Sabya, Abu Arish, Samtah, Al Darb, and Baish.",
+          ar: "نعم، نغطي جازان وصبيا وأبو عريش وصامطة والدرب ومدينة جازان الاقتصادية ببيش.",
+        },
+      },
+      {
+        q: { en: "Do you offer return trips from Jazan to Riyadh?", ar: "هل تتوفر دينا نقل عفش من جازان إلى الرياض؟" },
+        a: {
+          en: "Yes, our returning trucks run from Jazan to Riyadh with up to 25% backhaul discounts.",
+          ar: "نعم، لدينا رحلات عودة منتظمة من جازان إلى الرياض بخصم يصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "Is furniture protected from humidity and road vibration?", ar: "كيف يُحمى الأثاث من الرطوبة ومطبات الطريق إلى جازان؟" },
+        a: {
+          en: "We use closed insulated Dynas, 3-layer bubble wrap, blankets, and moisture-proof stretch film.",
+          ar: "نستخدم دينا مقفلة ومعزولة مع تغليف ثلاثي بالفقاعات والبطانيات وشرنك عازل للرطوبة.",
+        },
+      },
+    ],
+  },
+  "riyadh-to-najran": {
+    slug: "riyadh-to-najran",
+    name: { en: "Riyadh to Najran Movers", ar: "نقل عفش من الرياض إلى نجران وشرورة" },
+    origin: { en: "Riyadh", ar: "الرياض" },
+    destination: { en: "Najran & Sharurah", ar: "نجران، حبونا، وشرورة" },
+    distance: "950 km",
+    transitTime: "10 - 13 Hours (Overnight / Next-Day Delivery)",
+    priceRange: "1,500 - 2,900 SAR",
+    metaTitle: {
+      en: "Riyadh to Najran Movers | Express Southern Corridor & Return Trips",
+      ar: "نقل عفش من الرياض الى نجران | دينا مقفلة سريعة مع الفك والتركيب",
+    },
+    metaDescription: {
+      en: "Direct furniture moving from Riyadh to Najran and Sharurah via Wadi Al-Dawasir. Closed dust-proof Dyna trucks, 3-layer packing, full carpentry, and 25% return discounts. Call 0530328860.",
+      ar: "شركة نقل عفش من الرياض الى نجران وشرورة يومياً وأسبوعياً. دينا مقفلة معزولة ضد الغبار والحرارة، فك وتركيب غرف النوم والمكيفات، وضمان سلامة 100%. اتصل 0530328860.",
+    },
+    heroSubtitle: {
+      en: "Direct 950 km southern expressway moving from Riyadh to Najran, Najran University housing, and Sharurah with dust-sealed closed Dyna trucks.",
+      ar: "نقل عفش مباشر ومؤمن لمسافة 950 كم من الرياض إلى نجران وسكن جامعة نجران وشرورة عبر طريق وادي الدواسر بدينا مقفلة ومعزولة ضد الغبار والحرارة.",
+    },
+    overview: {
+      en: [
+        "Relocating 950 km south from Riyadh to Najran via Al Kharj, Al Aflaj, and Wadi Al-Dawasir crosses long stretches of open desert highway where dust-sealed trucks and vibration-proof strapping are essential.",
+        "We serve all Najran districts—including Al Faisaliyah, Al Fahd, Al Athaybah, Al Shurfa, and Najran University housing—plus onward connections to Sharurah, with full disassembly in Riyadh and reassembly on arrival.",
+        "Our Najran-to-Riyadh return fleet (نقل عفش من نجران إلى الرياض) also provides up to 25% off for scheduled backhaul trips.",
+      ],
+      ar: [
+        "يمتد مسار الرياض – نجران لمسافة 950 كم عبر الخرج والأفلاج ووادي الدواسر، وهو طريق صحراوي طويل يتطلب شاحنات دينا مقفلة بإحكام لمنع تسرب الغبار وحماية الأثاث من الحرارة.",
+        "نصل مباشرة إلى كافة أحياء نجران (الفيصلية، الفهد، العريسة، الشرفة، الأثايبة، وسكن جامعة نجران) بالإضافة إلى محافظة شرورة، مع خدمات الفك والتركيب الكاملة.",
+        "كما نوفر رحلات عودة منتظمة: نقل عفش من نجران إلى الرياض بخصم يصل إلى 25% على رحلات العودة المحجوزة مسبقاً.",
+      ],
+    },
+    fleetUsed: {
+      en: "4.5m & 6m Dust-Sealed Closed Jumbo Dynas with thermal walls & ratchet strapping",
+      ar: "شاحنات دينا جامبو 4.5 و6 متر مقفلة ومحكمة العزل ضد الغبار والحرارة",
+    },
+    reverseRoute: {
+      name: { en: "Najran to Riyadh Moving", ar: "نقل عفش من نجران إلى الرياض" },
+      headline: { en: "Scheduled Return Trips from Najran & Sharurah to Riyadh", ar: "رحلات عودة منتظمة من نجران وشرورة إلى الرياض" },
+      description: {
+        en: "Moving back from Najran or Sharurah to Riyadh? Book our scheduled returning Dyna trucks at up to 25% discounted backhaul rates.",
+        ar: "هل تنتقل من نجران أو شرورة إلى الرياض؟ استفد من أسطول العودة لدينا بخصم يصل إلى 25% مع فك وتغليف وتركيب شامل.",
+      },
+      departureSchedule: { en: "Weekly & On-Demand Southern Return Slots", ar: "رحلات عودة أسبوعية ومنتظمة من نجران" },
+      discountNotice: { en: "Up to 25% backhaul discount on Najran-Riyadh return runs", ar: "خصم يصل إلى 25% على رحلات العودة من نجران إلى الرياض" },
+    },
+    highwaySpecs: {
+      highwayName: { en: "Highway 10 & Highway 211 (Riyadh – Al Kharj – Al Aflaj – Wadi Al-Dawasir – Najran)", ar: "طريق الجنوب (الرياض – الخرج – الأفلاج – وادي الدواسر – نجران)" },
+      checkpoints: { en: "Al Kharj Gate, Layla (Al Aflaj), Wadi Al-Dawasir Weigh Station, Tathlith Junction, Najran Entry", ar: "نقطة الخرج، ليلى بالأفلاج، ميزان وادي الدواسر، مفرق تثليث، ومدخل نجران" },
+      climateProtection: {
+        en: "Airtight rubber door seals and UV-reflective aluminum panels block fine desert sand and heat across the Empty Quarter edge.",
+        ar: "عزل هوائي وحراري يحمي الأثاث والمفروشات من العواصف الرملية وحرارة الطريق الصحراوي.",
+      },
+      weighStationCompliance: {
+        en: "100% compliant with TGA axle weight scales and Bayan electronic waybills.",
+        ar: "التزام كامل بموازين الطرق وإصدار وثيقة النقل الإلكترونية عبر منصة بيان.",
+      },
+    },
+    features: [
+      {
+        title: { en: "Sand & Heat-Proof Closed Dynas", ar: "دينا معزولة ضد الغبار والحرارة" },
+        desc: {
+          en: "Sealed cargo boxes keep mattresses, Majlis sofas, and electronics completely dust-free across 950 km.",
+          ar: "صناديق مقفلة تمنع دخول الغبار وتحافظ على نظافة المجالس والمراتب والأجهزة طوال 950 كم.",
+        },
+      },
+      {
+        title: { en: "Najran & Sharurah Door-to-Door", ar: "توصيل مباشر لنجران وشرورة" },
+        desc: {
+          en: "Direct delivery to all Najran neighborhoods, university housing, and Sharurah without intermediate offloading.",
+          ar: "توصيل مباشر دون تفريغ وسيط إلى جميع أحياء نجران وسكن الجامعة وشرورة.",
+        },
+      },
+      {
+        title: { en: "Full Carpentry & AC Service", ar: "فك وتركيب الغرف والمكيفات" },
+        desc: {
+          en: "Turnkey dismantling in Riyadh and precision reassembly of beds, IKEA units, kitchens, and Split ACs in Najran.",
+          ar: "فك غرف النوم وايكيا والمطابخ ومكيفات السبليت في الرياض وإعادة تركيبها في نجران.",
+        },
+      },
+      {
+        title: { en: "25% Off Najran-Riyadh Return Runs", ar: "خصم 25% لرحلات العودة للرياض" },
+        desc: {
+          en: "Pre-book our returning southern trucks for substantial savings on Najran-to-Riyadh relocations.",
+          ar: "وفر حتى 25% عند حجز رحلات العودة المنتظمة من نجران إلى الرياض.",
+        },
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: { en: "Fixed-Price Quote", ar: "تسعير ثابت لرحلة نجران" },
+        desc: {
+          en: "Send your Riyadh and Najran locations plus room count via WhatsApp for an immediate quote.",
+          ar: "أرسل تفاصيل الأثاث والحي بالرياض ونجران عبر واتساب للحصول على سعر نهائي.",
+        },
+      },
+      {
+        step: "02",
+        title: { en: "Packing & Disassembly", ar: "الفك والتغليف المحكم" },
+        desc: {
+          en: "Carpenters dismantle bedrooms and kitchens while packers wrap everything in 3 protective layers.",
+          ar: "فك الأثاث وتغليف الكراتين والزجاج والمفروشات بـ 3 طبقات حماية ضد الغبار.",
+        },
+      },
+      {
+        step: "03",
+        title: { en: "Direct Wadi Al-Dawasir Transit", ar: "رحلة مباشرة عبر وادي الدواسر" },
+        desc: {
+          en: "10 to 13-hour direct highway run in an insulated Dyna with Bayan waybill tracking.",
+          ar: "رحلة مباشرة لمدة 10–13 ساعة بدينا مقفلة ومؤمنة بوصول صباح اليوم التالي.",
+        },
+      },
+      {
+        step: "04",
+        title: { en: "Reassembly in Najran", ar: "التفريغ والتركيب في نجران" },
+        desc: {
+          en: "Placement, assembly, and final inspection at your new Najran home.",
+          ar: "تنزيل الأثاث وتركيبه بالكامل في منزلك الجديد بنجران.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How much does moving from Riyadh to Najran cost?", ar: "كم تكلفة نقل العفش من الرياض إلى نجران؟" },
+        a: {
+          en: "Dedicated Dyna trips from Riyadh to Najran start at 1,500–2,050 SAR for 1–2 bedroom apartments and 2,150–2,900 SAR for larger homes or villas.",
+          ar: "تبدأ الأسعار من 1,500 إلى 2,050 ريال للشقق الصغيرة والمتوسطة، ومن 2,150 إلى 2,900 ريال للشقق الكبيرة والفلل.",
+        },
+      },
+      {
+        q: { en: "How long does the Riyadh to Najran move take?", ar: "كم تستغرق رحلة نقل العفش من الرياض إلى نجران؟" },
+        a: {
+          en: "Transit takes 10 to 13 hours via Wadi Al-Dawasir, with next-morning unloading and assembly in Najran.",
+          ar: "تستغرق الرحلة من 10 إلى 13 ساعة عبر وادي الدواسر مع التسليم والتركيب في صباح اليوم التالي.",
+        },
+      },
+      {
+        q: { en: "Do you also deliver to Sharurah?", ar: "هل توصلون العفش إلى شرورة؟" },
+        a: {
+          en: "Yes, we serve both Najran city and Sharurah with dedicated or consolidated closed Dyna trucks.",
+          ar: "نعم، نغطي مدينة نجران ومحافظة شرورة بشاحنات دينا مقفلة خاصة أو مشتركة.",
+        },
+      },
+      {
+        q: { en: "Can I book a return move from Najran to Riyadh?", ar: "هل تتوفر خدمة نقل عفش من نجران إلى الرياض؟" },
+        a: {
+          en: "Yes, our returning Dyna trucks run between Najran and Riyadh with up to 25% backhaul discounts.",
+          ar: "نعم، نوفر رحلات عودة منتظمة من نجران إلى الرياض بخصم يصل إلى 25%.",
+        },
+      },
+      {
+        q: { en: "How do you protect furniture from desert dust on the Najran road?", ar: "كيف تحمون الأثاث من الغبار على طريق وادي الدواسر – نجران؟" },
+        a: {
+          en: "We use rubber-sealed aluminum Dyna trucks plus stretch film and bubble wrap around every mattress, sofa, and cabinet.",
+          ar: "نستخدم شاحنات دينا مقفلة ومعزولة مع تغليف شرنك وفقاعات يغطي المراتب والكنب والأخشاب بالكامل.",
+        },
+      },
+    ],
+  },
 };

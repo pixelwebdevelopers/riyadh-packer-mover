@@ -152,6 +152,21 @@ export const Footer: React.FC = () => {
                   {lang === "ar" ? "نقل عفش للكمباوندات والأجانب" : "Compound & Expat Relocation"}
                 </Link>
               </li>
+              <li>
+                <Link href={localePath("/ikea-kitchen-assembly-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
+                  {lang === "ar" ? "فك وتركيب مطابخ ايكيا" : "IKEA & Kitchen Assembly"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/same-day-movers-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
+                  {lang === "ar" ? "نقل عفش فوري 24 ساعة" : "24/7 Same-Day Movers"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/moving-cost-calculator-riyadh")} className="hover:text-[#F5A623] transition-colors font-medium block">
+                  {lang === "ar" ? "حاسبة تكلفة النقل 2027" : "Moving Cost Calculator"}
+                </Link>
+              </li>
               {lang === "ar" && (
                 <>
                   <li>

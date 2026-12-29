@@ -35,8 +35,8 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
   const phoneFormatted = "0530328860";
 
   const routeUrl =
-    lang === "ar"
-      ? `${SITE_CONFIG.baseUrl}/ar/routes/${route.slug}`
+    lang === "en"
+      ? `${SITE_CONFIG.baseUrl}/en/routes/${route.slug}`
       : `${SITE_CONFIG.baseUrl}/routes/${route.slug}`;
 
   const routeSchema = {
@@ -213,8 +213,14 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
               <div className="relative w-full h-56 sm:h-72 rounded-2xl overflow-hidden border border-slate-100 shadow-xs">
                 <Image
                   src="/images/service-intercity.jpg"
-                  alt={lang === "ar" ? `شاحنة دينا مجهزة لنقل العفش على مسار ${route.name.ar}` : `Enclosed Dyna moving truck on ${route.name.en} highway`}
+                  alt={
+                    lang === "ar"
+                      ? `شاحنة دينا مقفلة لنقل العفش ${route.name.ar} (${route.distance})`
+                      : `Enclosed Dyna moving truck for ${route.name.en} (${route.distance})`
+                  }
+                  title={route.name[lang]}
                   fill
+                  sizes="(max-width: 1024px) 100vw, 66vw"
                   className="object-cover"
                   priority
                 />
@@ -327,6 +333,33 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
                       <p className="text-slate-600 text-[11px] leading-relaxed">
                         {route.highwaySpecs.weighStationCompliance[lang]}
                       </p>
+                    </div>
+                  </div>
+
+                  {/* Highway Packing & Protection Visual */}
+                  <div className="relative w-full h-48 sm:h-60 rounded-2xl overflow-hidden border border-slate-100 shadow-xs mt-4">
+                    <Image
+                      src="/images/service-packing.jpg"
+                      alt={
+                        lang === "ar"
+                          ? `تغليف الأثاث 3 طبقات لحمايته أثناء ${route.name.ar}`
+                          : `3-layer highway furniture packing and strapping for ${route.name.en}`
+                      }
+                      title={
+                        lang === "ar"
+                          ? `تغليف السفر الطويل - ${route.name.ar}`
+                          : `Long-haul protective packing - ${route.name.en}`
+                      }
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 66vw"
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent flex items-end p-4">
+                      <span className="text-white text-xs font-bold">
+                        {lang === "ar"
+                          ? `تغليف ثلاثي بالفقاعات والشرنك وتثبيت محكم لرحلة ${route.destination.ar}`
+                          : `Triple-layer bubble & stretch wrapping secured for ${route.destination.en}`}
+                      </span>
                     </div>
                   </div>
                 </div>

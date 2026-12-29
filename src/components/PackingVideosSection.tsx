@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useRef, useState } from "react";
-import { Play, Pause, Film, ShieldCheck, PackageCheck } from "lucide-react";
+import { Play, Pause, Film, ShieldCheck, PackageCheck, ChevronLeft, ChevronRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 interface PackingVideoItem {
@@ -56,6 +56,48 @@ const PACKING_VIDEOS: PackingVideoItem[] = [
     },
     badge: { en: "House Shifting Prep", ar: "تجهيز نقل المنازل" },
   },
+  {
+    id: "packing-kitchen-1",
+    src: "/videos/kitchen-utensils-packing-riyadh-1.mp4",
+    poster: "/videos/kitchen-utensils-packing-riyadh-1.webp",
+    title: {
+      en: "Kitchen Utensils & Glassware Wrapping",
+      ar: "تغليف أدوات المطبخ والأواني الزجاجية",
+    },
+    caption: {
+      en: "Riyadh Packer team wrapping plates, cups & kitchenware individually",
+      ar: "فريقنا يغلف الصحون والأكواب وأواني المطبخ قطعة بقطعة لمنع الكسر",
+    },
+    badge: { en: "Kitchenware Care", ar: "تغليف أدوات المطبخ" },
+  },
+  {
+    id: "packing-kitchen-2",
+    src: "/videos/kitchen-utensils-packing-riyadh-2.mp4",
+    poster: "/videos/kitchen-utensils-packing-riyadh-2.webp",
+    title: {
+      en: "Cushioned Cookware & Dish Packing",
+      ar: "حماية القدور والأطباق داخل كراتين مبطنة",
+    },
+    caption: {
+      en: "Bubble-wrapped cookware & fragile utensils stacked safely in boxes",
+      ar: "تبطين الكراتين وتغليف القدور والأدوات الحساسة بالفقاعات قبل الإغلاق",
+    },
+    badge: { en: "Fragile Kitchen Prep", ar: "حماية الأواني الحساسة" },
+  },
+  {
+    id: "packing-kitchen-3",
+    src: "/videos/kitchen-utensils-packing-riyadh-3.mp4",
+    poster: "/videos/kitchen-utensils-packing-riyadh-3.webp",
+    title: {
+      en: "Sealed Kitchen Boxes Ready for Loading",
+      ar: "تجهيز وإغلاق كراتين المطبخ ليوم النقل",
+    },
+    caption: {
+      en: "Properly wrapped, labeled & taped kitchen cartons ready for the Dyna",
+      ar: "تغليف محكم وترتيب كراتين أدوات المطبخ بالملصقات جاهزة للتحميل",
+    },
+    badge: { en: "Kitchen Box Sealing", ar: "تجهيز كراتين المطبخ" },
+  },
 ];
 
 interface BilingualText {
@@ -89,8 +131,24 @@ export const PackingVideosSection: React.FC<PackingVideosSectionProps> = ({
 }) => {
   const { lang } = useLanguage();
   const isAr = lang === "ar";
+  const sliderRef = useRef<HTMLDivElement | null>(null);
   const videoRefs = useRef<Record<string, HTMLVideoElement | null>>({});
   const [playingId, setPlayingId] = useState<string | null>(null);
+
+  const scrollCarousel = (direction: "prev" | "next") => {
+    const el = sliderRef.current;
+    if (!el) return;
+    const step = 280;
+    const delta =
+      direction === "next"
+        ? isAr
+          ? -step
+          : step
+        : isAr
+          ? step
+          : -step;
+    el.scrollBy({ left: delta, behavior: "smooth" });
+  };
 
   const togglePlay = (id: string) => {
     const target = videoRefs.current[id];
@@ -170,11 +228,32 @@ export const PackingVideosSection: React.FC<PackingVideosSectionProps> = ({
               : "Swipe to view more clips & tap to play"}
           </span>
         </div>
+
+        {/* Desktop & Laptop Carousel Controls */}
+        <div className="hidden md:flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => scrollCarousel("prev")}
+            aria-label={isAr ? "الفيديو السابق" : "Previous videos"}
+            className="w-10 h-10 rounded-full border border-slate-300 bg-white hover:bg-[#002B49] text-[#002B49] hover:text-[#F5A623] flex items-center justify-center shadow-sm transition-colors"
+          >
+            {isAr ? <ChevronRight className="w-5 h-5" /> : <ChevronLeft className="w-5 h-5" />}
+          </button>
+          <button
+            type="button"
+            onClick={() => scrollCarousel("next")}
+            aria-label={isAr ? "الفيديو التالي" : "Next videos"}
+            className="w-10 h-10 rounded-full border border-slate-300 bg-white hover:bg-[#002B49] text-[#002B49] hover:text-[#F5A623] flex items-center justify-center shadow-sm transition-colors"
+          >
+            {isAr ? <ChevronLeft className="w-5 h-5" /> : <ChevronRight className="w-5 h-5" />}
+          </button>
+        </div>
       </div>
 
-      {/* Responsive 9:16 Video Grid (Desktop) / Peek Slider (Mobile) */}
+      {/* Responsive 9:16 Video Peek Carousel (Mobile, Laptop & Desktop) */}
       <div
-        className="flex md:grid md:grid-cols-3 gap-4 md:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-3 md:pb-0 ps-1 pe-4 md:px-0 scroll-ps-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        ref={sliderRef}
+        className="flex gap-4 md:gap-5 overflow-x-auto snap-x snap-mandatory pb-3 ps-1 pe-4 scroll-ps-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         role="region"
         aria-label={
           isAr
@@ -187,7 +266,7 @@ export const PackingVideosSection: React.FC<PackingVideosSectionProps> = ({
           return (
             <div
               key={item.id}
-              className="flex-none w-[74%] sm:w-[54%] md:w-auto snap-start group rounded-3xl overflow-hidden bg-[#001D33] border border-slate-200 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col"
+              className="flex-none w-[74%] sm:w-[50%] md:w-[235px] lg:w-[250px] snap-start group rounded-3xl overflow-hidden bg-[#001D33] border border-slate-200 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col"
             >
               {/* 9:16 Vertical Video Container */}
               <div

@@ -19,10 +19,16 @@ import {
   ShieldCheck,
   Clock,
   Package,
-  Wrench,
-  Building2,
+  Hammer,
+  Building,
+  Briefcase,
+  Crown,
+  UtensilsCrossed,
+  Zap,
+  ClipboardCheck,
   Wind,
   Navigation,
+  Calculator,
 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -53,12 +59,12 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
   const subServices = [
     {
       href: "/services/residential-moving",
-      icon: Home,
+      icon: Building,
       title: { en: "Apartment Moving", ar: "نقل عفش الشقق بالرياض" },
     },
     {
       href: "/services/furniture-assembly",
-      icon: Wrench,
+      icon: Hammer,
       title: { en: "Furniture Dismantle & Assembly", ar: "فك وتركيب أثاث ومطابخ" },
     },
     {
@@ -68,7 +74,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
     },
     {
       href: "/villa-moving-riyadh",
-      icon: Home,
+      icon: Crown,
       title: { en: "Villa Moving in Riyadh", ar: "نقل عفش فلل وقصور بالرياض" },
     },
     {
@@ -77,8 +83,23 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
       title: { en: "Compound & Expat Relocation", ar: "نقل عفش الكمباوندات والأجانب" },
     },
     {
+      href: "/ikea-kitchen-assembly-riyadh",
+      icon: UtensilsCrossed,
+      title: { en: "IKEA & Kitchen Assembly", ar: "فك وتركيب مطابخ ايكيا" },
+    },
+    {
+      href: "/same-day-movers-riyadh",
+      icon: Zap,
+      title: { en: "24/7 Urgent & Same-Day", ar: "نقل عفش فوري 24 ساعة" },
+    },
+    {
+      href: "/moving-cost-calculator-riyadh",
+      icon: Calculator,
+      title: { en: "Moving Cost Calculator", ar: "حاسبة تكلفة النقل 2027" },
+    },
+    {
       href: "/moving-checklist-riyadh",
-      icon: Clock,
+      icon: ClipboardCheck,
       title: { en: "Truck-Ban Hours & Checklist", ar: "أوقات منع الشاحنات وقائمة الفحص" },
     },
     {
@@ -88,7 +109,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({ isOpen, onClose }) =
     },
     {
       href: "/services/commercial-office-relocation",
-      icon: Building2,
+      icon: Briefcase,
       title: { en: "Corporate Office Relocation", ar: "نقل الشركات والمكاتب" },
     },
     {
