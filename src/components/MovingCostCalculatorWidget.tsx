@@ -12,6 +12,21 @@ import {
   Minus,
   ChevronRight,
   ChevronLeft,
+  MapPin,
+  Navigation,
+  Box,
+  Building,
+  Building2,
+  Home,
+  Crown,
+  Landmark,
+  Package,
+  Layers,
+  Wrench,
+  Wind,
+  ArrowUpDown,
+  CalendarCheck,
+  RotateCcw,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
@@ -32,22 +47,22 @@ interface IntercityOption {
 }
 
 export const INTERCITY_DESTINATIONS: IntercityOption[] = [
-  { slug: "riyadh-to-al-kharj", ar: "الخرج (80 كم)", en: "Al Kharj (80 km)", km: "80 km", baseAddMin: 150, baseAddMax: 250, hours: "1.5–2h" },
-  { slug: "riyadh-to-hofuf", ar: "الأحساء / الهفوف (320 كم)", en: "Hofuf / Al-Ahsa (320 km)", km: "320 km", baseAddMin: 400, baseAddMax: 700, hours: "3.5–4.5h" },
-  { slug: "riyadh-to-qassim", ar: "القصيم / بريدة (350 كم)", en: "Qassim / Buraidah (350 km)", km: "350 km", baseAddMin: 450, baseAddMax: 750, hours: "4–5h" },
-  { slug: "riyadh-to-dammam", ar: "الدمام (400 كم)", en: "Dammam (400 km)", km: "400 km", baseAddMin: 500, baseAddMax: 850, hours: "4–5.5h" },
-  { slug: "riyadh-to-khobar", ar: "الخبر / الظهران (405 كم)", en: "Al Khobar / Dhahran (405 km)", km: "405 km", baseAddMin: 500, baseAddMax: 850, hours: "4–5h" },
-  { slug: "riyadh-to-jubail", ar: "الجبيل الصناعية (440 كم)", en: "Al Jubail (440 km)", km: "440 km", baseAddMin: 550, baseAddMax: 950, hours: "4.5–6h" },
-  { slug: "riyadh-to-hail", ar: "حائل (640 كم)", en: "Hail (640 km)", km: "640 km", baseAddMin: 700, baseAddMax: 1150, hours: "6.5–8h" },
-  { slug: "riyadh-to-taif", ar: "الطائف (790 كم)", en: "Taif (790 km)", km: "790 km", baseAddMin: 800, baseAddMax: 1300, hours: "8–10h" },
-  { slug: "riyadh-to-madinah", ar: "المدينة المنورة (850 كم)", en: "Madinah (850 km)", km: "850 km", baseAddMin: 850, baseAddMax: 1400, hours: "9–11h" },
-  { slug: "riyadh-to-makkah", ar: "مكة المكرمة (870 كم)", en: "Makkah (870 km)", km: "870 km", baseAddMin: 900, baseAddMax: 1450, hours: "9–12h" },
-  { slug: "riyadh-to-jeddah", ar: "جدة (950 كم)", en: "Jeddah (950 km)", km: "950 km", baseAddMin: 950, baseAddMax: 1550, hours: "10–14h" },
-  { slug: "riyadh-to-abha", ar: "أبها / خميس مشيط (950 كم)", en: "Abha / Khamis (950 km)", km: "950 km", baseAddMin: 950, baseAddMax: 1550, hours: "10–13h" },
-  { slug: "riyadh-to-najran", ar: "نجران / شرورة (950 كم)", en: "Najran / Sharurah (950 km)", km: "950 km", baseAddMin: 950, baseAddMax: 1600, hours: "10–13h" },
-  { slug: "riyadh-to-yanbu", ar: "ينبع الصناعية (960 كم)", en: "Yanbu (960 km)", km: "960 km", baseAddMin: 950, baseAddMax: 1600, hours: "10–13h" },
-  { slug: "riyadh-to-jazan", ar: "جازان / صبيا (1,150 كم)", en: "Jazan / Sabya (1,150 km)", km: "1,150 km", baseAddMin: 1150, baseAddMax: 1900, hours: "13–16h" },
-  { slug: "riyadh-to-tabuk", ar: "تبوك (1,300 كم)", en: "Tabuk (1,300 km)", km: "1,300 km", baseAddMin: 1300, baseAddMax: 2100, hours: "14–18h" },
+  { slug: "riyadh-to-al-kharj", ar: "الخرج (85 كم)", en: "Al Kharj (85 km)", km: "85 km", baseAddMin: 100, baseAddMax: 180, hours: "1.5–2h" },
+  { slug: "riyadh-to-hofuf", ar: "الأحساء / الهفوف (320 كم)", en: "Hofuf / Al-Ahsa (320 km)", km: "320 km", baseAddMin: 350, baseAddMax: 650, hours: "3.5–4.5h" },
+  { slug: "riyadh-to-qassim", ar: "القصيم / بريدة (350 كم)", en: "Qassim / Buraidah (350 km)", km: "350 km", baseAddMin: 400, baseAddMax: 700, hours: "4–5h" },
+  { slug: "riyadh-to-dammam", ar: "الدمام (400 كم)", en: "Dammam (400 km)", km: "400 km", baseAddMin: 450, baseAddMax: 800, hours: "4–5.5h" },
+  { slug: "riyadh-to-khobar", ar: "الخبر / الظهران (405 كم)", en: "Al Khobar / Dhahran (405 km)", km: "405 km", baseAddMin: 450, baseAddMax: 800, hours: "4–5h" },
+  { slug: "riyadh-to-jubail", ar: "الجبيل الصناعية (440 كم)", en: "Al Jubail (440 km)", km: "440 km", baseAddMin: 500, baseAddMax: 900, hours: "4.5–6h" },
+  { slug: "riyadh-to-hail", ar: "حائل (640 كم)", en: "Hail (640 km)", km: "640 km", baseAddMin: 650, baseAddMax: 1050, hours: "6.5–8h" },
+  { slug: "riyadh-to-taif", ar: "الطائف (790 كم)", en: "Taif (790 km)", km: "790 km", baseAddMin: 750, baseAddMax: 1200, hours: "8–10h" },
+  { slug: "riyadh-to-madinah", ar: "المدينة المنورة (850 كم)", en: "Madinah (850 km)", km: "850 km", baseAddMin: 800, baseAddMax: 1300, hours: "9–11h" },
+  { slug: "riyadh-to-makkah", ar: "مكة المكرمة (870 كم)", en: "Makkah (870 km)", km: "870 km", baseAddMin: 850, baseAddMax: 1350, hours: "9–12h" },
+  { slug: "riyadh-to-jeddah", ar: "جدة (950 كم)", en: "Jeddah (950 km)", km: "950 km", baseAddMin: 900, baseAddMax: 1450, hours: "10–14h" },
+  { slug: "riyadh-to-najran", ar: "نجران / شرورة (950 كم)", en: "Najran / Sharurah (950 km)", km: "950 km", baseAddMin: 950, baseAddMax: 1500, hours: "10–13h" },
+  { slug: "riyadh-to-yanbu", ar: "ينبع الصناعية (960 كم)", en: "Yanbu (960 km)", km: "960 km", baseAddMin: 920, baseAddMax: 1480, hours: "10–13h" },
+  { slug: "riyadh-to-abha", ar: "أبها / خميس مشيط (1,000 كم)", en: "Abha / Khamis (1,000 km)", km: "1,000 km", baseAddMin: 1050, baseAddMax: 1650, hours: "10–13h" },
+  { slug: "riyadh-to-jazan", ar: "جازان / صبيا (1,150 كم)", en: "Jazan / Sabya (1,150 km)", km: "1,150 km", baseAddMin: 1150, baseAddMax: 1800, hours: "13–16h" },
+  { slug: "riyadh-to-tabuk", ar: "تبوك (1,300 كم)", en: "Tabuk (1,300 km)", km: "1,300 km", baseAddMin: 1250, baseAddMax: 1950, hours: "14–18h" },
 ];
 
 export interface MovingCostCalculatorWidgetProps {
@@ -87,6 +102,18 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
   const [acCount, setAcCount] = useState<number>(0);
   const [midweek, setMidweek] = useState<boolean>(true);
 
+  const handleReset = () => {
+    setScope(defaultScope);
+    setCitySlug(defaultCitySlug);
+    setBackhaul(false);
+    setProperty(defaultProperty);
+    setFloor("ground");
+    setPacking("standard");
+    setCarpentry("basic");
+    setAcCount(0);
+    setMidweek(true);
+  };
+
   const propertyOptions: Record<
     PropertyKey,
     {
@@ -96,6 +123,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
       fleet: { ar: string; en: string };
       duration: { ar: string; en: string };
       packMult: number;
+      icon: React.ComponentType<{ className?: string }>;
     }
   > = {
     single: {
@@ -105,6 +133,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
       fleet: { ar: "دينا صغيرة 4.5م + 2 فنيين", en: "4.5m Closed Dyna + 2 Crew" },
       duration: { ar: "2 – 3 ساعات", en: "2 – 3 hrs" },
       packMult: 0.4,
+      icon: Box,
     },
     studio: {
       label: { ar: "استوديو / غرفة وصالة", en: "Studio / 1-Bedroom" },
@@ -113,6 +142,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
       fleet: { ar: "دينا 4.5م مقفلة + 3 عمال + نجار", en: "4.5m Closed Dyna + 3 Crew + Joiner" },
       duration: { ar: "3 – 4 ساعات", en: "3 – 4 hrs" },
       packMult: 0.7,
+      icon: Building,
     },
     "2br": {
       label: { ar: "شقة غرفتين وصالة", en: "2-Bedroom Apartment" },
@@ -121,6 +151,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
       fleet: { ar: "دينا 4.5م / 6م + 4 عمال + نجار", en: "4.5m/6m Dyna + 4 Crew + Joiner" },
       duration: { ar: "4 – 5 ساعات", en: "4 – 5 hrs" },
       packMult: 1,
+      icon: Building2,
     },
     "3br": {
       label: { ar: "شقة 3 غرف وصالة", en: "3-Bedroom Apartment" },
@@ -129,6 +160,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
       fleet: { ar: "دينا جامبو 6م مقفلة + 5 عمال + نجار", en: "6m Jumbo Dyna + 5 Crew + Carpenter" },
       duration: { ar: "5 – 7 ساعات", en: "5 – 7 hrs" },
       packMult: 1.35,
+      icon: Home,
     },
     villa: {
       label: { ar: "فيلا / دوبلكس (4–5 غرف)", en: "Duplex / Villa (4–5 BR)" },
@@ -137,6 +169,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
       fleet: { ar: "2 دينا جامبو 6م + 8 فنيين ونجارين", en: "2× 6m Jumbo Dynas + 8 Crew & Joiners" },
       duration: { ar: "7 – 9 ساعات", en: "7 – 9 hrs" },
       packMult: 2.2,
+      icon: Crown,
     },
     palace: {
       label: { ar: "فيلا كبيرة / قصر (6+ غرف)", en: "Large Villa / Estate (6+ BR)" },
@@ -145,6 +178,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
       fleet: { ar: "3+ دينات جامبو 6م + 10+ فنيين", en: "3+ Jumbo Dynas + 10+ Specialists" },
       duration: { ar: "8 – 12 ساعة", en: "8 – 12 hrs" },
       packMult: 3,
+      icon: Landmark,
     },
   };
 
@@ -266,40 +300,69 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Left Controls (7 Cols) */}
-        <div className="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-          {/* Step 1: Scope */}
+        <div className="lg:col-span-7 bg-white rounded-3xl p-5 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+          {/* Step 1: Scope (Visually Distinct with Icons) */}
           <div className="space-y-2.5">
             <span className="text-xs font-black uppercase text-[#002B49] block">
-              {isAr ? "1. مسار النقل" : "1. Move Scope"}
+              {isAr ? "1. اختر نطاق النقل" : "1. Select Move Scope"}
             </span>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <button
                 type="button"
                 onClick={() => setScope("riyadh")}
-                className={`py-3 px-4 rounded-xl text-xs sm:text-sm font-black border transition-all ${
+                className={`flex items-start gap-3 p-3.5 rounded-2xl text-start border transition-all ${
                   scope === "riyadh"
-                    ? "bg-[#002B49] text-[#F5A623] border-[#002B49] shadow-md"
+                    ? "bg-[#002B49] text-white border-[#002B49] shadow-md"
                     : "bg-slate-50 text-slate-700 border-slate-200 hover:border-[#F5A623]"
                 }`}
               >
-                {contextLocation
-                  ? isAr
-                    ? `داخل الرياض (${contextLocation.ar})`
-                    : `Inside Riyadh (${contextLocation.en})`
-                  : isAr
-                    ? "داخل أحياء الرياض"
-                    : "Inside Riyadh"}
+                <div
+                  className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
+                    scope === "riyadh" ? "bg-[#F5A623] text-[#002B49]" : "bg-white text-[#002B49] border border-slate-200"
+                  }`}
+                >
+                  <MapPin className="w-5 h-5" />
+                </div>
+                <div>
+                  <span className={`block text-xs sm:text-sm font-black ${scope === "riyadh" ? "text-[#F5A623]" : "text-[#002B49]"}`}>
+                    {contextLocation
+                      ? isAr
+                        ? `داخل الرياض (${contextLocation.ar})`
+                        : `Inside Riyadh (${contextLocation.en})`
+                      : isAr
+                        ? "داخل أحياء الرياض"
+                        : "Inside Riyadh"}
+                  </span>
+                  <span className={`block text-[11px] mt-0.5 ${scope === "riyadh" ? "text-slate-200" : "text-slate-500"}`}>
+                    {isAr ? "تغطية 97 حياً • وصول خلال 30 دقيقة" : "All 97 districts • 30-min dispatch"}
+                  </span>
+                </div>
               </button>
+
               <button
                 type="button"
                 onClick={() => setScope("intercity")}
-                className={`py-3 px-4 rounded-xl text-xs sm:text-sm font-black border transition-all ${
+                className={`flex items-start gap-3 p-3.5 rounded-2xl text-start border transition-all ${
                   scope === "intercity"
-                    ? "bg-[#002B49] text-[#F5A623] border-[#002B49] shadow-md"
+                    ? "bg-[#002B49] text-white border-[#002B49] shadow-md"
                     : "bg-slate-50 text-slate-700 border-slate-200 hover:border-[#F5A623]"
                 }`}
               >
-                {isAr ? "نقل بين مدن المملكة" : "Intercity (Saudi Arabia)"}
+                <div
+                  className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
+                    scope === "intercity" ? "bg-[#F5A623] text-[#002B49]" : "bg-white text-[#002B49] border border-slate-200"
+                  }`}
+                >
+                  <Navigation className="w-5 h-5" />
+                </div>
+                <div>
+                  <span className={`block text-xs sm:text-sm font-black ${scope === "intercity" ? "text-[#F5A623]" : "text-[#002B49]"}`}>
+                    {isAr ? "نقل بين مدن المملكة" : "Intercity (Saudi Arabia)"}
+                  </span>
+                  <span className={`block text-[11px] mt-0.5 ${scope === "intercity" ? "text-slate-200" : "text-slate-500"}`}>
+                    {isAr ? "16 مدينة سعودية • خصم عودة 25%" : "16 KSA cities • 25% return savings"}
+                  </span>
+                </div>
               </button>
             </div>
 
@@ -345,23 +408,30 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
               {isAr ? "2. حجم السكن / الأثاث" : "2. Property / Load Size"}
             </span>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
-              {(Object.keys(propertyOptions) as PropertyKey[]).map((key) => (
-                <button
-                  key={key}
-                  type="button"
-                  onClick={() => setProperty(key)}
-                  className={`p-3 rounded-xl text-start border transition-all ${
-                    property === key
-                      ? "bg-amber-50 border-[#F5A623] text-[#002B49] shadow-xs"
-                      : "bg-slate-50 border-slate-200 text-slate-700 hover:border-slate-300"
-                  }`}
-                >
-                  <span className="block text-xs font-black">{propertyOptions[key].label[lang]}</span>
-                  <span className="block text-[11px] text-slate-500 mt-0.5">
-                    {propertyOptions[key].min}–{propertyOptions[key].max} {isAr ? "ريال" : "SAR"}
-                  </span>
-                </button>
-              ))}
+              {(Object.keys(propertyOptions) as PropertyKey[]).map((key) => {
+                const Icon = propertyOptions[key].icon;
+                const active = property === key;
+                return (
+                  <button
+                    key={key}
+                    type="button"
+                    onClick={() => setProperty(key)}
+                    className={`p-3 rounded-xl text-start border transition-all flex items-start gap-2.5 ${
+                      active
+                        ? "bg-amber-50 border-[#F5A623] text-[#002B49] shadow-xs"
+                        : "bg-slate-50 border-slate-200 text-slate-700 hover:border-slate-300"
+                    }`}
+                  >
+                    <Icon className={`w-4 h-4 shrink-0 mt-0.5 ${active ? "text-[#F5A623]" : "text-slate-400"}`} />
+                    <div>
+                      <span className="block text-xs font-black leading-snug">{propertyOptions[key].label[lang]}</span>
+                      <span className="block text-[11px] text-slate-500 mt-0.5">
+                        {propertyOptions[key].min}–{propertyOptions[key].max} {isAr ? "ريال" : "SAR"}
+                      </span>
+                    </div>
+                  </button>
+                );
+              })}
             </div>
           </div>
 
@@ -372,31 +442,37 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
             </span>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
               {[
-                { k: "self" as PackingKey, ar: "تغليف ذاتي / أساسي", en: "Self-Packed / Basic" },
-                { k: "standard" as PackingKey, ar: "تغليف فقاعي واسترتش", en: "Standard Bubble & Stretch" },
-                { k: "whiteglove" as PackingKey, ar: "تغليف شامل 5 طبقات + كراتين", en: "5-Layer White-Glove + Cartons" },
-              ].map((opt) => (
-                <button
-                  key={opt.k}
-                  type="button"
-                  onClick={() => setPacking(opt.k)}
-                  className={`p-3 rounded-xl text-xs font-black border transition-all ${
-                    packing === opt.k
-                      ? "bg-[#002B49] text-[#F5A623] border-[#002B49]"
-                      : "bg-slate-50 text-slate-700 border-slate-200 hover:border-[#F5A623]"
-                  }`}
-                >
-                  {isAr ? opt.ar : opt.en}
-                </button>
-              ))}
+                { k: "self" as PackingKey, ar: "تغليف ذاتي / أساسي", en: "Self-Packed / Basic", icon: Package },
+                { k: "standard" as PackingKey, ar: "تغليف فقاعي واسترتش", en: "Standard Bubble & Stretch", icon: Layers },
+                { k: "whiteglove" as PackingKey, ar: "تغليف شامل 5 طبقات + كراتين", en: "5-Layer White-Glove + Cartons", icon: ShieldCheck },
+              ].map((opt) => {
+                const PackIcon = opt.icon;
+                const active = packing === opt.k;
+                return (
+                  <button
+                    key={opt.k}
+                    type="button"
+                    onClick={() => setPacking(opt.k)}
+                    className={`p-3 rounded-xl text-xs font-black border transition-all flex items-center justify-center gap-2 ${
+                      active
+                        ? "bg-[#002B49] text-[#F5A623] border-[#002B49]"
+                        : "bg-slate-50 text-slate-700 border-slate-200 hover:border-[#F5A623]"
+                    }`}
+                  >
+                    <PackIcon className="w-4 h-4 shrink-0" />
+                    <span>{isAr ? opt.ar : opt.en}</span>
+                  </button>
+                );
+              })}
             </div>
           </div>
 
           {/* Step 4: Floor & Carpentry */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="space-y-2">
-              <label htmlFor={`${id}-floor`} className="block text-xs font-black uppercase text-[#002B49]">
-                {isAr ? "4. الأدوار والمصعد" : "4. Floor & Elevator"}
+              <label htmlFor={`${id}-floor`} className="flex items-center gap-1.5 text-xs font-black uppercase text-[#002B49]">
+                <ArrowUpDown className="w-3.5 h-3.5 text-[#F5A623]" />
+                <span>{isAr ? "4. الأدوار والمصعد" : "4. Floor & Elevator"}</span>
               </label>
               <select
                 id={`${id}-floor`}
@@ -412,8 +488,9 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
             </div>
 
             <div className="space-y-2">
-              <label htmlFor={`${id}-carp`} className="block text-xs font-black uppercase text-[#002B49]">
-                {isAr ? "5. أعمال النجارة والمطابخ" : "5. Carpentry & Kitchen"}
+              <label htmlFor={`${id}-carp`} className="flex items-center gap-1.5 text-xs font-black uppercase text-[#002B49]">
+                <Wrench className="w-3.5 h-3.5 text-[#F5A623]" />
+                <span>{isAr ? "5. أعمال النجارة والمطابخ" : "5. Carpentry & Kitchen"}</span>
               </label>
               <select
                 id={`${id}-carp`}
@@ -432,13 +509,16 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
           {/* Step 5: Split AC Count + Midweek Toggle */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center pt-1">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between">
-              <div>
-                <span className="block text-xs font-black text-[#002B49]">
-                  {isAr ? "6. مكيفات السبليت" : "6. Split AC Units"}
-                </span>
-                <span className="text-[11px] text-slate-500">
-                  {isAr ? "120–180 ريال / مكيف" : "120–180 SAR / unit"}
-                </span>
+              <div className="flex items-center gap-2.5">
+                <Wind className="w-4 h-4 text-[#002B49] shrink-0" />
+                <div>
+                  <span className="block text-xs font-black text-[#002B49]">
+                    {isAr ? "6. مكيفات السبليت" : "6. Split AC Units"}
+                  </span>
+                  <span className="text-[11px] text-slate-500">
+                    {isAr ? "120–180 ريال / مكيف" : "120–180 SAR / unit"}
+                  </span>
+                </div>
               </div>
               <div className="flex items-center gap-2">
                 <button
@@ -468,6 +548,7 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
                 onChange={(e) => setMidweek(e.target.checked)}
                 className="w-4 h-4 accent-emerald-700"
               />
+              <CalendarCheck className="w-4 h-4 text-emerald-700 shrink-0" />
               <span className="text-xs font-bold text-emerald-900">
                 {isAr
                   ? "حجز منتصف الأسبوع (الأحد–الأربعاء: خصم 10%)"
@@ -483,10 +564,21 @@ export const MovingCostCalculatorWidget: React.FC<MovingCostCalculatorWidgetProp
             <span className="text-xs font-black uppercase tracking-wider text-[#F5A623]">
               {isAr ? "التكلفة التقديرية الفورية" : "Instant Estimated Range"}
             </span>
-            <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-300">
-              <ShieldCheck className="w-4 h-4" />
-              {isAr ? "تسعيرة 2027" : "2027 Rates"}
-            </span>
+            <div className="flex items-center gap-3">
+              <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-300">
+                <ShieldCheck className="w-4 h-4" />
+                {isAr ? "تسعيرة 2027" : "2027 Rates"}
+              </span>
+              <button
+                type="button"
+                onClick={handleReset}
+                title={isAr ? "إعادة تعيين" : "Reset calculator"}
+                aria-label={isAr ? "إعادة تعيين الحاسبة" : "Reset calculator"}
+                className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200 transition-colors"
+              >
+                <RotateCcw className="w-3.5 h-3.5" />
+              </button>
+            </div>
           </div>
 
           <div className="text-center py-2 space-y-1">
