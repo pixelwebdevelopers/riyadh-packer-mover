@@ -23,6 +23,7 @@ import {
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PackingVideosSection } from "@/components/PackingVideosSection";
+import { MovingCostCalculatorWidget } from "@/components/MovingCostCalculatorWidget";
 import { useLanguage } from "@/context/LanguageContext";
 import type { DistrictDetail } from "@/data/districtsData";
 import type { DistrictLayoutVariant, DistrictSummary } from "@/data/districtRegistry";
@@ -613,7 +614,56 @@ export const DistrictDetailContent: React.FC<Props> = ({
                 : `Transparent SAR benchmarks including closed Dyna truck, loading crew, and carpentry in ${district.name.en}, ${district.zone.en}.`}
             </p>
           </div>
-          <div className="overflow-x-auto">
+          {/* Mobile Rate Cards */}
+          <div className="md:hidden space-y-3">
+            {[
+              {
+                size: lang === "ar" ? "استوديو / غرفة واحدة" : "Studio / Single Room",
+                vehicle: lang === "ar" ? "ونيت مقفل / دينا 4.2م" : "Closed Wanait / 4.2m Dyna",
+                crew: lang === "ar" ? "2–3 عمال (2–3 ساعات)" : "2–3 Movers (2–3 hrs)",
+                rate: `${district.startingPrice} – 450 SAR`,
+              },
+              {
+                size: lang === "ar" ? "شقة غرفتين وصالة" : "2-Bedroom Apartment",
+                vehicle: lang === "ar" ? "دينا مقفلة 4.5 متر" : "4.5m Closed Box Dyna",
+                crew: lang === "ar" ? "3–4 عمال + نجار (3–4 ساعات)" : "3–4 Movers + Carpenter (3–4 hrs)",
+                rate: "450 – 650 SAR",
+              },
+              {
+                size: lang === "ar" ? "شقة 3 غرف وصالة" : "3-Bedroom Apartment",
+                vehicle: lang === "ar" ? "دينا جامبو 6 متر" : "6m Jumbo Closed Dyna",
+                crew: lang === "ar" ? `4–5 عمال + نجار (${district.typicalDuration})` : `4–5 Movers + Carpenter (${district.typicalDuration})`,
+                rate: "650 – 950 SAR",
+              },
+              {
+                size: lang === "ar" ? "فيلا / دبلكس عائلي" : "Family Villa / Duplex",
+                vehicle: lang === "ar" ? "2 دينا مقفلة 6 متر" : "2× 6m Jumbo Closed Dynas",
+                crew: lang === "ar" ? "6+ عمال + نجارين + فني تكييف" : "6+ Movers + Carpenters + AC Tech",
+                rate: "1,350 – 2,800+ SAR",
+              },
+              {
+                size: lang === "ar" ? "فك وتركيب مكيف سبليت" : "Split AC Removal & Setup",
+                vehicle: lang === "ar" ? "فني تكييف معتمد" : "Certified HVAC Technician",
+                crew: lang === "ar" ? "مع حبس الفريون وفحص المواسير" : "Freon Lock + Copper Line Check",
+                rate: `120 – 180 SAR / ${lang === "ar" ? "وحدة" : "unit"}`,
+              },
+            ].map((row, idx) => (
+              <div key={idx} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-[#002B49]">{row.size}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.rate}
+                  </span>
+                </div>
+                <div className="grid grid-cols-1 gap-1 pt-2 border-t border-slate-200 text-xs text-slate-600">
+                  <p><strong className="text-slate-800">{lang === "ar" ? "السيارة: " : "Vehicle: "}</strong>{row.vehicle}</p>
+                  <p><strong className="text-slate-800">{lang === "ar" ? "الطاقم والمدة: " : "Crew & Time: "}</strong>{row.crew}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto">
             <table className="w-full text-start border-collapse text-xs sm:text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -707,6 +757,23 @@ export const DistrictDetailContent: React.FC<Props> = ({
           </div>
         </div>
       </section>
+
+      {/* 3.8 Interactive District Moving Cost Calculator */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <MovingCostCalculatorWidget
+          defaultScope="riyadh"
+          defaultProperty="2br"
+          contextLocation={district.name}
+          heading={{
+            ar: `حاسبة تكلفة نقل العفش في ${district.name.ar}`,
+            en: `Moving Cost Calculator for ${district.name.en}, Riyadh`,
+          }}
+          subheading={{
+            ar: `احسب سعر نقل شقتك أو فيلتك في ${district.name.ar} بالريال فوراً حسب عدد الغرف والتغليف والأدوار والمكيفات.`,
+            en: `Get an instant SAR estimate for shifting your apartment or villa in ${district.name.en} with packing, carpentry & Split AC options.`,
+          }}
+        />
+      </div>
 
       {/* 4. Local FAQs */}
       <PackingVideosSection

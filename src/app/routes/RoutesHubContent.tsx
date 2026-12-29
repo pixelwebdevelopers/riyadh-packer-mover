@@ -277,7 +277,37 @@ export const RoutesHubContent: React.FC = () => {
                 : "Dedicated enclosed Dyna trips with carpentry disassembly/reassembly and 25% return-trip savings."}
             </p>
           </div>
-          <div className="overflow-x-auto">
+          {/* Mobile Intercity Route Cards */}
+          <div className="md:hidden space-y-3">
+            {routesList.map((r) => (
+              <div key={r.slug} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2.5">
+                <div className="flex items-start justify-between gap-2">
+                  <Link href={`/routes/${r.slug}`} className="text-sm font-black text-[#002B49] hover:text-[#F5A623]">
+                    {r.name[lang]}
+                  </Link>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {r.priceRange}
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-200 text-xs">
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">{lang === "ar" ? "المسافة" : "Distance"}</span>
+                    <span className="font-semibold text-slate-800">{r.distance}</span>
+                  </div>
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">{lang === "ar" ? "رحلة العودة" : "Return Route"}</span>
+                    <span className="font-semibold text-slate-800">{r.reverseRoute.name[lang]}</span>
+                  </div>
+                  <div className="col-span-2">
+                    <span className="block text-[11px] font-bold text-slate-500">{lang === "ar" ? "مدة الوصول" : "Transit Time"}</span>
+                    <span className="text-slate-700">{r.transitTime}</span>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto">
             <table className="w-full text-start border-collapse text-xs sm:text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

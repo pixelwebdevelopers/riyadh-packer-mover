@@ -131,7 +131,23 @@ export const DynaWanaitContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Fleet Rate Cards */}
+          <div className="md:hidden space-y-3">
+            {fleetRows.map((row, idx) => (
+              <div key={idx} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-[#002B49]">{row.name}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.price}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-700">{row.capacity}</p>
+                <p className="text-[11px] font-bold text-slate-500 pt-1 border-t border-slate-200">{row.dims}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -249,7 +265,20 @@ export const DynaWanaitContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Dyna vs Wanait Cards */}
+          <div className="md:hidden space-y-3">
+            {comparisonRows.map((row, idx) => (
+              <div key={idx} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <h3 className="text-sm font-black text-[#002B49]">{row.factor}</h3>
+                <div className="grid grid-cols-1 gap-1.5 text-xs pt-2 border-t border-slate-200">
+                  <p><strong className="text-emerald-800">دينا مقفلة: </strong><span className="text-slate-700">{row.dyna}</span></p>
+                  <p><strong className="text-slate-600">ونيت سريع: </strong><span className="text-slate-600">{row.wanait}</span></p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

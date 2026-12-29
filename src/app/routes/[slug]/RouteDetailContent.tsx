@@ -20,6 +20,7 @@ import {
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PackingVideosSection } from "@/components/PackingVideosSection";
+import { MovingCostCalculatorWidget } from "@/components/MovingCostCalculatorWidget";
 import { useLanguage } from "@/context/LanguageContext";
 import { RouteDetail } from "@/data/routesData";
 import { SITE_CONFIG } from "@/config/site";
@@ -259,8 +260,26 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
                 </p>
               </div>
 
-              {/* Structured Route Benchmark Table */}
-              <div className="pt-4 border-t border-slate-100 overflow-x-auto">
+              {/* Mobile Route Benchmark Cards */}
+              <div className="md:hidden pt-4 border-t border-slate-100 grid grid-cols-1 gap-2.5">
+                {[
+                  { k: lang === "ar" ? "المسافة الإجمالية" : "Highway Distance", v: route.distance },
+                  { k: lang === "ar" ? "زمن الوصول" : "Estimated Transit", v: route.transitTime },
+                  { k: lang === "ar" ? "نطاق السعر" : "2027 Price Range", v: route.priceRange, highlight: true },
+                  { k: lang === "ar" ? "الطريق السريع" : "Primary Highway", v: route.highwaySpecs.highwayName[lang] },
+                  { k: lang === "ar" ? "رحلة العودة" : "Return Trip", v: route.reverseRoute.name[lang] },
+                ].map((item, idx) => (
+                  <div key={idx} className="rounded-xl border border-slate-200 bg-slate-50 p-3 space-y-1">
+                    <span className="block text-[11px] font-bold text-slate-500">{item.k}</span>
+                    <span className={`block text-xs font-black ${item.highlight ? "text-emerald-700" : "text-[#002B49]"}`}>
+                      {item.v}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              {/* Structured Route Benchmark Table (Desktop) */}
+              <div className="hidden md:block pt-4 border-t border-slate-100 overflow-x-auto">
                 <table className="w-full text-start border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-[#002B49] text-white">
@@ -556,6 +575,23 @@ export const RouteDetailContent: React.FC<Props> = ({ route }) => {
           </div>
         </div>
       </section>
+
+      {/* 3.5 Interactive Route Cost Calculator */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <MovingCostCalculatorWidget
+          defaultScope="intercity"
+          defaultCitySlug={route.slug}
+          defaultProperty="2br"
+          heading={{
+            ar: `حاسبة تكلفة ${route.name.ar} (2027)`,
+            en: `${route.name.en} — Instant Cost Calculator`,
+          }}
+          subheading={{
+            ar: `احسب التكلفة التقديرية للنقل من الرياض إلى ${route.destination.ar} حسب حجم السكن والتغليف والمكيفات مع خيار خصم رحلات العودة 25%.`,
+            en: `Estimate your SAR moving range from Riyadh to ${route.destination.en} with optional 25% return-trip backhaul savings.`,
+          }}
+        />
+      </div>
 
       {/* 4. Route FAQs */}
       <PackingVideosSection

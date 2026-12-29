@@ -315,7 +315,23 @@ export const MovingChecklistContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Truck-Ban Cards */}
+          <div className="md:hidden space-y-3">
+            {truckBanSchedule.map((row, i) => (
+              <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-[#002B49]">{row.window}</h3>
+                  <span className="shrink-0 px-2 py-0.5 rounded-md bg-amber-100 text-[#002B49] text-[11px] font-black">
+                    {row.status}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-600">{row.corridors}</p>
+                <p className="text-xs font-bold text-emerald-800 pt-1 border-t border-slate-200">{row.strategy}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -428,7 +444,21 @@ export const MovingChecklistContent: React.FC = () => {
             </h2>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Permit Cards */}
+          <div className="md:hidden space-y-3">
+            {permitTable.map((row, i) => (
+              <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-[#002B49]">{row.property}</h3>
+                  <span className="shrink-0 text-[11px] font-black text-emerald-700">{row.lead}</span>
+                </div>
+                <p className="text-xs text-slate-700">{row.docs}</p>
+                <p className="text-[11px] text-slate-500 font-semibold pt-1 border-t border-slate-200">{row.hours}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

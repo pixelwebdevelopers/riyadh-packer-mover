@@ -108,7 +108,21 @@ export const CookiePageContent: React.FC = () => {
             <h2 className="text-xl sm:text-2xl font-black text-[#002B49]">
               {isAr ? "جدول ملفات الارتباط المستخدمة في الموقع" : "Cookies Used on This Website"}
             </h2>
-            <div className="overflow-x-auto rounded-2xl border border-slate-200">
+            {/* Mobile Cookie Cards */}
+            <div className="md:hidden space-y-3">
+              {cookieTable.map((row, idx) => (
+                <div key={idx} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-1.5">
+                  <div className="flex items-start justify-between gap-2">
+                    <h3 className="text-sm font-black text-[#002B49]">{row.name}</h3>
+                    <span className="shrink-0 text-[11px] font-bold text-emerald-700">{row.type}</span>
+                  </div>
+                  <p className="text-xs text-slate-700">{row.purpose}</p>
+                  <p className="text-[11px] text-slate-500 font-semibold">{row.duration}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
               <table className="w-full text-start border-collapse text-sm">
                 <thead>
                   <tr className="bg-[#002B49] text-white">

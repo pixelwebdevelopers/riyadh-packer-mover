@@ -313,7 +313,21 @@ export const FleetPageContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto">
+          {/* Mobile Fleet Sizing Cards */}
+          <div className="md:hidden space-y-3">
+            {sizingTable.map((row, rIdx) => (
+              <div key={rIdx} className="rounded-2xl border border-blue-800 bg-blue-950/50 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-[#F5A623]">{row.homeSize[lang]}</h3>
+                  <span className="shrink-0 text-xs font-black text-emerald-400">{row.crew[lang]}</span>
+                </div>
+                <p className="text-xs font-bold text-white">{row.recommended[lang]}</p>
+                <p className="text-xs text-slate-300 leading-relaxed">{row.items[lang]}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto">
             <table className="w-full text-start text-xs sm:text-sm">
               <thead>
                 <tr className="border-b border-blue-800 text-slate-300">

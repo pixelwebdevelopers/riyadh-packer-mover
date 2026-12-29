@@ -476,7 +476,36 @@ export const PricingPageContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Tier Cards */}
+          <div className="md:hidden space-y-3">
+            {(lang === "ar"
+              ? [
+                  { tier: "الباقة الاقتصادية (توفير)", rate: "250 – 400 ريال", scope: "ونيت مقفل أو دينا 4.5م + سائق وعاملين تحميل", best: "الاستوديوهات، العزاب، أو الكراتين المجهزة مسبقاً" },
+                  { tier: "الباقة القياسية (الأكثر طلباً)", rate: "450 – 950 ريال", scope: "دينا مقفلة + 3–5 عمال + نجار فك وتركيب + تغليف أساسي", best: "شقق غرفتين إلى 3 غرف وعائلات الرياض" },
+                  { tier: "باقة الفلل والكمباوندات الشاملة", rate: "1,500 – 2,800+ ريال", scope: "2–4 دينات جامبو 6م + نجارين مطابخ وايكيا + تغليف 5 طبقات + مكيفات", best: "الفلل والقصور والكمباوندات المغلقة" },
+                ]
+              : [
+                  { tier: "Economy Budget Tier", rate: "250 – 400 SAR", scope: "Enclosed Wanait or 4.5m Dyna + driver & 2 loaders", best: "Studios, single items, or self-packed boxes" },
+                  { tier: "Standard Apartment Tier", rate: "450 – 950 SAR", scope: "Closed Dyna + 3–5 crew + carpenter + essential bubble wrap", best: "2–3 bedroom Riyadh apartments" },
+                  { tier: "Turnkey Villa & Compound Tier", rate: "1,500 – 2,800+ SAR", scope: "2–4 Jumbo 6m Dynas + joiners + 5-layer wrap + Split AC tech", best: "Villas, duplexes & gated compounds" },
+                ]
+            ).map((row, idx) => (
+              <div key={idx} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-[#002B49]">{row.tier}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.rate}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-700 leading-relaxed">{row.scope}</p>
+                <p className="text-[11px] font-bold text-slate-500 pt-1 border-t border-slate-200">
+                  {lang === "ar" ? "الأنسب لـ: " : "Best For: "}{row.best}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-xs sm:text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

@@ -307,7 +307,25 @@ export const SameDayContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Zone Dispatch Cards */}
+          <div className="md:hidden space-y-3">
+            {zoneDispatchTable.map((row, i) => (
+              <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <Link href={localePath(row.href)} className="text-sm font-black text-[#002B49] hover:text-[#F5A623]">
+                    {row.sector}
+                  </Link>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.eta}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-700">{row.trucks}</p>
+                <p className="text-xs font-black text-[#002B49] pt-1 border-t border-slate-200">{row.rate}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -426,7 +444,18 @@ export const SameDayContent: React.FC = () => {
                   ? "ورديات النقل الفوري على مدار 24 ساعة وأوقات المنع"
                   : "24/7 Dispatch Shifts & Riyadh Traffic-Window Strategy"}
               </h2>
-              <div className="overflow-x-auto rounded-2xl border border-slate-200">
+              {/* Mobile Shift Cards */}
+              <div className="md:hidden space-y-2.5">
+                {shiftComparison.map((r, i) => (
+                  <div key={i} className="rounded-xl border border-slate-200 bg-slate-50 p-3 space-y-1 text-xs">
+                    <p className="font-black text-[#002B49]">{r.shift}</p>
+                    <p className="text-slate-700">{r.traffic}</p>
+                    <p className="text-slate-500 font-semibold">{r.best}</p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
                 <table className="w-full text-start border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-[#002B49] text-white">

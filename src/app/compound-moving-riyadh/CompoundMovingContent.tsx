@@ -374,7 +374,35 @@ export const CompoundMovingContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Compound Package Cards */}
+          <div className="md:hidden space-y-3">
+            {pricingMatrix.map((row, i) => (
+              <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2.5">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-slate-900">{row.unit}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.rate}
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-200 text-xs">
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">{isAr ? "الشاحنة" : "Truck"}</span>
+                    <span className="font-semibold text-slate-800">{row.fleet}</span>
+                  </div>
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">{isAr ? "المدة" : "Est. Time"}</span>
+                    <span className="font-semibold text-slate-800">{row.time}</span>
+                  </div>
+                  <div className="col-span-2">
+                    <span className="block text-[11px] font-bold text-slate-500">{isAr ? "الطاقم والإشراف" : "Crew & Supervision"}</span>
+                    <span className="font-semibold text-slate-800">{row.crew}</span>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

@@ -25,6 +25,7 @@ import {
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PackingVideosSection } from "@/components/PackingVideosSection";
+import { MovingCostCalculatorWidget } from "@/components/MovingCostCalculatorWidget";
 import { useLanguage } from "@/context/LanguageContext";
 import { VILLA_MOVING_FAQS_AR, VILLA_MOVING_FAQS_EN } from "@/data/villaMovingData";
 
@@ -344,7 +345,45 @@ export const VillaMovingContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Villa Rate Cards */}
+          <div className="md:hidden space-y-3">
+            {villaPricingMatrix.map((row, i) => (
+              <div
+                key={i}
+                className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2.5"
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="text-sm font-black text-[#002B49]">{row.size}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.price}
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-200 text-xs">
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">
+                      {isAr ? "الشاحنات المخصصة" : "Assigned Fleet"}
+                    </span>
+                    <span className="font-semibold text-slate-800">{row.trucks}</span>
+                  </div>
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">
+                      {isAr ? "المدة المتوقعة" : "Est. Time"}
+                    </span>
+                    <span className="font-semibold text-slate-800">{row.duration}</span>
+                  </div>
+                  <div className="col-span-2">
+                    <span className="block text-[11px] font-bold text-slate-500">
+                      {isAr ? "الطاقم الفني" : "Specialist Crew"}
+                    </span>
+                    <span className="font-semibold text-slate-800">{row.crew}</span>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop Table */}
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -379,6 +418,19 @@ export const VillaMovingContent: React.FC = () => {
             </table>
           </div>
         </section>
+
+        {/* 2.5 Interactive Villa Moving Cost Calculator */}
+        <MovingCostCalculatorWidget
+          defaultProperty="villa"
+          heading={{
+            ar: "احسب تكلفة نقل عفش فيلتك أو قصرك في الرياض فوراً",
+            en: "Calculate Your Riyadh Villa Moving Cost Instantly",
+          }}
+          subheading={{
+            ar: "حدّد حجم الفيلا أو الدوبلكس، مستوى التغليف الفاخر، أعمال المطابخ وايكيا، وعدد مكيفات السبليت لمعرفة التكلفة التقديرية بالريال.",
+            en: "Configure duplex or estate size, 5-layer white-glove packing, kitchen carpentry, and Split AC units for a tailored SAR estimate.",
+          }}
+        />
 
         {/* 3. Specialized Villa Protocols (6 Cards) */}
         <section className="space-y-8">
@@ -469,7 +521,19 @@ export const VillaMovingContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Room Packing Cards */}
+          <div className="md:hidden space-y-3">
+            {roomPackingSpecs.map((r, i) => (
+              <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <h3 className="text-sm font-black text-[#002B49]">{r.zone}</h3>
+                <p className="text-xs font-bold text-slate-700">{r.materials}</p>
+                <p className="text-xs text-slate-600 leading-relaxed">{r.handling}</p>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop Room Packing Table */}
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -536,7 +600,32 @@ export const VillaMovingContent: React.FC = () => {
                   ? "مقارنة: باقة نقل عفش فيلا المتكاملة مقابل حجز دينا فقط"
                   : "Turnkey Villa Moving Package vs. Truck-Only Comparison"}
               </h2>
-              <div className="overflow-x-auto rounded-2xl border border-slate-200">
+              <div className="md:hidden space-y-2.5">
+                {(isAr
+                  ? [
+                      { f: "تغليف 5 طبقات + كراتين", a: "مشمول بالكامل", b: "غير مشمول" },
+                      { f: "نجارو مطابخ وغرف نوم وايكيا", a: "2–3 نجارين بالليزر", b: "غير مشمول" },
+                      { f: "حماية الدرج الرخامي والباركيه", a: "لباد وألواح حماية كاملة", b: "توصيل للباب فقط" },
+                      { f: "نقل مكيفات السبليت وحبس الفريون", a: "فني تكييف مختص", b: "غير مشمول" },
+                    ]
+                  : [
+                      { f: "5-Layer Bubble & Carton Packing", a: "Fully Included", b: "Not Included" },
+                      { f: "Master Kitchen & IKEA Joiners", a: "2–3 Laser-Level Joiners", b: "Not Included" },
+                      { f: "Marble Stair & Floor Runners", a: "Full Felt Runners Included", b: "Curbside Only" },
+                      { f: "Split AC Freon-Lock Transfer", a: "Certified HVAC Tech", b: "Not Included" },
+                    ]
+                ).map((r, i) => (
+                  <div key={i} className="rounded-xl border border-slate-200 bg-slate-50 p-3 space-y-1.5 text-xs">
+                    <p className="font-black text-[#002B49]">{r.f}</p>
+                    <div className="flex items-center justify-between gap-2 pt-1 border-t border-slate-200">
+                      <span className="font-black text-emerald-700">{r.a}</span>
+                      <span className="text-slate-500">{r.b}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
                 <table className="w-full text-start border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-[#002B49] text-white">

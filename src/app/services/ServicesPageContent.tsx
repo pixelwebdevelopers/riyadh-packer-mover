@@ -332,7 +332,34 @@ export const ServicesPageContent: React.FC = () => {
                 : "Quick overview of our core relocation services, typical duration, and SAR benchmarks."}
             </p>
           </div>
-          <div className="overflow-x-auto">
+          {/* Mobile Service Matrix Cards */}
+          <div className="md:hidden space-y-3">
+            {[
+              { slug: "residential-moving", name: { en: "Apartment Moving", ar: "نقل عفش شقق بالرياض" }, for: { en: "Studios, apartments & flats", ar: "الاستوديوهات والشقق والأدوار" }, dur: { en: "3–6 hrs", ar: "3–6 ساعات" }, rate: "300 – 950 SAR" },
+              { slug: "furniture-assembly", name: { en: "Furniture & IKEA Carpentry", ar: "فك وتركيب الغرف وايكيا" }, for: { en: "Bedrooms, dressing rooms & kitchens", ar: "غرف النوم، الدريسنج والمطابخ" }, dur: { en: "1.5–4.5 hrs", ar: "1.5–4.5 ساعات" }, rate: "150 – 450 SAR" },
+              { slug: "packing-services", name: { en: "5-Layer Protective Packing", ar: "التغليف الكرتوني والفقاعي" }, for: { en: "Glassware, marble, TVs & sofas", ar: "الأواني، الرخام، الشاشات والكنب" }, dur: { en: "1.5–4 hrs", ar: "1.5–4 ساعات" }, rate: "150 – 750 SAR" },
+              { slug: "commercial-office-relocation", name: { en: "Office & Corporate Moving", ar: "نقل مكاتب وشركات" }, for: { en: "IT servers, desks & archives", ar: "السيرفرات والمكاتب والأرشيف" }, dur: { en: "3–8 hrs", ar: "3–8 ساعات" }, rate: "750 – 4,500+ SAR" },
+              { slug: "ac-installation-removal", name: { en: "Split AC Removal & Setup", ar: "فك وتركيب مكيفات سبليت" }, for: { en: "Freon lock & copper line extensions", ar: "حبس الفريون وتمديد النحاس" }, dur: { en: "1–3 hrs", ar: "1–3 ساعات" }, rate: "120 – 180 SAR / unit" },
+              { slug: "intercity-moving", name: { en: "Intercity Moving (KSA)", ar: "النقل بين مدن المملكة" }, for: { en: "Jeddah, Dammam, Qassim, Abha & Kharj", ar: "جدة، الدمام، القصيم، أبها والخرج" }, dur: { en: "1.5–16 hrs", ar: "1.5–16 ساعة" }, rate: "400 – 3,200 SAR" },
+            ].map((row) => (
+              <div key={row.slug} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <Link href={`/services/${row.slug}`} className="text-sm font-black text-[#002B49] hover:text-[#F5A623]">
+                    {row.name[lang]}
+                  </Link>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.rate}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-600">{row.for[lang]}</p>
+                <p className="text-[11px] font-bold text-slate-500 pt-1 border-t border-slate-200">
+                  {lang === "ar" ? "المدة التقريبية: " : "Duration: "}{row.dur[lang]}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto">
             <table className="w-full text-start border-collapse text-xs sm:text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

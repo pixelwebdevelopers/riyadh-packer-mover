@@ -117,7 +117,22 @@ export const NaqlAthathContent: React.FC = () => {
               نلتزم بتقديم أوضح تسعيرة في السوق تجمع بين جودة <strong>افضل شركة نقل اثاث بالرياض</strong> وتنافسية <strong>ارخص شركة نقل اثاث بالرياض</strong> دون أي تكاليف مخفية:
             </p>
           </div>
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Rate Cards */}
+          <div className="md:hidden space-y-3">
+            {rateRows.map((row, idx) => (
+              <div key={idx} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-[#002B49]">{row.type}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.price}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-700 leading-relaxed">{row.scope}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

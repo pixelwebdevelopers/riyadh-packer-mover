@@ -24,6 +24,7 @@ import {
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PackingVideosSection } from "@/components/PackingVideosSection";
+import { MovingCostCalculatorWidget } from "@/components/MovingCostCalculatorWidget";
 import { useLanguage } from "@/context/LanguageContext";
 import {
   HOUSE_SHIFTING_FAQS_EN,
@@ -297,7 +298,39 @@ export const HouseShiftingContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Card View (No Horizontal Scroll) */}
+          <div className="md:hidden space-y-3">
+            {pricingRows.map((row, i) => (
+              <div
+                key={i}
+                className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2.5"
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="text-sm font-black text-slate-900 leading-snug">{row.size}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-[#002B49] text-[#F5A623] text-xs font-black">
+                    {row.price}
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-200/80 text-xs">
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">
+                      {isAr ? "الشاحنة والفريق" : "Truck & Crew"}
+                    </span>
+                    <span className="font-semibold text-slate-800">{row.crew}</span>
+                  </div>
+                  <div>
+                    <span className="block text-[11px] font-bold text-slate-500">
+                      {isAr ? "المدة التقريبية" : "Est. Duration"}
+                    </span>
+                    <span className="font-semibold text-slate-800">{row.time}</span>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop Table */}
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -335,6 +368,19 @@ export const HouseShiftingContent: React.FC = () => {
             </Link>
           </div>
         </section>
+
+        {/* 3.5 Interactive House Shifting Cost Calculator */}
+        <MovingCostCalculatorWidget
+          defaultProperty="3br"
+          heading={{
+            ar: "احسب تكلفة نقل عفش منزلك في الرياض فوراً",
+            en: "Calculate Your Riyadh House Shifting Cost Instantly",
+          }}
+          subheading={{
+            ar: "اختر حجم الشقة أو المنزل، التغليف، الأدوار، وعدد المكيفات للحصول على تسعيرة تقديرية فورية بالريال وإرسالها للواتساب.",
+            en: "Select your home size, packing level, floor access, and Split ACs for an instant 2027 SAR estimate.",
+          }}
+        />
 
         {/* 4. What's Included in End-to-End House Shifting */}
         <section id="included-services" className="space-y-8">
@@ -551,7 +597,34 @@ export const HouseShiftingContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Comparison Cards */}
+          <div className="md:hidden space-y-3">
+            {comparisonRows.map((row, idx) => (
+              <div
+                key={idx}
+                className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5 shadow-xs"
+              >
+                <h3 className="text-sm font-black text-[#002B49]">{row.factor}</h3>
+                <div className="grid grid-cols-1 gap-2 pt-2 border-t border-slate-100 text-xs">
+                  <div className="rounded-xl bg-emerald-50/70 p-2.5 border border-emerald-200/70">
+                    <span className="block text-[11px] font-black text-emerald-800 mb-0.5">
+                      {isAr ? "نقل عفش احترافي (شركتنا)" : "Riyadh Packers Movers"}
+                    </span>
+                    <span className="font-semibold text-emerald-900">{row.pro}</span>
+                  </div>
+                  <div className="rounded-xl bg-slate-50 p-2.5 border border-slate-200/70">
+                    <span className="block text-[11px] font-bold text-slate-500 mb-0.5">
+                      {isAr ? "النقل الفردي / سيارات مكشوفة" : "DIY / Open Pickup"}
+                    </span>
+                    <span className="text-slate-600">{row.diy}</span>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop Comparison Table */}
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

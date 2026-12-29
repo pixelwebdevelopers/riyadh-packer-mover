@@ -127,7 +127,26 @@ export const HouseShiftingSpotlight: React.FC = () => {
                 </span>
               </div>
 
-              <div className="overflow-x-auto rounded-xl border border-white/10">
+              {/* Mobile Rate Cards */}
+              <div className="sm:hidden space-y-2.5">
+                {tiers.map((tier, idx) => (
+                  <div
+                    key={idx}
+                    className="rounded-xl border border-white/10 bg-white/5 p-3 flex items-center justify-between gap-3"
+                  >
+                    <div>
+                      <p className="text-xs font-bold text-slate-100">{tier.label}</p>
+                      <p className="text-[11px] text-slate-300 mt-0.5">{tier.truck}</p>
+                    </div>
+                    <span className="shrink-0 text-xs font-black text-[#F5A623] bg-[#001D33] px-2.5 py-1 rounded-lg border border-white/10">
+                      {tier.price}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              {/* Desktop Rate Table */}
+              <div className="hidden sm:block overflow-x-auto rounded-xl border border-white/10">
                 <table className="w-full text-start border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-white/10 text-[#F5A623]">

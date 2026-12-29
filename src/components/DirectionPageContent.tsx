@@ -165,7 +165,22 @@ export const DirectionPageContent: React.FC<{ config: DirectionPageConfig }> = (
           <h2 className="text-2xl sm:text-3xl font-black text-[#002B49]">
             {isAr ? `أسعار ${config.h1.ar} لعام 2027` : `2027 ${config.h1.en} Rates`}
           </h2>
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Direction Rate Cards */}
+          <div className="md:hidden space-y-3">
+            {rateRows.map((row, idx) => (
+              <div key={idx} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 flex items-center justify-between gap-3">
+                <div>
+                  <p className="text-sm font-black text-[#002B49]">{row.size}</p>
+                  <p className="text-xs text-slate-600 mt-0.5">{row.truck}</p>
+                </div>
+                <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                  {row.price}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">

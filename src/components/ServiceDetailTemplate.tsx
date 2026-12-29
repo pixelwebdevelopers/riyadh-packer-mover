@@ -18,6 +18,7 @@ import {
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { PageHero } from "@/components/PageHero";
 import { PackingVideosSection } from "@/components/PackingVideosSection";
+import { MovingCostCalculatorWidget } from "@/components/MovingCostCalculatorWidget";
 import { useLanguage } from "@/context/LanguageContext";
 import { ServiceDetail } from "@/data/pagesContent";
 import { SITE_CONFIG } from "@/config/site";
@@ -374,7 +375,25 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
                       : "Transparent SAR benchmarks including trained crew, technicians, and protective equipment."}
                   </p>
                 </div>
-                <div className="overflow-x-auto">
+                {/* Mobile Rate Cards */}
+                <div className="md:hidden space-y-3">
+                  {SERVICE_PRICING_TABLES[service.slug].map((row, rIdx) => (
+                    <div key={rIdx} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                      <div className="flex items-start justify-between gap-2">
+                        <h3 className="text-sm font-black text-[#002B49]">{row.item[lang]}</h3>
+                        <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                          {row.rate}
+                        </span>
+                      </div>
+                      <p className="text-xs text-slate-600 leading-relaxed">{row.scope[lang]}</p>
+                      <p className="text-[11px] font-bold text-slate-500 pt-1 border-t border-slate-200">
+                        {lang === "ar" ? "المدة التقريبية: " : "Est. Duration: "}{row.duration[lang]}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="hidden md:block overflow-x-auto">
                   <table className="w-full text-start border-collapse text-xs sm:text-sm">
                     <thead>
                       <tr className="bg-[#002B49] text-white">
@@ -612,6 +631,29 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
           </aside>
 
         </div>
+
+        {(service.slug === "residential-moving" || service.slug === "intercity-moving") && (
+          <div className="mt-12">
+            <MovingCostCalculatorWidget
+              defaultScope={service.slug === "intercity-moving" ? "intercity" : "riyadh"}
+              defaultProperty="2br"
+              heading={{
+                ar:
+                  service.slug === "intercity-moving"
+                    ? "احسب تكلفة نقل العفش بين مدن المملكة فوراً"
+                    : "احسب تكلفة نقل عفش شقتك أو منزلك بالرياض",
+                en:
+                  service.slug === "intercity-moving"
+                    ? "Calculate Your Intercity Moving Cost Instantly"
+                    : "Calculate Your Apartment & Home Moving Cost",
+              }}
+              subheading={{
+                ar: "تقدير فوري بالريال السعودي يشمل حجم الشاحنة، التغليف، الفك والتركيب، والمكيفات مع خصم منتصف الأسبوع.",
+                en: "Instant 2027 SAR estimate covering truck capacity, packing tier, carpentry, Split ACs, and mid-week savings.",
+              }}
+            />
+          </div>
+        )}
       </div>
     </div>
   );

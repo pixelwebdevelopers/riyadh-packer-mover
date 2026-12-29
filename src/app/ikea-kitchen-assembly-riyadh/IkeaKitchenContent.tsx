@@ -343,7 +343,25 @@ export const IkeaKitchenContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile IKEA Rate Cards */}
+          <div className="md:hidden space-y-3">
+            {pricingTable.map((row, i) => (
+              <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-2">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-black text-slate-900">{row.service}</h3>
+                  <span className="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black">
+                    {row.price}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-700">{row.scope}</p>
+                <p className="text-[11px] font-bold text-slate-500 pt-1 border-t border-slate-200">
+                  {isAr ? "المدة التقريبية: " : "Est. Time: "}{row.duration}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
@@ -444,7 +462,21 @@ export const IkeaKitchenContent: React.FC = () => {
               : "Kitchen & IKEA Systems We Dismantle, Move & Assemble"}
           </h2>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+          {/* Mobile Kitchen Systems Cards */}
+          <div className="md:hidden space-y-3">
+            {kitchenSystems.map((r, i) => (
+              <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                <h3 className="text-sm font-black text-[#002B49]">{r.type}</h3>
+                <div className="grid grid-cols-1 gap-1.5 text-xs text-slate-700 pt-2 border-t border-slate-200">
+                  <p><strong className="text-slate-900">{isAr ? "التثبيت: " : "Anchoring: "}</strong>{r.anchors}</p>
+                  <p><strong className="text-slate-900">{isAr ? "الدقة: " : "Precision: "}</strong>{r.precision}</p>
+                  <p><strong className="text-slate-900">{isAr ? "النقل: " : "Relocation: "}</strong>{r.moveReady}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200">
             <table className="w-full text-start border-collapse text-sm">
               <thead>
                 <tr className="bg-[#002B49] text-white">
